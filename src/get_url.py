@@ -59,16 +59,37 @@ def load_urls():
                 assert b"failed" not in second
 
 
-def archive(url, attempts=10):
+# Anonymous Save Page Now allows 3 captures per minute (SPN2 API docs, 2026-07),
+# so wait at least 20 s between saves, retries included.
+SAVE_GAP = 25
+WAYBACK_HEADERS = {
+    "User-Agent": "digital-history.se project archiver (+https://www.digital-history.se)"
+}
+
+
+def retry_after(response, default=300):
+    """Seconds to back off after a 429, from Retry-After if it is given."""
+    try:
+        return int(response.headers.get("Retry-After", default))
+    except ValueError:
+        return default
+
+
+def archive(url, attempts=3):
     """Save url to the Wayback Machine and return the snapshot URL."""
     for _ in range(attempts):
-        saved_response = requests.get("https://web.archive.org/save/" + url)
+        saved_response = requests.get(
+            "https://web.archive.org/save/" + url, headers=WAYBACK_HEADERS, timeout=120
+        )
+        if saved_response.status_code == 429:
+            sleep(retry_after(saved_response))
+            continue
         saved_url = saved_response.url
         if saved_url.startswith("https://web.archive.org/web/"):
             # The site may redirect to a trailing-slash version of the url
             assert saved_url.rstrip("/").endswith(url.rstrip("/"))
             return saved_url
-        sleep(10)
+        sleep(SAVE_GAP)
     raise RuntimeError(f"Could not archive {url}")
 
 
@@ -76,7 +97,7 @@ if __name__ == "__main__":
     assert b"On branch main" not in subprocess.check_output(["git", "status"])
     for i, url in enumerate(load_urls()):
         if i > 0:
-            sleep(10)
+            sleep(SAVE_GAP)
 
         if "portal.research.lu.se" in url:
             project_data = lu_parse(url)

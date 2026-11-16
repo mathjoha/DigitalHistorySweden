@@ -10,19 +10,23 @@ and reports (without applying) changes in name/year/end for sites that
 have a parser. Run from src/:  uv run python check_links.py
 
     --apply-years   also write changed start/end years to projects.yaml
+    --rearchive     save a fresh snapshot of every live page and record it,
+                    skipping pages archived in the last RECENT_DAYS days
+
+Saves are paced for anonymous Save Page Now limits (3 per minute).
 """
 
 import re
 import sys
 import time
 from concurrent.futures import ThreadPoolExecutor
-from datetime import date
+from datetime import date, datetime
 
 import requests
 import yaml
 
 from get_gu import gu_parse
-from get_url import archive
+from get_url import SAVE_GAP, WAYBACK_HEADERS, archive, retry_after
 from get_lu import lu_parse
 from get_oru import oru_parse
 from get_su import su_parse
@@ -49,6 +53,10 @@ SOFT_404 = re.compile(
 HEADERS = {"User-Agent": "Mozilla/5.0 (link check; https://www.digital-history.se)"}
 # Prefer snapshots from around the original archiving run
 ARCHIVE_TIMESTAMP = "20241124"
+# Wayback lookup limits are undocumented; reports range from 24 to 60 per minute
+LOOKUP_GAP = 3
+# --rearchive skips pages that already have a snapshot this recent
+RECENT_DAYS = 30
 
 
 def is_live(url):
@@ -59,16 +67,17 @@ def is_live(url):
     return resp.status_code == 200 and not SOFT_404.search(resp.text[:20000])
 
 
-def find_archive(url):
+def find_archive(url, timestamp=ARCHIVE_TIMESTAMP):
     for attempt in range(4):
         try:
             resp = requests.get(
                 "https://archive.org/wayback/available",
-                params={"url": url, "timestamp": ARCHIVE_TIMESTAMP},
+                params={"url": url, "timestamp": timestamp},
+                headers=WAYBACK_HEADERS,
                 timeout=30,
             )
             if resp.status_code == 429:
-                time.sleep(10 * (attempt + 1))
+                time.sleep(retry_after(resp))
                 continue
             snapshot = resp.json().get("archived_snapshots", {}).get("closest")
             if snapshot and snapshot.get("available"):
@@ -77,6 +86,16 @@ def find_archive(url):
         except (requests.RequestException, ValueError):
             time.sleep(5)
     raise RuntimeError(f"Wayback lookup failed for {url}")
+
+
+def recent_archive(url):
+    """The newest snapshot of url if it is at most RECENT_DAYS old, else None."""
+    snapshot = find_archive(url, timestamp=date.today().strftime("%Y%m%d"))
+    match = snapshot and re.search(r"/web/(\d{8})", snapshot)
+    if not match:
+        return None
+    taken = datetime.strptime(match.group(1), "%Y%m%d").date()
+    return snapshot if (date.today() - taken).days <= RECENT_DAYS else None
 
 
 def find_changes(project):
@@ -109,18 +128,29 @@ if __name__ == "__main__":
     with ThreadPoolExecutor(6) as executor:
         results = list(executor.map(check, project_dicts))
 
-    # Sequential and paced to be gentle on archive.org
+    rearchive = "--rearchive" in sys.argv
+
+    # Sequential and paced to stay within archive.org's rate limits
     for project in project_dicts:
         if not project.get("archive"):
             project["archive"] = find_archive(project["url"])
-            time.sleep(1.5)
-        if not project["archive"] and project["url_status"] == "live":
-            try:
-                project["archive"] = archive(project["url"])
-                print(f"Archived {project['url']}")
-            except Exception as e:
-                print(f"Could not archive {project['url']}: {e}")
-            time.sleep(10)
+            time.sleep(LOOKUP_GAP)
+        if project["url_status"] != "live" or (project["archive"] and not rearchive):
+            continue
+        if rearchive:
+            recent = recent_archive(project["url"])
+            time.sleep(LOOKUP_GAP)
+            if recent:
+                project["archive"] = recent
+                continue
+        try:
+            project["archive"] = archive(project["url"])
+            print(f"Archived {project['url']}", flush=True)
+            # Save progress in case the run is interrupted
+            write_projects(project_dicts)
+        except Exception as e:
+            print(f"Could not archive {project['url']}: {e}", flush=True)
+        time.sleep(SAVE_GAP)
 
     if "--apply-years" in sys.argv:
         for project, changes in results:
