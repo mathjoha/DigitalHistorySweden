@@ -3,6 +3,7 @@
 For each project this records:
     url_status: live | dead
     archive:    closest Wayback Machine snapshot of the project page
+                (live pages without one are saved to the Wayback Machine)
     checked:    date of the check
 
 and reports (without applying) changes in name/year/end for sites that
@@ -19,6 +20,7 @@ import requests
 import yaml
 
 from get_gu import gu_parse
+from get_url import archive
 from get_lu import lu_parse
 from get_oru import oru_parse
 from get_su import su_parse
@@ -110,6 +112,13 @@ if __name__ == "__main__":
         if not project.get("archive"):
             project["archive"] = find_archive(project["url"])
             time.sleep(1.5)
+        if not project["archive"] and project["url_status"] == "live":
+            try:
+                project["archive"] = archive(project["url"])
+                print(f"Archived {project['url']}")
+            except Exception as e:
+                print(f"Could not archive {project['url']}: {e}")
+            time.sleep(10)
 
     write_projects(project_dicts)
 

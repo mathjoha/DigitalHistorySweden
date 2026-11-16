@@ -59,15 +59,17 @@ def load_urls():
                 assert b"failed" not in second
 
 
-def archive(url):
-    saved_response = requests.get("https://web.archive.org/save/" + url)
-    saved_url = saved_response.url
-    while not saved_url.startswith("https://web.archive.org/web/"):
-        sleep(10)
+def archive(url, attempts=10):
+    """Save url to the Wayback Machine and return the snapshot URL."""
+    for _ in range(attempts):
         saved_response = requests.get("https://web.archive.org/save/" + url)
         saved_url = saved_response.url
-
-    assert saved_url.endswith(url)
+        if saved_url.startswith("https://web.archive.org/web/"):
+            # The site may redirect to a trailing-slash version of the url
+            assert saved_url.rstrip("/").endswith(url.rstrip("/"))
+            return saved_url
+        sleep(10)
+    raise RuntimeError(f"Could not archive {url}")
 
 
 if __name__ == "__main__":

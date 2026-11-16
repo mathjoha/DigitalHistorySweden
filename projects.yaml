@@ -275,7 +275,8 @@
   url_status: live
   visit: <a href="https://www.gu.se/en/research/maritime-encounters">visit</a>
   year: 2022
-- checked: '2026-11-16'
+- archive: https://web.archive.org/web/20241123220121/https://www.manuscripta.se/
+  checked: '2026-11-16'
   end: 2026
   links: []
   name: Manuscripta
@@ -284,7 +285,8 @@
   url_status: live
   visit: <a href="https://www.manuscripta.se/">visit</a>
   year: 2022
-- checked: '2026-11-16'
+- archive: https://web.archive.org/web/20241124184335/https://portal.research.lu.se/en/projects/the-origin-of-horses-and-their-contribution-to-the-success-of-the
+  checked: '2026-11-16'
   end: 2026
   links: []
   name: The origin of horses and their contribution to the success of the Vikings
@@ -429,7 +431,8 @@
   url_status: live
   visit: <a href="https://portal.research.lu.se/sv/projects/srnb-en-databas-f%C3%B6r-svenskt-digitaliserat-tryck">visit</a>
   year: 2022
-- checked: '2026-11-16'
+- archive: https://web.archive.org/web/20241124200829/https://fou-anslag.raa.se/raa/default.asp?goto=raa.A&eid=Nzk1QjA4MDQxMDc5NUMwODAwMTA3ODQyMDgwMzAwMEIwMTE1Nzg3NDA0MDIwNTA0MDkwRjA3MDY1Mw==
+  checked: '2026-11-16'
   end: 2022
   links: []
   name: "Att skapa relationer genom det digitala museet: principer f\xF6r kurerat\
@@ -437,8 +440,8 @@
   town: "G\xF6teborg"
   url: https://fou-anslag.raa.se/raa/default.asp?goto=raa.A&eid=Nzk1QjA4MDQxMDc5NUMwODAwMTA3ODQyMDgwMzAwMEIwMTE1Nzg3NDA0MDIwNTA0MDkwRjA3MDY1Mw==
   url_status: dead
-  visit: "<span title=\"The project page is gone and no archived copy was found\"\
-    >\U0001FAA6</span>"
+  visit: "<span title=\"The project page is gone\">\U0001FAA6</span> <a href=\"https://web.archive.org/web/20241124200829/https://fou-anslag.raa.se/raa/default.asp?goto=raa.A&eid=Nzk1QjA4MDQxMDc5NUMwODAwMTA3ODQyMDgwMzAwMEIwMTE1Nzg3NDA0MDIwNTA0MDkwRjA3MDY1Mw==\"\
+    \ title=\"Archived copy\">\U0001F3DB\uFE0F archived</a>"
   year: 2022
 - archive: https://web.archive.org/web/20241124202046/https://fou-anslag.raa.se/raa/default.asp?goto=raa.A&eid=Nzk1QjA4MDQxMDc5NUMwODAwMTA3ODQyMDgwMzAwMEIwMTE1Nzg3NDA0MDIwNTAzMDcwMTA5MDY1Mg==
   checked: '2026-11-16'
@@ -600,7 +603,8 @@
   url_status: live
   visit: <a href="https://www.sweterror.se/">visit</a>
   year: 2021
-- checked: '2026-11-16'
+- archive: https://web.archive.org/web/20241124135231/https://www.uu.se/en/research/research-projects/project?query=2020-02625_VR
+  checked: '2026-11-16'
   end: 2024
   links: []
   name: The Biocultural Heritage of Sicilian Olive Trees
@@ -671,7 +675,8 @@
   url_status: live
   visit: <a href="https://portal.research.lu.se/en/projects/swedish-land-according-to-ownership-type-1718-1865">visit</a>
   year: 2021
-- checked: '2026-11-16'
+- archive: https://web.archive.org/web/20261116192609/https://portal.research.lu.se/en/projects/swinno-30-significant-swedish-technological-innovations-from-1970/
+  checked: '2026-11-16'
   end: 2025
   links: []
   name: SWINNO 3.0 Significant Swedish technological Innovations from 1970 until now
@@ -1135,7 +1140,8 @@
   url_status: live
   visit: <a href="https://www.uu.se/en/research/research-projects/project?query=2017-03204_VR">visit</a>
   year: 2018
-- checked: '2026-11-16'
+- archive: https://web.archive.org/web/20241124093637/https://www.uu.se/en/research/research-projects/project?query=IN17-0510:1_RJ
+  checked: '2026-11-16'
   end: 2020
   links: []
   name: 'The Gender and Work database [GaW]: an infrastructure for historical research
@@ -1495,11 +1501,11 @@
   name: SHAMAN (Sustaining Heritage Access through Multivalent ArchiviNg)
   town: "Bor\xE5s"
   url: https://www.hb.se/en/research/research-portal/projects/shaman-sustaining-heritage-access-through-multivalent-archiving/
-  url_status: dead
-  visit: "<span title=\"The project page is gone\">\U0001FAA6</span> <a href=\"https://web.archive.org/web/20241015195832/https://www.hb.se/en/research/research-portal/projects/shaman-sustaining-heritage-access-through-multivalent-archiving/\"\
-    \ title=\"Archived copy\">\U0001F3DB\uFE0F archived</a>"
+  url_status: live
+  visit: <a href="https://www.hb.se/en/research/research-portal/projects/shaman-sustaining-heritage-access-through-multivalent-archiving/">visit</a>
   year: 2008
-- checked: '2026-11-16'
+- archive: https://web.archive.org/web/20241124012504/https://www.uu.se/en/research/gender-and-work
+  checked: '2026-11-16'
   end: 2023
   links: []
   name: Gender and Work
