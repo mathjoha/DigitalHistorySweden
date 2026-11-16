@@ -50,18 +50,35 @@ def format_project(project_dict):
     else:
         result["links"] = [link.strip() for link in project_dict["links"]]
 
+    # Link-check fields, maintained by src/check_links.py
+    for key in ("archive", "url_status", "checked"):
+        if project_dict.get(key):
+            result[key] = project_dict[key]
+
     result["visit"] = " ".join(
-        f'<a href="{url}">visit</a>' for url in [result["url"]] + result["links"]
+        [visit_link(result)]
+        + [f'<a href="{url}">visit</a>' for url in result["links"]]
     )
 
     return result
 
 
-if __name__ == "__main__":
+def visit_link(project):
+    """Link to the project page, or to its archived copy if the page is dead."""
+    if project.get("url_status") != "dead":
+        return f'<a href="{project["url"]}">visit</a>'
+    if project.get("archive"):
+        return (
+            f'<span title="The project page is gone">🪦</span> '
+            f'<a href="{project["archive"]}" title="Archived copy">🏛️ archived</a>'
+        )
+    return '<span title="The project page is gone and no archived copy was found">🪦</span>'
+
+
+def write_projects(projects_dicts):
+    """Format, validate and sort projects, then write projects.yaml if changed."""
     with open(project_yaml_path, "r", encoding="utf8") as f:
         raw_yaml = f.read()
-
-    projects_dicts = yaml.safe_load(raw_yaml)
 
     projects_dicts = [format_project(project) for project in projects_dicts]
 
@@ -81,3 +98,8 @@ if __name__ == "__main__":
     if sorted_yaml != raw_yaml:
         with open(project_yaml_path, "w", encoding="utf8") as f:
             f.write(sorted_yaml)
+
+
+if __name__ == "__main__":
+    with open(project_yaml_path, "r", encoding="utf8") as f:
+        write_projects(yaml.safe_load(f))

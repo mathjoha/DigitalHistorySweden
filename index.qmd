@@ -178,7 +178,7 @@ function car (a) {
   table2
     .selectAll('div')
     .data(cardata.filter( (d) => (d.type != "conference")))
-    .join('div').html(d => `<h4>${d.name} <span style="float:right;"><a href="${d.url}">visit</a></span></h4><h5> ${d.town}<span style="float:right;">${d.year}-${d.end}</span></h5>`)
+    .join('div').html(d => `<h4>${d.name} <span style="float:right;">${visit_link(d)}</span></h4><h5> ${d.town}<span style="float:right;">${d.year}-${d.end}</span></h5>`)
 
 }
 ```
@@ -214,10 +214,19 @@ yaml.load(projaml).map((d) => ({
   type: 'project',
   year: d.year,
   end: d.end,
-  url: d.url
+  url: d.url,
+  url_status: d.url_status,
+  archive: d.archive
 
 }))
 )
+
+// Same markers as visit_link in proj_sort.py
+function visit_link(d) {
+  if (d.url_status != 'dead') return `<a href="${d.url}">visit</a>`
+  if (d.archive) return `<span title="The project page is gone">🪦</span> <a href="${d.archive}" title="Archived copy">🏛️ archived</a>`
+  return `<span title="The project page is gone and no archived copy was found">🪦</span>`
+}
 
 gathered_points = raw_points.sort((d) => (d.end, d.name))
 
