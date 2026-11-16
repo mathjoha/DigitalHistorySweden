@@ -27,7 +27,7 @@ def sort_order(project: dict):
     project["end"] = project["end"] if "end" in project.keys() else 9999
 
     if project["end"] < project["year"]:
-        raise ValueError("Project {project} ends before it starts")
+        raise ValueError(f"Project {project['name']!r} ends before it starts")
 
     return (
         -project["year"],

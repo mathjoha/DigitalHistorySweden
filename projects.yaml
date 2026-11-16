@@ -30,6 +30,16 @@
   url_status: live
   visit: <a href="https://portal.research.lu.se/en/projects/need-based-school-funding-a-path-to-promoting-good-working-condit">visit</a>
   year: 2024
+- archive: https://web.archive.org/web/20241124122152/https://www.su.se/forskning/forskningsprojekt/ai-i-runologins-tj%C3%A4nst
+  checked: '2026-11-16'
+  end: 2026
+  links: []
+  name: "AI i runologins tj\xE4nst"
+  town: Stockholm
+  url: https://www.su.se/forskning/forskningsprojekt/ai-i-runologins-tj%C3%A4nst
+  url_status: live
+  visit: <a href="https://www.su.se/forskning/forskningsprojekt/ai-i-runologins-tj%C3%A4nst">visit</a>
+  year: 2024
 - archive: https://web.archive.org/web/20241123203231/https://portal.research.lu.se/en/projects/the-state-advertises-visual-public-information-in-sweden-19301990
   checked: '2026-11-16'
   end: 2026
@@ -39,16 +49,6 @@
   url: https://portal.research.lu.se/en/projects/the-state-advertises-visual-public-information-in-sweden-19301990
   url_status: live
   visit: <a href="https://portal.research.lu.se/en/projects/the-state-advertises-visual-public-information-in-sweden-19301990">visit</a>
-  year: 2024
-- archive: https://web.archive.org/web/20241124122152/https://www.su.se/forskning/forskningsprojekt/ai-i-runologins-tj%C3%A4nst
-  checked: '2026-11-16'
-  end: 2025
-  links: []
-  name: "AI i runologins tj\xE4nst"
-  town: Stockholm
-  url: https://www.su.se/forskning/forskningsprojekt/ai-i-runologins-tj%C3%A4nst
-  url_status: live
-  visit: <a href="https://www.su.se/forskning/forskningsprojekt/ai-i-runologins-tj%C3%A4nst">visit</a>
   year: 2024
 - archive: https://web.archive.org/web/20241124202505/https://fou-anslag.raa.se/raa/default.asp?goto=raa.A&eid=Nzk1QjA4MDQxMDc5NUMwODAwMTA3ODQyMDgwMzAwMEIwMzE1Nzg3NDA0MDIwMzA2MDcwODAwMDY0Rg==
   checked: '2026-11-16'
@@ -93,6 +93,17 @@
   url_status: live
   visit: <a href="https://www.su.se/forskning/forskningsprojekt/nationell-forskarskola-i-digital-filologi">visit</a>
   year: 2023
+- archive: https://web.archive.org/web/20241124132230/https://portal.research.lu.se/en/projects/work-ageing-and-welfare-retirement-behaviour-in-sweden-before-the
+  checked: '2026-11-16'
+  end: 2027
+  links: []
+  name: 'Work, Ageing and Welfare: Retirement Behaviour in Sweden before the Modern
+    Pension System'
+  town: Lund
+  url: https://portal.research.lu.se/en/projects/work-ageing-and-welfare-retirement-behaviour-in-sweden-before-the
+  url_status: live
+  visit: <a href="https://portal.research.lu.se/en/projects/work-ageing-and-welfare-retirement-behaviour-in-sweden-before-the">visit</a>
+  year: 2023
 - archive: https://web.archive.org/web/20241123200017/https://www.uu.se/en/research/research-projects/project?query=IN22-0017_RJ
   checked: '2026-11-16'
   end: 2026
@@ -134,17 +145,6 @@
   url: https://www.su.se/forskning/forskningsprojekt/svenska-runstenar-f%C3%B6r-allm%C3%A4nheten
   url_status: live
   visit: <a href="https://www.su.se/forskning/forskningsprojekt/svenska-runstenar-f%C3%B6r-allm%C3%A4nheten">visit</a>
-  year: 2023
-- archive: https://web.archive.org/web/20241124132230/https://portal.research.lu.se/en/projects/work-ageing-and-welfare-retirement-behaviour-in-sweden-before-the
-  checked: '2026-11-16'
-  end: 2026
-  links: []
-  name: 'Work, Ageing and Welfare: Retirement Behaviour in Sweden before the Modern
-    Pension System'
-  town: Lund
-  url: https://portal.research.lu.se/en/projects/work-ageing-and-welfare-retirement-behaviour-in-sweden-before-the
-  url_status: live
-  visit: <a href="https://portal.research.lu.se/en/projects/work-ageing-and-welfare-retirement-behaviour-in-sweden-before-the">visit</a>
   year: 2023
 - archive: https://web.archive.org/web/20241124133528/https://www.umu.se/en/research/projects/hercul---prioritization-of-climate-threatened-cultural-heritage--attitudes-and-methods/
   checked: '2026-11-16'
@@ -244,16 +244,6 @@
   url_status: dead
   visit: "<span title=\"The project page is gone\">\U0001FAA6</span> <a href=\"https://web.archive.org/web/20241124203629/https://fou-anslag.raa.se/raa/default.asp?goto=raa.A&eid=Nzk1QjA4MDQxMDc5NUMwODAwMTA3ODQyMDgwMzAwMEIwMzE1Nzg3NDA0MDIwMzA1MDYwRTA3MDY1OA==\"\
     \ title=\"Archived copy\">\U0001F3DB\uFE0F archived</a>"
-  year: 2023
-- archive: https://web.archive.org/web/20241124094020/https://portal.research.lu.se/en/projects/house-dreams-from-folkhem-to-property-development/activities/
-  checked: '2026-11-16'
-  end: 2023
-  links: []
-  name: House Dreams. From Folkhem to Property Development
-  town: Lund
-  url: https://portal.research.lu.se/en/projects/house-dreams-from-folkhem-to-property-development/activities/
-  url_status: live
-  visit: <a href="https://portal.research.lu.se/en/projects/house-dreams-from-folkhem-to-property-development/activities/">visit</a>
   year: 2023
 - archive: https://web.archive.org/web/20241123220955/https://sea-treaties.org/
   checked: '2026-11-16'
@@ -520,6 +510,17 @@
   url_status: live
   visit: <a href="https://portal.research.lu.se/en/projects/swedish-labour-mobility-lab-structural-change-and-mobility-fricti">visit</a>
   year: 2021
+- archive: https://web.archive.org/web/20241124104039/https://portal.research.lu.se/en/projects/digital-integration-across-disciplines-advancing-cultural-heritag
+  checked: '2026-11-16'
+  end: 2026
+  links: []
+  name: 'Digital Integration Across Disciplines: Advancing Cultural Heritage Documentation
+    DIAD'
+  town: Lund
+  url: https://portal.research.lu.se/en/projects/digital-integration-across-disciplines-advancing-cultural-heritag
+  url_status: live
+  visit: <a href="https://portal.research.lu.se/en/projects/digital-integration-across-disciplines-advancing-cultural-heritag">visit</a>
+  year: 2021
 - archive: https://web.archive.org/web/20241124133420/https://portal.research.lu.se/en/projects/the-people-here-are-nosy-the-swedish-diplomats-physical-and-metap
   checked: '2026-11-16'
   end: 2025
@@ -573,6 +574,16 @@
   url_status: live
   visit: <a href="https://stockholmia.stockholm/forskning/projekt/stadens-ansikten/">visit</a>
   year: 2021
+- archive: https://web.archive.org/web/20241124135231/https://www.uu.se/en/research/research-projects/project?query=2020-02625_VR
+  checked: '2026-11-16'
+  end: 2025
+  links: []
+  name: The Biocultural Heritage of Sicilian Olive Trees
+  town: Uppsala
+  url: https://www.uu.se/en/research/research-projects/project?query=2020-02625_VR
+  url_status: live
+  visit: <a href="https://www.uu.se/en/research/research-projects/project?query=2020-02625_VR">visit</a>
+  year: 2021
 - archive: https://web.archive.org/web/20241124092809/https://www.gu.se/en/research/the-missing-link
   checked: '2026-11-16'
   end: 2025
@@ -602,27 +613,6 @@
   url: https://www.sweterror.se/
   url_status: live
   visit: <a href="https://www.sweterror.se/">visit</a>
-  year: 2021
-- archive: https://web.archive.org/web/20241124135231/https://www.uu.se/en/research/research-projects/project?query=2020-02625_VR
-  checked: '2026-11-16'
-  end: 2024
-  links: []
-  name: The Biocultural Heritage of Sicilian Olive Trees
-  town: Uppsala
-  url: https://www.uu.se/en/research/research-projects/project?query=2020-02625_VR
-  url_status: live
-  visit: <a href="https://www.uu.se/en/research/research-projects/project?query=2020-02625_VR">visit</a>
-  year: 2021
-- archive: https://web.archive.org/web/20241124104039/https://portal.research.lu.se/en/projects/digital-integration-across-disciplines-advancing-cultural-heritag
-  checked: '2026-11-16'
-  end: 2023
-  links: []
-  name: 'Digital Integration Across Disciplines: Advancing Cultural Heritage Documentation
-    DIAD'
-  town: Lund
-  url: https://portal.research.lu.se/en/projects/digital-integration-across-disciplines-advancing-cultural-heritag
-  url_status: live
-  visit: <a href="https://portal.research.lu.se/en/projects/digital-integration-across-disciplines-advancing-cultural-heritag">visit</a>
   year: 2021
 - archive: https://web.archive.org/web/20241202234101/https://www.gu.se/forskning/queerlit
   checked: '2026-11-16'
@@ -675,15 +665,35 @@
   url_status: live
   visit: <a href="https://portal.research.lu.se/en/projects/swedish-land-according-to-ownership-type-1718-1865">visit</a>
   year: 2021
+- archive: https://web.archive.org/web/20241124134051/https://portal.research.lu.se/en/projects/digitalhistorylund-2
+  checked: '2026-11-16'
+  end: 2026
+  links: []
+  name: DigitalHistory@Lund
+  town: Lund
+  url: https://portal.research.lu.se/en/projects/digitalhistorylund-2
+  url_status: live
+  visit: <a href="https://portal.research.lu.se/en/projects/digitalhistorylund-2">visit</a>
+  year: 2020
 - archive: https://web.archive.org/web/20261116192609/https://portal.research.lu.se/en/projects/swinno-30-significant-swedish-technological-innovations-from-1970/
   checked: '2026-11-16'
-  end: 2025
+  end: 2026
   links: []
   name: SWINNO 3.0 Significant Swedish technological Innovations from 1970 until now
   town: Lund
   url: https://portal.research.lu.se/en/projects/swinno-30-significant-swedish-technological-innovations-from-1970
   url_status: live
   visit: <a href="https://portal.research.lu.se/en/projects/swinno-30-significant-swedish-technological-innovations-from-1970">visit</a>
+  year: 2020
+- archive: https://web.archive.org/web/20241127015316/https://portal.research.lu.se/en/projects/house-dreams-from-folkhem-to-property-development
+  checked: '2026-11-16'
+  end: 2025
+  links: []
+  name: House Dreams. From Folkhem to Property Development
+  town: Lund
+  url: https://portal.research.lu.se/en/projects/house-dreams-from-folkhem-to-property-development
+  url_status: live
+  visit: <a href="https://portal.research.lu.se/en/projects/house-dreams-from-folkhem-to-property-development">visit</a>
   year: 2020
 - archive: https://web.archive.org/web/20241124134529/https://www.su.se/forskning/forskningsprojekt/heliga-birgittas-texter-p%C3%A5-fornsvenska
   checked: '2026-11-16'
@@ -724,16 +734,6 @@
   url: https://portal.research.lu.se/en/projects/cultural-evolution-of-texts
   url_status: live
   visit: <a href="https://portal.research.lu.se/en/projects/cultural-evolution-of-texts">visit</a>
-  year: 2020
-- archive: https://web.archive.org/web/20241124134051/https://portal.research.lu.se/en/projects/digitalhistorylund-2
-  checked: '2026-11-16'
-  end: 2023
-  links: []
-  name: DigitalHistory@Lund
-  town: Lund
-  url: https://portal.research.lu.se/en/projects/digitalhistorylund-2
-  url_status: live
-  visit: <a href="https://portal.research.lu.se/en/projects/digitalhistorylund-2">visit</a>
   year: 2020
 - archive: https://web.archive.org/web/20241123190407/https://portal.research.lu.se/en/projects/televising-information-audiovisual-communication-of-swedish-gover
   checked: '2026-11-16'
@@ -836,7 +836,7 @@
   year: 2020
 - archive: https://web.archive.org/web/20241124103927/https://www.uu.se/en/research/research-projects/project?query=2019-00767_VR
   checked: '2026-11-16'
-  end: 2029
+  end: 2030
   links: []
   name: New Methods and Concepts for a Practice-Oriented History
   town: Uppsala
@@ -928,6 +928,16 @@
   url_status: live
   visit: <a href="https://portal.research.lu.se/en/projects/i-fabrikernas-skugga-stadshantverkarna-f%C3%B6re-och-under-det-industr">visit</a>
   year: 2019
+- archive: https://web.archive.org/web/20241124121429/https://portal.research.lu.se/en/projects/labour-conflicts-by-location-18591938
+  checked: '2026-11-16'
+  end: 2022
+  links: []
+  name: "Labour Conflicts by location 1859\u20131938"
+  town: Lund
+  url: https://portal.research.lu.se/en/projects/labour-conflicts-by-location-18591938
+  url_status: live
+  visit: <a href="https://portal.research.lu.se/en/projects/labour-conflicts-by-location-18591938">visit</a>
+  year: 2019
 - archive: https://web.archive.org/web/20241123142425/https://www.uu.se/en/department/history-of-science-and-ideas/research/research-projects-and-programmes/closed-projects/merchants-of-enlightenment
   checked: '2026-11-16'
   end: 2022
@@ -959,16 +969,6 @@
   url_status: dead
   visit: "<span title=\"The project page is gone\">\U0001FAA6</span> <a href=\"https://web.archive.org/web/20241124122236/https://mau.diva-portal.org/smash/project.jsf?pid=project%3A2493&dswid=5638\"\
     \ title=\"Archived copy\">\U0001F3DB\uFE0F archived</a>"
-  year: 2019
-- archive: https://web.archive.org/web/20241124121429/https://portal.research.lu.se/en/projects/labour-conflicts-by-location-18591938
-  checked: '2026-11-16'
-  end: 2021
-  links: []
-  name: "Labour Conflicts by location 1859\u20131938"
-  town: Lund
-  url: https://portal.research.lu.se/en/projects/labour-conflicts-by-location-18591938
-  url_status: live
-  visit: <a href="https://portal.research.lu.se/en/projects/labour-conflicts-by-location-18591938">visit</a>
   year: 2019
 - archive: https://web.archive.org/web/20241124105130/https://www.gu.se/en/research/rock-art-in-three-dimensions-documentation-research-and-outreach
   checked: '2026-11-16'
@@ -1032,6 +1032,16 @@
   url_status: live
   visit: <a href="https://www.periegesis.org/en/">visit</a>
   year: 2018
+- archive: https://web.archive.org/web/20241124122503/https://portal.research.lu.se/en/projects/the-household-as-academy
+  checked: '2026-11-16'
+  end: 2025
+  links: []
+  name: The Household as Academy
+  town: Lund
+  url: https://portal.research.lu.se/en/projects/the-household-as-academy
+  url_status: live
+  visit: <a href="https://portal.research.lu.se/en/projects/the-household-as-academy">visit</a>
+  year: 2018
 - archive: https://web.archive.org/web/20241124104001/https://www.su.se/forskning/forskningsprojekt/naturlig-spr%C3%A5kbehandling-f%C3%B6r-digital-konsthistoria
   checked: '2026-11-16'
   end: 2024
@@ -1053,19 +1063,9 @@
   url_status: live
   visit: <a href="https://de-crypt.org/">visit</a>
   year: 2018
-- archive: https://web.archive.org/web/20241124122503/https://portal.research.lu.se/en/projects/the-household-as-academy
-  checked: '2026-11-16'
-  end: 2023
-  links: []
-  name: The Household as Academy
-  town: Lund
-  url: https://portal.research.lu.se/en/projects/the-household-as-academy
-  url_status: live
-  visit: <a href="https://portal.research.lu.se/en/projects/the-household-as-academy">visit</a>
-  year: 2018
 - archive: https://web.archive.org/web/20241124120401/https://www.uu.se/en/research/research-projects/project?query=2018-06064_VR
   checked: '2026-11-16'
-  end: 2022
+  end: 2023
   links: []
   name: "Swedish Caribbean Colonialism 1784\u20131878. Integrating, Classifying, Publishing\
     \ and Investigating Dispersed Swedish Colonial Archives"
@@ -1073,6 +1073,17 @@
   url: https://www.uu.se/en/research/research-projects/project?query=2018-06064_VR
   url_status: live
   visit: <a href="https://www.uu.se/en/research/research-projects/project?query=2018-06064_VR">visit</a>
+  year: 2018
+- archive: https://web.archive.org/web/20241124104705/https://www.uu.se/en/research/research-projects/project?query=2017-03204_VR
+  checked: '2026-11-16'
+  end: 2022
+  links: []
+  name: The Cost of Freedom? The Material Conditions of the Emergence of Civil Society
+    in Sweden during the 19th century
+  town: Uppsala
+  url: https://www.uu.se/en/research/research-projects/project?query=2017-03204_VR
+  url_status: live
+  visit: <a href="https://www.uu.se/en/research/research-projects/project?query=2017-03204_VR">visit</a>
   year: 2018
 - archive: https://web.archive.org/web/20241124104228/https://www.umu.se/en/research/projects/european-history-reloaded-curation-and-appropriation-of-digital-audiovisual-heritage/
   checked: '2026-11-16'
@@ -1128,17 +1139,6 @@
   url_status: dead
   visit: "<span title=\"The project page is gone\">\U0001FAA6</span> <a href=\"https://web.archive.org/web/20241124195622/https://fou-anslag.raa.se/raa/default.asp?goto=raa.A&eid=Nzk1QjA4MDQxMDc5NUMwODAwMTA3ODQyMDgwMzAwMDgwNzE1Nzg3NDA0MDEwMTA3MDYwMTA5MDY1RA==\"\
     \ title=\"Archived copy\">\U0001F3DB\uFE0F archived</a>"
-  year: 2018
-- archive: https://web.archive.org/web/20241124104705/https://www.uu.se/en/research/research-projects/project?query=2017-03204_VR
-  checked: '2026-11-16'
-  end: 2020
-  links: []
-  name: The Cost of Freedom? The Material Conditions of the Emergence of Civil Society
-    in Sweden during the 19th century
-  town: Uppsala
-  url: https://www.uu.se/en/research/research-projects/project?query=2017-03204_VR
-  url_status: live
-  visit: <a href="https://www.uu.se/en/research/research-projects/project?query=2017-03204_VR">visit</a>
   year: 2018
 - archive: https://web.archive.org/web/20241124093637/https://www.uu.se/en/research/research-projects/project?query=IN17-0510:1_RJ
   checked: '2026-11-16'

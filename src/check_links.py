@@ -8,6 +8,8 @@ For each project this records:
 
 and reports (without applying) changes in name/year/end for sites that
 have a parser. Run from src/:  uv run python check_links.py
+
+    --apply-years   also write changed start/end years to projects.yaml
 """
 
 import re
@@ -120,6 +122,12 @@ if __name__ == "__main__":
                 print(f"Could not archive {project['url']}: {e}")
             time.sleep(10)
 
+    if "--apply-years" in sys.argv:
+        for project, changes in results:
+            for key in ("year", "end"):
+                if key in changes:
+                    project[key] = changes[key][1]
+
     write_projects(project_dicts)
 
     dead = [p for p in project_dicts if p["url_status"] == "dead"]
@@ -136,7 +144,8 @@ if __name__ == "__main__":
 
     changed = [(p, c) for p, c in results if c]
     if changed:
-        print(f"\n{len(changed)} live pages differ from projects.yaml (not applied):")
+        applied = "years applied" if "--apply-years" in sys.argv else "not applied"
+        print(f"\n{len(changed)} live pages differ from projects.yaml ({applied}):")
         for p, c in changed:
             print(f"  {p['name'][:60]}")
             for key, value in c.items():
