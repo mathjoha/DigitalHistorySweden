@@ -11,7 +11,8 @@ have a parser. Run from src/:  uv run python check_links.py
 
     --apply-years   also write changed start/end years to projects.yaml
     --rearchive     save a fresh snapshot of every live page and record it,
-                    skipping pages archived in the last RECENT_DAYS days
+                    skipping pages whose recorded snapshot is from the last
+                    RECENT_DAYS days
 
 Saves are paced for anonymous Save Page Now limits (3 per minute).
 """
@@ -88,14 +89,19 @@ def find_archive(url, timestamp=ARCHIVE_TIMESTAMP):
     raise RuntimeError(f"Wayback lookup failed for {url}")
 
 
+def is_recent(snapshot):
+    """Whether a Wayback snapshot URL was captured in the last RECENT_DAYS days."""
+    match = snapshot and re.search(r"/web/(\d{8})", snapshot)
+    if not match:
+        return False
+    taken = datetime.strptime(match.group(1), "%Y%m%d").date()
+    return (date.today() - taken).days <= RECENT_DAYS
+
+
 def recent_archive(url):
     """The newest snapshot of url if it is at most RECENT_DAYS old, else None."""
     snapshot = find_archive(url, timestamp=date.today().strftime("%Y%m%d"))
-    match = snapshot and re.search(r"/web/(\d{8})", snapshot)
-    if not match:
-        return None
-    taken = datetime.strptime(match.group(1), "%Y%m%d").date()
-    return snapshot if (date.today() - taken).days <= RECENT_DAYS else None
+    return snapshot if is_recent(snapshot) else None
 
 
 def find_changes(project):
@@ -137,19 +143,24 @@ if __name__ == "__main__":
             time.sleep(LOOKUP_GAP)
         if project["url_status"] != "live" or (project["archive"] and not rearchive):
             continue
-        if rearchive:
-            recent = recent_archive(project["url"])
-            time.sleep(LOOKUP_GAP)
-            if recent:
-                project["archive"] = recent
-                continue
+        # The recorded snapshot's own timestamp says when we last archived it
+        if rearchive and is_recent(project["archive"]):
+            continue
         try:
             project["archive"] = archive(project["url"])
             print(f"Archived {project['url']}", flush=True)
             # Save progress in case the run is interrupted
             write_projects(project_dicts)
         except Exception as e:
-            print(f"Could not archive {project['url']}: {e}", flush=True)
+            # A dropped connection can still have produced a capture
+            time.sleep(LOOKUP_GAP)
+            recent = recent_archive(project["url"])
+            if recent:
+                project["archive"] = recent
+                write_projects(project_dicts)
+                print(f"Archived {project['url']} (found after: {e})", flush=True)
+            else:
+                print(f"Could not archive {project['url']}: {e}", flush=True)
         time.sleep(SAVE_GAP)
 
     if "--apply-years" in sys.argv:

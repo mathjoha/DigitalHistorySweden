@@ -87,10 +87,12 @@ def archive(url, attempts=3):
         saved_url = saved_response.url
         if saved_url.startswith("https://web.archive.org/web/"):
             # The site may redirect to a trailing-slash version of the url
-            assert saved_url.rstrip("/").endswith(url.rstrip("/"))
+            if not saved_url.rstrip("/").endswith(url.rstrip("/")):
+                raise RuntimeError(f"Snapshot is of another page: {saved_url}")
             return saved_url
         sleep(SAVE_GAP)
-    raise RuntimeError(f"Could not archive {url}")
+    # 520: the Wayback Machine could not fetch the page from its site
+    raise RuntimeError(f"Save Page Now answered HTTP {saved_response.status_code}")
 
 
 if __name__ == "__main__":
