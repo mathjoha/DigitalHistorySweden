@@ -17,6 +17,7 @@ from get_umu import umu_parse
 from get_uu import uu_parse
 from paths import projects, url_file
 from project_to_yaml import write_project
+from url_tools import host
 
 
 def load_urls():
@@ -86,9 +87,10 @@ def archive(url, attempts=3):
             continue
         saved_url = saved_response.url
         if saved_url.startswith("https://web.archive.org/web/"):
-            # The site may redirect to a trailing-slash version of the url
-            if not saved_url.rstrip("/").endswith(url.rstrip("/")):
-                raise RuntimeError(f"Snapshot is of another page: {saved_url}")
+            # Accept redirects within the same site (trailing slash, welcome page)
+            target = saved_url.split("/", 5)[5]
+            if host(target) != host(url):
+                raise RuntimeError(f"Snapshot is of another site: {saved_url}")
             return saved_url
         sleep(SAVE_GAP)
     # 520: the Wayback Machine could not fetch the page from its site

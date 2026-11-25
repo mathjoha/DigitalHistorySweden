@@ -6,7 +6,9 @@ For each project this records:
                 (live pages without one are saved to the Wayback Machine)
     checked:    date of the check
 
-and reports (without applying) changes in name/year/end for sites that
+If a page has moved (redirects to a different page, not just a trailing
+slash or similar), url is updated and the old one kept in previous_urls.
+It also reports (without applying) changes in name/year/end for sites that
 have a parser. Run from src/:  uv run python check_links.py
 
     --apply-years   also write changed start/end years to projects.yaml
@@ -34,6 +36,7 @@ from get_su import su_parse
 from get_umu import umu_parse
 from get_uu import uu_parse
 from paths import projects, root
+from url_tools import moved_to
 
 sys.path.insert(0, str(root))
 from proj_sort import write_projects  # noqa: E402
@@ -60,12 +63,14 @@ LOOKUP_GAP = 3
 RECENT_DAYS = 30
 
 
-def is_live(url):
+def fetch(url):
+    """Whether url is live, and the address it ends up at after redirects."""
     try:
         resp = requests.get(url, headers=HEADERS, timeout=25)
     except requests.RequestException:
-        return False
-    return resp.status_code == 200 and not SOFT_404.search(resp.text[:20000])
+        return False, url
+    live = resp.status_code == 200 and not SOFT_404.search(resp.text[:20000])
+    return live, resp.url
 
 
 def find_archive(url, timestamp=ARCHIVE_TIMESTAMP):
@@ -121,10 +126,15 @@ def find_changes(project):
 
 
 def check(project):
-    project["url_status"] = "live" if is_live(project["url"]) else "dead"
+    live, final_url = fetch(project["url"])
+    project["url_status"] = "live" if live else "dead"
     project["checked"] = date.today().isoformat()
-    changes = find_changes(project) if project["url_status"] == "live" else {}
-    return project, changes
+    moved = live and moved_to(project["url"], final_url)
+    if moved:
+        project["previous_urls"] = project.get("previous_urls", []) + [project["url"]]
+        project["url"] = moved
+    changes = find_changes(project) if live else {}
+    return project, changes, bool(moved)
 
 
 if __name__ == "__main__":
@@ -135,12 +145,20 @@ if __name__ == "__main__":
         results = list(executor.map(check, project_dicts))
 
     rearchive = "--rearchive" in sys.argv
+    moved_ids = {id(project) for project, _, moved in results if moved}
 
     # Sequential and paced to stay within archive.org's rate limits
     for project in project_dicts:
         if not project.get("archive"):
             project["archive"] = find_archive(project["url"])
             time.sleep(LOOKUP_GAP)
+        if id(project) in moved_ids:
+            # The new address may already have been archived
+            recent = recent_archive(project["url"])
+            time.sleep(LOOKUP_GAP)
+            if recent:
+                project["archive"] = recent
+                continue
         if project["url_status"] != "live" or (project["archive"] and not rearchive):
             continue
         # The recorded snapshot's own timestamp says when we last archived it
@@ -164,7 +182,7 @@ if __name__ == "__main__":
         time.sleep(SAVE_GAP)
 
     if "--apply-years" in sys.argv:
-        for project, changes in results:
+        for project, changes, _ in results:
             for key in ("year", "end"):
                 if key in changes:
                     project[key] = changes[key][1]
@@ -183,7 +201,13 @@ if __name__ == "__main__":
         for p in no_archive:
             print(f"  {p['url_status']:4} {p['url']}")
 
-    changed = [(p, c) for p, c in results if c]
+    moved = [p for p, _, m in results if m]
+    if moved:
+        print(f"\n{len(moved)} project pages have moved (url updated):")
+        for p in moved:
+            print(f"  {p['previous_urls'][-1]}\n    -> {p['url']}")
+
+    changed = [(p, c) for p, c, _ in results if c]
     if changed:
         applied = "years applied" if "--apply-years" in sys.argv else "not applied"
         print(f"\n{len(changed)} live pages differ from projects.yaml ({applied}):")

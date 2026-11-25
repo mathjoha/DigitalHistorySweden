@@ -51,7 +51,7 @@ def format_project(project_dict):
         result["links"] = [link.strip() for link in project_dict["links"]]
 
     # Link-check fields, maintained by src/check_links.py
-    for key in ("archive", "url_status", "checked"):
+    for key in ("archive", "url_status", "checked", "previous_urls"):
         if project_dict.get(key):
             result[key] = project_dict[key]
 

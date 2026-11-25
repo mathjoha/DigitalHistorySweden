@@ -4,20 +4,24 @@
   links: []
   name: "Den skrivna lettiskans sv\xE5ra f\xF6delse genom \xF6vers\xE4ttning p\xE5\
     \ 1600-talet"
+  previous_urls:
+  - https://www.su.se/forskning/forskningsprojekt/den-skrivna-lettiskans-sv%C3%A5ra-f%C3%B6delse-genom-%C3%B6vers%C3%A4ttning-p%C3%A5-1600-talet
   town: Stockholm
-  url: https://www.su.se/forskning/forskningsprojekt/den-skrivna-lettiskans-sv%C3%A5ra-f%C3%B6delse-genom-%C3%B6vers%C3%A4ttning-p%C3%A5-1600-talet
+  url: https://www.su.se/forskning/forskningskatalog/forskningsprojekt/a/den-skrivna-lettiskans-svara-fodelse-genom-oversattning-pa-1600-talet
   url_status: live
-  visit: <a href="https://www.su.se/forskning/forskningsprojekt/den-skrivna-lettiskans-sv%C3%A5ra-f%C3%B6delse-genom-%C3%B6vers%C3%A4ttning-p%C3%A5-1600-talet">visit</a>
+  visit: <a href="https://www.su.se/forskning/forskningskatalog/forskningsprojekt/a/den-skrivna-lettiskans-svara-fodelse-genom-oversattning-pa-1600-talet">visit</a>
   year: 2024
-- archive: https://web.archive.org/web/20241123142522/https://contentiousgatherings.github.io/website/
+- archive: https://web.archive.org/web/20261116200440/https://www.contentiousgatherings.se/
   checked: '2026-11-17'
   end: 2028
   links: []
   name: De Stridbara Svenskarna
+  previous_urls:
+  - https://contentiousgatherings.github.io/website/
   town: Lund
-  url: https://contentiousgatherings.github.io/website/
+  url: https://www.contentiousgatherings.se/
   url_status: live
-  visit: <a href="https://contentiousgatherings.github.io/website/">visit</a>
+  visit: <a href="https://www.contentiousgatherings.se/">visit</a>
   year: 2024
 - archive: https://web.archive.org/web/20261116200604/https://portal.research.lu.se/en/projects/need-based-school-funding-a-path-to-promoting-good-working-condit/
   checked: '2026-11-17'
@@ -30,15 +34,17 @@
   url_status: live
   visit: <a href="https://portal.research.lu.se/en/projects/need-based-school-funding-a-path-to-promoting-good-working-condit">visit</a>
   year: 2024
-- archive: https://web.archive.org/web/20241124122152/https://www.su.se/forskning/forskningsprojekt/ai-i-runologins-tj%C3%A4nst
+- archive: https://web.archive.org/web/20261116200654/https://www.su.se/forskning/forskningskatalog/forskningsprojekt/9/ai-i-runologins-tjanst
   checked: '2026-11-17'
   end: 2026
   links: []
   name: "AI i runologins tj\xE4nst"
+  previous_urls:
+  - https://www.su.se/forskning/forskningsprojekt/ai-i-runologins-tj%C3%A4nst
   town: Stockholm
-  url: https://www.su.se/forskning/forskningsprojekt/ai-i-runologins-tj%C3%A4nst
+  url: https://www.su.se/forskning/forskningskatalog/forskningsprojekt/9/ai-i-runologins-tjanst
   url_status: live
-  visit: <a href="https://www.su.se/forskning/forskningsprojekt/ai-i-runologins-tj%C3%A4nst">visit</a>
+  visit: <a href="https://www.su.se/forskning/forskningskatalog/forskningsprojekt/9/ai-i-runologins-tjanst">visit</a>
   year: 2024
 - archive: https://web.archive.org/web/20261116200735/https://portal.research.lu.se/en/projects/the-state-advertises-visual-public-information-in-sweden-19301990/
   checked: '2026-11-17'
@@ -83,15 +89,17 @@
   url_status: live
   visit: <a href="https://www.oru.se/english/research/research-projects/rp/?rdb=p2549">visit</a>
   year: 2023
-- archive: https://web.archive.org/web/20241124104515/https://www.su.se/forskning/forskningsprojekt/nationell-forskarskola-i-digital-filologi
+- archive: https://web.archive.org/web/20261116200946/https://www.su.se/forskning/forskningskatalog/forskningsprojekt/a/nationell-forskarskola-i-digital-filologi
   checked: '2026-11-17'
   end: 2027
   links: []
   name: Nationell forskarskola i digital filologi
+  previous_urls:
+  - https://www.su.se/forskning/forskningsprojekt/nationell-forskarskola-i-digital-filologi
   town: Stockholm
-  url: https://www.su.se/forskning/forskningsprojekt/nationell-forskarskola-i-digital-filologi
+  url: https://www.su.se/forskning/forskningskatalog/forskningsprojekt/a/nationell-forskarskola-i-digital-filologi
   url_status: live
-  visit: <a href="https://www.su.se/forskning/forskningsprojekt/nationell-forskarskola-i-digital-filologi">visit</a>
+  visit: <a href="https://www.su.se/forskning/forskningskatalog/forskningsprojekt/a/nationell-forskarskola-i-digital-filologi">visit</a>
   year: 2023
 - archive: https://web.archive.org/web/20261116200950/https://portal.research.lu.se/en/projects/work-ageing-and-welfare-retirement-behaviour-in-sweden-before-the/
   checked: '2026-11-17'
@@ -136,15 +144,17 @@
   url_status: live
   visit: <a href="https://portal.research.lu.se/en/projects/surnames-and-social-mobility-across-three-centuries">visit</a>
   year: 2023
-- archive: https://web.archive.org/web/20241124105241/https://www.su.se/forskning/forskningsprojekt/svenska-runstenar-f%C3%B6r-allm%C3%A4nheten
+- archive: https://web.archive.org/web/20261116201252/https://www.su.se/forskning/forskningskatalog/forskningsprojekt/e/svenska-runstenar-for-allmanheten
   checked: '2026-11-17'
   end: 2026
   links: []
   name: "Svenska runstenar f\xF6r allm\xE4nheten"
+  previous_urls:
+  - https://www.su.se/forskning/forskningsprojekt/svenska-runstenar-f%C3%B6r-allm%C3%A4nheten
   town: Stockholm
-  url: https://www.su.se/forskning/forskningsprojekt/svenska-runstenar-f%C3%B6r-allm%C3%A4nheten
+  url: https://www.su.se/forskning/forskningskatalog/forskningsprojekt/e/svenska-runstenar-for-allmanheten
   url_status: live
-  visit: <a href="https://www.su.se/forskning/forskningsprojekt/svenska-runstenar-f%C3%B6r-allm%C3%A4nheten">visit</a>
+  visit: <a href="https://www.su.se/forskning/forskningskatalog/forskningsprojekt/e/svenska-runstenar-for-allmanheten">visit</a>
   year: 2023
 - archive: https://web.archive.org/web/20261116201412/https://www.umu.se/en/research/projects/hercul---prioritization-of-climate-threatened-cultural-heritage--attitudes-and-methods/
   checked: '2026-11-17'
@@ -161,10 +171,12 @@
   end: 2025
   links: []
   name: "Museers digitalisering - hur f\xF6r\xE4ndrar det l\xE4randet?"
+  previous_urls:
+  - https://www.su.se/forskning/forskningsprojekt/museers-digitalisering-hur-f%C3%B6r%C3%A4ndrar-det-l%C3%A4randet
   town: Stockholm
-  url: https://www.su.se/forskning/forskningsprojekt/museers-digitalisering-hur-f%C3%B6r%C3%A4ndrar-det-l%C3%A4randet
+  url: https://www.su.se/forskning/forskningskatalog/forskningsprojekt/6/museers-digitalisering---hur-forandrar-det-larandet
   url_status: live
-  visit: <a href="https://www.su.se/forskning/forskningsprojekt/museers-digitalisering-hur-f%C3%B6r%C3%A4ndrar-det-l%C3%A4randet">visit</a>
+  visit: <a href="https://www.su.se/forskning/forskningskatalog/forskningsprojekt/6/museers-digitalisering---hur-forandrar-det-larandet">visit</a>
   year: 2023
 - archive: https://web.archive.org/web/20241124195545/https://fou-anslag.raa.se/raa/default.asp?goto=raa.A&eid=Nzk1QjA4MDQxMDc5NUMwODAwMTA3ODQyMDgwMzAwMEIwMzE1Nzg3NDA0MDIwMzA3MDgwQjA4MDY1OA==
   checked: '2026-11-17'
@@ -301,10 +313,12 @@
   end: 2025
   links: []
   name: "Ett fastighetesprisindex f\xF6r G\xF6teborg 1637\u20131875"
+  previous_urls:
+  - https://www.su.se/forskning/forskningsprojekt/ett-fastighetesprisindex-f%C3%B6r-g%C3%B6teborg-1637-1875
   town: Stockholm
-  url: https://www.su.se/forskning/forskningsprojekt/ett-fastighetesprisindex-f%C3%B6r-g%C3%B6teborg-1637-1875
+  url: https://www.su.se/forskning/forskningskatalog/forskningsprojekt/3/ett-fastighetesprisindex-for-goteborg-1637-1875
   url_status: live
-  visit: <a href="https://www.su.se/forskning/forskningsprojekt/ett-fastighetesprisindex-f%C3%B6r-g%C3%B6teborg-1637-1875">visit</a>
+  visit: <a href="https://www.su.se/forskning/forskningskatalog/forskningsprojekt/3/ett-fastighetesprisindex-for-goteborg-1637-1875">visit</a>
   year: 2022
 - archive: https://web.archive.org/web/20261116202229/https://portal.research.lu.se/en/projects/facing-the-past-public-history-for-stronger-europe/
   checked: '2026-11-17'
@@ -401,15 +415,17 @@
   url_status: live
   visit: <a href="https://www.gu.se/forskning/jubileumsarkivet-inledande-inventering-digitalisering-och-analys-av-goteborgs-universitetsbiblioteks-samling-om-stadens-300-arsjubileum-1923">visit</a>
   year: 2022
-- archive: https://web.archive.org/web/20241124120937/https://www.su.se/forskning/forskningsprojekt/lexikon-%C3%B6ver-nordens-medeltida-lagspr%C3%A5k-2-0
+- archive: https://web.archive.org/web/20261116212301/https://www.su.se/forskning/forskningskatalog/forskningsprojekt/1/lexikon-over-nordens-medeltida-lagsprak-2.0
   checked: '2026-11-17'
   end: 2023
   links: []
   name: "Lexikon \xF6ver Nordens medeltida lagspr\xE5k 2.0"
+  previous_urls:
+  - https://www.su.se/forskning/forskningsprojekt/lexikon-%C3%B6ver-nordens-medeltida-lagspr%C3%A5k-2-0
   town: Stockholm
-  url: https://www.su.se/forskning/forskningsprojekt/lexikon-%C3%B6ver-nordens-medeltida-lagspr%C3%A5k-2-0
+  url: https://www.su.se/forskning/forskningskatalog/forskningsprojekt/1/lexikon-over-nordens-medeltida-lagsprak-2.0
   url_status: live
-  visit: <a href="https://www.su.se/forskning/forskningsprojekt/lexikon-%C3%B6ver-nordens-medeltida-lagspr%C3%A5k-2-0">visit</a>
+  visit: <a href="https://www.su.se/forskning/forskningskatalog/forskningsprojekt/1/lexikon-over-nordens-medeltida-lagsprak-2.0">visit</a>
   year: 2022
 - archive: https://web.archive.org/web/20261116203124/https://portal.research.lu.se/sv/projects/srnb-en-databas-f%C3%B6r-svenskt-digitaliserat-tryck/
   checked: '2026-11-17'
@@ -542,16 +558,18 @@
   url_status: live
   visit: <a href="https://portal.research.lu.se/en/projects/beyond-ports-movement-and-connectivity-in-the-roman-mediterranean">visit</a>
   year: 2021
-- archive: https://web.archive.org/web/20241124121117/https://portal.research.lu.se/en/projects/crafting-war-memories-art-and-affect-in-ukrainian-virtual-museums
+- archive: https://web.archive.org/web/20261116203508/https://portal.research.lu.se/en/projects/war-memorialisation-and-digitality-mnemonic-practices-of-ukrainia/
   checked: '2026-11-17'
   end: 2025
   links: []
   name: 'Crafting war memories: Art and Affect in Ukrainian Virtual Museums since
     2014'
+  previous_urls:
+  - https://portal.research.lu.se/en/projects/crafting-war-memories-art-and-affect-in-ukrainian-virtual-museums
   town: Lund
-  url: https://portal.research.lu.se/en/projects/crafting-war-memories-art-and-affect-in-ukrainian-virtual-museums
+  url: https://portal.research.lu.se/en/projects/war-memorialisation-and-digitality-mnemonic-practices-of-ukrainia/
   url_status: live
-  visit: <a href="https://portal.research.lu.se/en/projects/crafting-war-memories-art-and-affect-in-ukrainian-virtual-museums">visit</a>
+  visit: <a href="https://portal.research.lu.se/en/projects/war-memorialisation-and-digitality-mnemonic-practices-of-ukrainia/">visit</a>
   year: 2021
 - archive: https://web.archive.org/web/20241123142527/https://wasp-hs.org/project/quantifying-culture-a-study-of-ai-and-cultural-heritage-collections/
   checked: '2026-11-17'
@@ -564,15 +582,17 @@
   visit: "<span title=\"The project page is gone\">\U0001FAA6</span> <a href=\"https://web.archive.org/web/20241123142527/https://wasp-hs.org/project/quantifying-culture-a-study-of-ai-and-cultural-heritage-collections/\"\
     \ title=\"Archived copy\">\U0001F3DB\uFE0F archived</a>"
   year: 2021
-- archive: https://web.archive.org/web/20241124172647/https://stockholmia.stockholm/forskning/projekt/stadens-ansikten/
+- archive: https://web.archive.org/web/20261116203634/https://stockholmia.stockholm/forskning/stockholmias-forskningsuppdrag/projekt/stadens-ansikten/
   checked: '2026-11-17'
   end: 2025
   links: []
   name: Stadens ansikten. Visuell kultur och social struktur i Stockholm 1880- 1930
+  previous_urls:
+  - https://stockholmia.stockholm/forskning/projekt/stadens-ansikten/
   town: Stockholm
-  url: https://stockholmia.stockholm/forskning/projekt/stadens-ansikten/
+  url: https://stockholmia.stockholm/forskning/stockholmias-forskningsuppdrag/projekt/stadens-ansikten/
   url_status: live
-  visit: <a href="https://stockholmia.stockholm/forskning/projekt/stadens-ansikten/">visit</a>
+  visit: <a href="https://stockholmia.stockholm/forskning/stockholmias-forskningsuppdrag/projekt/stadens-ansikten/">visit</a>
   year: 2021
 - archive: https://web.archive.org/web/20261116212653/https://www.uu.se/en/research/research-projects/project?query=2020-02625_VR
   checked: '2026-11-17'
@@ -624,15 +644,17 @@
   url_status: live
   visit: <a href="https://www.gu.se/forskning/queerlit">visit</a>
   year: 2021
-- archive: https://web.archive.org/web/20241124105350/https://www.su.se/forskning/forskningsprojekt/f%C3%B6rfattarens-hand-till-handskriftens-litteraturhistoria
+- archive: https://web.archive.org/web/20261116204317/https://www.su.se/forskning/forskningskatalog/forskningsprojekt/a/forfattarens-hand-till-handskriftens-litteraturhistoria
   checked: '2026-11-17'
   end: 2022
   links: []
   name: "F\xF6rfattarens hand: Till handskriftens litteraturhistoria"
+  previous_urls:
+  - https://www.su.se/forskning/forskningsprojekt/f%C3%B6rfattarens-hand-till-handskriftens-litteraturhistoria
   town: Stockholm
-  url: https://www.su.se/forskning/forskningsprojekt/f%C3%B6rfattarens-hand-till-handskriftens-litteraturhistoria
+  url: https://www.su.se/forskning/forskningskatalog/forskningsprojekt/a/forfattarens-hand-till-handskriftens-litteraturhistoria
   url_status: live
-  visit: <a href="https://www.su.se/forskning/forskningsprojekt/f%C3%B6rfattarens-hand-till-handskriftens-litteraturhistoria">visit</a>
+  visit: <a href="https://www.su.se/forskning/forskningskatalog/forskningsprojekt/a/forfattarens-hand-till-handskriftens-litteraturhistoria">visit</a>
   year: 2021
 - archive: https://web.archive.org/web/20261116204408/https://portal.research.lu.se/en/projects/historical-research-and-digitization-of-rare-books/
   checked: '2026-11-17'
@@ -695,15 +717,17 @@
   url_status: live
   visit: <a href="https://portal.research.lu.se/en/projects/house-dreams-from-folkhem-to-property-development">visit</a>
   year: 2020
-- archive: https://web.archive.org/web/20241124134529/https://www.su.se/forskning/forskningsprojekt/heliga-birgittas-texter-p%C3%A5-fornsvenska
+- archive: https://web.archive.org/web/20261116204720/https://www.su.se/forskning/forskningskatalog/forskningsprojekt/9/heliga-birgittas-texter-pa-fornsvenska-
   checked: '2026-11-17'
   end: 2024
   links: []
   name: "Heliga Birgittas texter p\xE5 fornsvenska"
+  previous_urls:
+  - https://www.su.se/forskning/forskningsprojekt/heliga-birgittas-texter-p%C3%A5-fornsvenska
   town: Stockholm
-  url: https://www.su.se/forskning/forskningsprojekt/heliga-birgittas-texter-p%C3%A5-fornsvenska
+  url: https://www.su.se/forskning/forskningskatalog/forskningsprojekt/9/heliga-birgittas-texter-pa-fornsvenska-
   url_status: live
-  visit: <a href="https://www.su.se/forskning/forskningsprojekt/heliga-birgittas-texter-p%C3%A5-fornsvenska">visit</a>
+  visit: <a href="https://www.su.se/forskning/forskningskatalog/forskningsprojekt/9/heliga-birgittas-texter-pa-fornsvenska-">visit</a>
   year: 2020
 - archive: https://web.archive.org/web/20261116204804/https://inidun.github.io/
   checked: '2026-11-17'
@@ -875,15 +899,17 @@
   url_status: live
   visit: <a href="https://portal.research.lu.se/en/projects/the-swedish-transition-to-equality-income-inequality-with-new-mic">visit</a>
   year: 2019
-- archive: https://web.archive.org/web/20241124132332/https://www.su.se/forskning/forskningsprojekt/ancient-images-2-0-a-digital-edition-of-the-gotlandic-picture-stones
+- archive: https://web.archive.org/web/20261116205717/https://www.su.se/forskning/forskningskatalog/forskningsprojekt/4/ancient-images-2.0.-a-digital-edition-of-the-gotlandic-picture-stones
   checked: '2026-11-17'
   end: 2023
   links: []
   name: Ancient images 2.0. A digital edition of the gotlandic picture stones
+  previous_urls:
+  - https://www.su.se/forskning/forskningsprojekt/ancient-images-2-0-a-digital-edition-of-the-gotlandic-picture-stones
   town: Stockholm
-  url: https://www.su.se/forskning/forskningsprojekt/ancient-images-2-0-a-digital-edition-of-the-gotlandic-picture-stones
+  url: https://www.su.se/forskning/forskningskatalog/forskningsprojekt/4/ancient-images-2.0.-a-digital-edition-of-the-gotlandic-picture-stones
   url_status: live
-  visit: <a href="https://www.su.se/forskning/forskningsprojekt/ancient-images-2-0-a-digital-edition-of-the-gotlandic-picture-stones">visit</a>
+  visit: <a href="https://www.su.se/forskning/forskningskatalog/forskningsprojekt/4/ancient-images-2.0.-a-digital-edition-of-the-gotlandic-picture-stones">visit</a>
   year: 2019
 - archive: https://web.archive.org/web/20261116205727/https://www.umu.se/en/research/projects/welfare-state-analytics.-text-mining-and-modeling-swedish-politics-media--culture-1945-1989-westac-/
   checked: '2026-11-17'
@@ -1017,20 +1043,24 @@
   end: 2026
   links: []
   name: "60 \xE5r av global utveckling och milj\xF6f\xF6r\xE4ndringar 1939\u20131999"
+  previous_urls:
+  - https://www.su.se/forskning/forskningsprojekt/60-%C3%A5r-av-global-utveckling-och-milj%C3%B6f%C3%B6r%C3%A4ndringar-1939-1999
   town: Stockholm
-  url: https://www.su.se/forskning/forskningsprojekt/60-%C3%A5r-av-global-utveckling-och-milj%C3%B6f%C3%B6r%C3%A4ndringar-1939-1999
+  url: https://www.su.se/forskning/forskningskatalog/forskningsprojekt/f/60-ar-av-global-utveckling-och-miljoforandringar-1939-1999
   url_status: live
-  visit: <a href="https://www.su.se/forskning/forskningsprojekt/60-%C3%A5r-av-global-utveckling-och-milj%C3%B6f%C3%B6r%C3%A4ndringar-1939-1999">visit</a>
+  visit: <a href="https://www.su.se/forskning/forskningskatalog/forskningsprojekt/f/60-ar-av-global-utveckling-och-miljoforandringar-1939-1999">visit</a>
   year: 2018
-- archive: https://web.archive.org/web/20241123142449/https://www.periegesis.org/en/
+- archive: https://web.archive.org/web/20261030002755/https://periegesis.abm.uu.se/en/
   checked: '2026-11-17'
   end: 2026
   links: []
   name: Digital Periegesis
+  previous_urls:
+  - https://www.periegesis.org/en/
   town: Uppsala
-  url: https://www.periegesis.org/en/
+  url: https://periegesis.abm.uu.se/en/
   url_status: live
-  visit: <a href="https://www.periegesis.org/en/">visit</a>
+  visit: <a href="https://periegesis.abm.uu.se/en/">visit</a>
   year: 2018
 - archive: https://web.archive.org/web/20261116210903/https://portal.research.lu.se/en/projects/the-household-as-academy/
   checked: '2026-11-17'
@@ -1096,7 +1126,7 @@
   url_status: live
   visit: <a href="https://www.umu.se/en/research/projects/european-history-reloaded-curation-and-appropriation-of-digital-audiovisual-heritage/">visit</a>
   year: 2018
-- archive: https://web.archive.org/web/20241124104737/https://www.uu.se/en/research/research-projects/project?query=IN17-0954:1_RJ
+- archive: https://web.archive.org/web/20261117043315/https://www.uu.se/en/research/research-projects/project?query=IN17-0954:1_RJ
   checked: '2026-11-17'
   end: 2021
   links: []
@@ -1254,10 +1284,12 @@
   end: 2024
   links: []
   name: Avkodning av historiska chiffer
+  previous_urls:
+  - https://www.su.se/forskning/forskningsprojekt/avkodning-av-historiska-chiffer
   town: Stockholm
-  url: https://www.su.se/forskning/forskningsprojekt/avkodning-av-historiska-chiffer
+  url: https://www.su.se/forskning/forskningskatalog/forskningsprojekt/d/avkodning-av-historiska-chiffer
   url_status: live
-  visit: <a href="https://www.su.se/forskning/forskningsprojekt/avkodning-av-historiska-chiffer">visit</a>
+  visit: <a href="https://www.su.se/forskning/forskningskatalog/forskningsprojekt/d/avkodning-av-historiska-chiffer">visit</a>
   year: 2015
 - archive: https://web.archive.org/web/20261116215054/https://portal.research.lu.se/en/projects/an-ancient-cityscape-and-its-people-a-study-of-ancient-hermion/
   checked: '2026-11-17'
