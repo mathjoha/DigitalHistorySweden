@@ -51,29 +51,57 @@ def format_project(project_dict):
     else:
         result["links"] = [link.strip() for link in project_dict["links"]]
 
+    # The project's own site, when url is its university page
+    if project_dict.get("website"):
+        result["website"] = project_dict["website"].strip()
+
     # Link-check fields, maintained by src/check_links.py
-    for key in ("archive", "url_status", "checked", "previous_urls", "grants"):
+    for key in (
+        "archive",
+        "url_status",
+        "website_archive",
+        "website_status",
+        "checked",
+        "previous_urls",
+        "grants",
+    ):
         if project_dict.get(key):
             result[key] = project_dict[key]
 
     result["visit"] = " ".join(
-        [visit_link(result)]
+        [visit_link(result["url"], result.get("url_status"), result.get("archive"))]
+        + (
+            [
+                visit_link(
+                    result["website"],
+                    result.get("website_status"),
+                    result.get("website_archive"),
+                    label="website",
+                )
+            ]
+            if "website" in result
+            else []
+        )
         + [f'<a href="{url}">visit</a>' for url in result["links"]]
     )
 
     return result
 
 
-def visit_link(project):
-    """Link to the project page, or to its archived copy if the page is dead."""
-    if project.get("url_status") != "dead":
-        return f'<a href="{project["url"]}">visit</a>'
-    if project.get("archive"):
+def visit_link(url, status, archive, label="visit"):
+    """Link to a page, or to its archived copy if the page is dead."""
+    page, archived = (
+        ("project page", "🏛️ archived") if label == "visit"
+        else (f"project {label}", f"🏛️ archived {label}")
+    )
+    if status != "dead":
+        return f'<a href="{url}">{label}</a>'
+    if archive:
         return (
-            f'<span title="The project page is gone">🪦</span> '
-            f'<a href="{project["archive"]}" title="Archived copy">🏛️ archived</a>'
+            f'<span title="The {page} is gone">🪦</span> '
+            f'<a href="{archive}" title="Archived copy">{archived}</a>'
         )
-    return '<span title="The project page is gone and no archived copy was found">🪦</span>'
+    return f'<span title="The {page} is gone and no archived copy was found">🪦</span>'
 
 
 def check_grants(projects_dicts):

@@ -5,6 +5,8 @@ For each project this records:
     archive:    closest Wayback Machine snapshot of the project page
                 (live pages without one are saved to the Wayback Machine)
     checked:    date of the check
+and the same for the project's own website, if it has one, as
+website_status and website_archive.
 
 If a page has moved (redirects to a different page, not just a trailing
 slash or similar), url is updated and the old one kept in previous_urls.
@@ -61,6 +63,11 @@ ARCHIVE_TIMESTAMP = "20241124"
 LOOKUP_GAP = 3
 # --rearchive skips pages that already have a snapshot this recent
 RECENT_DAYS = 30
+# Checked links: (link field, status field, archive field)
+LINKS = (
+    ("url", "url_status", "archive"),
+    ("website", "website_status", "website_archive"),
+)
 
 
 def fetch(url):
@@ -126,15 +133,57 @@ def find_changes(project):
 
 
 def check(project):
-    live, final_url = fetch(project["url"])
-    project["url_status"] = "live" if live else "dead"
+    """Check each link of a project; returns the link fields that moved."""
+    moved = []
+    for field, status, _ in LINKS:
+        if not project.get(field):
+            continue
+        live, final_url = fetch(project[field])
+        project[status] = "live" if live else "dead"
+        new_url = live and moved_to(project[field], final_url)
+        if new_url:
+            project["previous_urls"] = project.get("previous_urls", []) + [
+                project[field]
+            ]
+            project[field] = new_url
+            moved.append(field)
     project["checked"] = date.today().isoformat()
-    moved = live and moved_to(project["url"], final_url)
-    if moved:
-        project["previous_urls"] = project.get("previous_urls", []) + [project["url"]]
-        project["url"] = moved
-    changes = find_changes(project) if live else {}
-    return project, changes, bool(moved)
+    changes = find_changes(project) if project["url_status"] == "live" else {}
+    return project, changes, moved
+
+
+def archive_link(project, field, status, archive_field, moved, rearchive):
+    """Find or make a Wayback snapshot of one link; True if it saved one."""
+    url = project[field]
+    if not project.get(archive_field):
+        project[archive_field] = find_archive(url)
+        time.sleep(LOOKUP_GAP)
+    if field in moved:
+        # The new address may already have been archived
+        recent = recent_archive(url)
+        time.sleep(LOOKUP_GAP)
+        if recent:
+            project[archive_field] = recent
+            return False
+    if project[status] != "live" or (project[archive_field] and not rearchive):
+        return False
+    # The recorded snapshot's own timestamp says when we last archived it
+    if rearchive and is_recent(project[archive_field]):
+        return False
+    try:
+        project[archive_field] = archive(url)
+        print(f"Archived {url}", flush=True)
+    except Exception as e:
+        # A dropped connection can still have produced a capture
+        time.sleep(LOOKUP_GAP)
+        recent = recent_archive(url)
+        if recent:
+            project[archive_field] = recent
+            print(f"Archived {url} (found after: {e})", flush=True)
+        else:
+            print(f"Could not archive {url}: {e}", flush=True)
+    time.sleep(SAVE_GAP)
+    return True
 
 
 if __name__ == "__main__":
@@ -145,41 +194,15 @@ if __name__ == "__main__":
         results = list(executor.map(check, project_dicts))
 
     rearchive = "--rearchive" in sys.argv
-    moved_ids = {id(project) for project, _, moved in results if moved}
 
     # Sequential and paced to stay within archive.org's rate limits
-    for project in project_dicts:
-        if not project.get("archive"):
-            project["archive"] = find_archive(project["url"])
-            time.sleep(LOOKUP_GAP)
-        if id(project) in moved_ids:
-            # The new address may already have been archived
-            recent = recent_archive(project["url"])
-            time.sleep(LOOKUP_GAP)
-            if recent:
-                project["archive"] = recent
-                continue
-        if project["url_status"] != "live" or (project["archive"] and not rearchive):
-            continue
-        # The recorded snapshot's own timestamp says when we last archived it
-        if rearchive and is_recent(project["archive"]):
-            continue
-        try:
-            project["archive"] = archive(project["url"])
-            print(f"Archived {project['url']}", flush=True)
-            # Save progress in case the run is interrupted
-            write_projects(project_dicts)
-        except Exception as e:
-            # A dropped connection can still have produced a capture
-            time.sleep(LOOKUP_GAP)
-            recent = recent_archive(project["url"])
-            if recent:
-                project["archive"] = recent
+    for project, _, moved in results:
+        for field, status, archive_field in LINKS:
+            if project.get(field) and archive_link(
+                project, field, status, archive_field, moved, rearchive
+            ):
+                # Save progress in case the run is interrupted
                 write_projects(project_dicts)
-                print(f"Archived {project['url']} (found after: {e})", flush=True)
-            else:
-                print(f"Could not archive {project['url']}: {e}", flush=True)
-        time.sleep(SAVE_GAP)
 
     if "--apply-years" in sys.argv:
         for project, changes, _ in results:
@@ -195,17 +218,22 @@ if __name__ == "__main__":
     for p in dead:
         print(f"  🪦 {p['name'][:60]}" + ("" if p.get("archive") else "  [NO ARCHIVE]"))
 
-    no_archive = [p for p in project_dicts if not p.get("archive")]
+    no_archive = [
+        (p[status], p[field])
+        for p in project_dicts
+        for field, status, archive_field in LINKS
+        if p.get(field) and not p.get(archive_field)
+    ]
     if no_archive:
-        print(f"\n{len(no_archive)} projects without an archived copy:")
-        for p in no_archive:
-            print(f"  {p['url_status']:4} {p['url']}")
+        print(f"\n{len(no_archive)} pages without an archived copy:")
+        for status, url in no_archive:
+            print(f"  {status:4} {url}")
 
-    moved = [p for p, _, m in results if m]
+    moved = [(p, field) for p, _, m in results for field in m]
     if moved:
-        print(f"\n{len(moved)} project pages have moved (url updated):")
-        for p in moved:
-            print(f"  {p['previous_urls'][-1]}\n    -> {p['url']}")
+        print(f"\n{len(moved)} project pages have moved (address updated):")
+        for p, field in moved:
+            print(f"  {p['name'][:60]} ({field}) -> {p[field]}")
 
     changed = [(p, c) for p, c, _ in results if c]
     if changed:

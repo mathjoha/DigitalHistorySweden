@@ -90,12 +90,16 @@ def archive(url, attempts=3):
     raise RuntimeError(f"Save Page Now answered HTTP {saved_response.status_code}")
 
 
-def from_candidate(url):
-    """Project data for a site without a parser, from its kept candidate."""
-    candidate = next(
+def kept_candidate(url):
+    return next(
         (c for c in load_candidates() if c["url"] == url and c["decision"] == "keep"),
         None,
     )
+
+
+def from_candidate(url):
+    """Project data for a site without a parser, from its kept candidate."""
+    candidate = kept_candidate(url)
     if candidate is None or not candidate["town"]:
         raise ValueError(f"No parser, and no kept candidate with a town, for {url}")
     return {
@@ -131,6 +135,12 @@ if __name__ == "__main__":
             project_data = su_parse(url)
         else:
             project_data = from_candidate(url)
+
+        # Website and grant found while reviewing the candidate
+        if candidate := kept_candidate(url):
+            if candidate.get("website"):
+                project_data["website"] = candidate["website"]
+            project_data["grants"] = [candidate["grant"]]
 
         write_project(project_data)
         archive(url)

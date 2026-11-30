@@ -128,7 +128,7 @@ STOPWORDS = set(
     " på som det den de historia svensk svenska sverige".split()
 )
 # Fields a rerun leaves alone
-REVIEW_FIELDS = ("url", "decision", "notes", "listed_as")
+REVIEW_FIELDS = ("url", "website", "decision", "notes", "listed_as")
 
 
 def swecris_search(max_pages=None, **params):
