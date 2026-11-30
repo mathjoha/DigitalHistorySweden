@@ -14,7 +14,13 @@ projects.yaml (url, website) and candidates.yaml (url, website), keeping
 replaced project addresses in previous_urls. Run from src/:
 
     uv run python find_pages.py            find suggestions
+    uv run python find_pages.py --web      also search the web for websites
     uv run python find_pages.py --apply    apply accepted suggestions
+
+University pages rarely link to a project's own website, so --web searches
+for the title (Brave Search API, needs BRAVE_API_KEY; see web_search.py) for
+projects that still have none, and keeps results whose page title or heading
+matches the project, or whose address names it.
 
 Sitemaps are cached in .cache/sitemaps for SITEMAP_DAYS days. Örebro project
 addresses carry no title (?rdb=p123), so Örebro is not searched.
@@ -32,6 +38,8 @@ from urllib.parse import unquote, urljoin, urlsplit
 import requests
 import yaml
 from bs4 import BeautifulSoup as bs
+
+import web_search
 
 from check_links import HEADERS
 from find_candidates import (
@@ -322,6 +330,60 @@ def suggest(item, index):
     return suggestion
 
 
+def covers(page_title, title):
+    """Most of the title's words appear in the page title."""
+    wanted, have = set(slug_words(title)), set(slug_words(page_title))
+    return len(wanted) >= 2 and len(wanted & have) >= 0.8 * len(wanted)
+
+
+def is_candidate_site(url):
+    link_host = host(url)
+    funders = {host(f["url"]) for f in load_funders() if f.get("url")}
+    return not (
+        is_university_page(url) or link_host in funders or NOT_WEBSITES.search(link_host)
+    )
+
+
+def names_project(url, titles, words):
+    """Title words or acronyms in a site's address, also run together
+    (ancientimages.se for "Ancient images 2.0")."""
+    tokens = set(slug_words(host(url)))
+    named = tokens & words
+    for title in titles:
+        ws = slug_words(title)
+        for n in (2, 3):
+            for i in range(len(ws) - n + 1):
+                if "".join(ws[i : i + n]) in tokens:
+                    named.add("".join(ws[i : i + n]))
+    return named
+
+
+def web_website(item):
+    """(url, evidence) of the project's own site found by web search."""
+    titles = [t.strip() for t in item["titles"] if t and t.strip()]
+    words = {w for t in titles for w in title_words(t) if len(w) >= 4}
+    acronyms = {
+        w.casefold()
+        for t in titles
+        for w in re.findall(r"\b[A-Z][A-Za-z]*[A-Z][A-Za-z]*\b", t)
+    }
+    for title in dict.fromkeys(titles):
+        for result in web_search.search(f'"{title}"'):
+            url = result["url"]
+            if not is_candidate_site(url):
+                continue
+            named = names_project(url, titles, words | acronyms)
+            soup = fetch_page(url)
+            if soup is None:
+                continue
+            page_titles = [heading(soup), soup.title.get_text(" ") if soup.title else ""]
+            if any(same_title(p, titles) or covers(p, title) for p in page_titles):
+                return url, f"web search: page title matches ({page_titles[0][:60]!r})"
+            if named:
+                return url, f"web search: address names the project ({', '.join(named)})"
+    return None, None
+
+
 def swecris_id(grant):
     """Swecris project id for a FUNDER:reference grant, if Swecris has it."""
     code, _, reference = grant.partition(":")
@@ -366,7 +428,7 @@ def write_pages(pages):
         yaml.safe_dump(pages, f, allow_unicode=True, sort_keys=False, width=88)
 
 
-def find():
+def find(web=False):
     with open(projects, "r", encoding="utf8") as f:
         listed = yaml.safe_load(f)
     previous = {e["key"]: e for e in load_pages()}
@@ -377,11 +439,37 @@ def find():
     with ThreadPoolExecutor(4) as executor:
         suggestions = list(executor.map(lambda i: suggest(i, index), todo))
 
+    if web:
+        # Sequential: the search API allows one query per second
+        need = [
+            (item, suggestion)
+            for item, suggestion in zip(todo, suggestions)
+            if not item.get("website")
+            and "suggest_website" not in suggestion
+            and not (item.get("url_status") != "dead" and item["url"]
+                     and not is_university_page(item["url"]))
+        ]
+        print(f"Searching the web for websites of {len(need)} projects", flush=True)
+        for item, suggestion in need:
+            url, evidence = web_website(item)
+            if url and url != item["url"]:
+                suggestion.update(suggest_website=url, website_evidence=evidence)
+
     pages = [e for e in previous.values() if e.get("applied")]
     for item, suggestion in zip(todo, suggestions):
+        old = previous.get(item["key"], {})
+        # Keep earlier web search results when not searching the web this time
+        if (
+            not web
+            and "suggest_website" not in suggestion
+            and old.get("website_evidence", "").startswith("web search")
+        ):
+            suggestion.update(
+                suggest_website=old["suggest_website"],
+                website_evidence=old["website_evidence"],
+            )
         if not suggestion:
             continue
-        old = previous.get(item["key"], {})
         same = all(old.get(k) == v for k, v in suggestion.items())
         pages.append(
             {
@@ -447,4 +535,4 @@ if __name__ == "__main__":
     if "--apply" in sys.argv:
         apply()
     else:
-        find()
+        find(web="--web" in sys.argv)
