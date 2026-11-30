@@ -14,6 +14,8 @@
 - archive: https://web.archive.org/web/20261116200440/https://www.contentiousgatherings.se/
   checked: '2026-11-17'
   end: 2028
+  grants:
+  - VR:2023-01365
   links: []
   name: De Stridbara Svenskarna
   previous_urls:

@@ -1,0 +1,98 @@
+- id: Energi
+  name: Swedish Energy Agency
+  name_sv: Statens energimyndighet
+  url: https://www.energimyndigheten.se/
+  org_nr: 202100-5000
+  swecris: Energi
+  grant_url: ''
+- id: ERC
+  name: European Research Council
+  name_sv: Europeiska forskningsrådet
+  url: https://erc.europa.eu/
+  org_nr: ''
+  swecris: ''
+  grant_url: ''
+- id: FKS
+  name: The Kamprad Family Foundation
+  name_sv: Familjen Kamprads Stiftelse
+  url: https://familjenkampradsstiftelse.se/
+  org_nr: 802423-4075
+  swecris: FKS
+  grant_url: ''
+- id: Formas
+  name: Formas
+  name_sv: Formas
+  url: https://formas.se/
+  org_nr: 202100-5232
+  swecris: Formas
+  grant_url: ''
+- id: Forte
+  name: Forte
+  name_sv: Forte
+  url: https://forte.se/
+  org_nr: 202100-5240
+  swecris: Forte
+  grant_url: ''
+- id: IFAU
+  name: Institute for Evaluation of Labour Market and Education Policy (IFAU)
+  name_sv: IFAU, Institutet för arbetsmarknads- och utbildningspolitisk utvärdering
+  url: https://www.ifau.se/
+  org_nr: 202100-4946
+  swecris: IFAU
+  grant_url: ''
+- id: NV
+  name: Naturvårdsverket
+  name_sv: Naturvårdsverket
+  url: https://www.naturvardsverket.se/
+  org_nr: 202100-1975
+  swecris: NV
+  grant_url: ''
+- id: OS
+  name: Foundation for Baltic and East European Studies
+  name_sv: Östersjöstiftelsen
+  url: https://ostersjostiftelsen.se/
+  org_nr: 802400-4155
+  swecris: OS
+  grant_url: ''
+- id: RAA
+  name: Swedish National Heritage Board
+  name_sv: Riksantikvarieämbetet
+  url: https://www.raa.se/
+  org_nr: ''
+  swecris: ''
+  grant_url: ''
+- id: RJ
+  name: Riksbankens Jubileumsfond
+  name_sv: Riksbankens Jubileumsfond
+  url: https://www.rj.se/
+  org_nr: 802012-1276
+  swecris: RJ
+  grant_url: ''
+- id: SGI
+  name: Swedish Geotechnical Institute
+  name_sv: Statens geotekniska institut
+  url: https://www.sgi.se/
+  org_nr: 202100-0712
+  swecris: SGI
+  grant_url: ''
+- id: SNSB
+  name: Swedish National Space Agency
+  name_sv: Rymdstyrelsen
+  url: https://www.rymdstyrelsen.se/
+  org_nr: 202100-2585
+  swecris: SNSB
+  grant_url: ''
+- id: Vinnova
+  name: Vinnova
+  name_sv: Vinnova
+  url: https://www.vinnova.se/
+  org_nr: 202100-5216
+  swecris: Vinnova
+  grant_url: ''
+- id: VR
+  name: Swedish Research Council
+  name_sv: Vetenskapsrådet
+  url: https://www.vr.se/
+  org_nr: 202100-5208
+  swecris: VR
+  grant_url: ''

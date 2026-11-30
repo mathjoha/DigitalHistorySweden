@@ -13,6 +13,7 @@ except ModuleNotFoundError:
 
 
 project_yaml_path = Path(__file__).parent / "projects.yaml"
+funders_yaml_path = Path(__file__).parent / "funders.yaml"
 
 
 def sort_order(project: dict):
@@ -51,7 +52,7 @@ def format_project(project_dict):
         result["links"] = [link.strip() for link in project_dict["links"]]
 
     # Link-check fields, maintained by src/check_links.py
-    for key in ("archive", "url_status", "checked", "previous_urls"):
+    for key in ("archive", "url_status", "checked", "previous_urls", "grants"):
         if project_dict.get(key):
             result[key] = project_dict[key]
 
@@ -75,6 +76,20 @@ def visit_link(project):
     return '<span title="The project page is gone and no archived copy was found">🪦</span>'
 
 
+def check_grants(projects_dicts):
+    """Grants are FUNDER:reference, with FUNDER listed in funders.yaml."""
+    with open(funders_yaml_path, "r", encoding="utf8") as f:
+        funder_ids = {funder["id"] for funder in yaml.safe_load(f)}
+    for project in projects_dicts:
+        for grant in project.get("grants", []):
+            funder, _, reference = grant.partition(":")
+            if funder not in funder_ids or not reference:
+                raise ValueError(
+                    f"Project {project['name']!r} has grant {grant!r}:"
+                    " expected FUNDER:reference with FUNDER in funders.yaml"
+                )
+
+
 def write_projects(projects_dicts):
     """Format, validate and sort projects, then write projects.yaml if changed."""
     with open(project_yaml_path, "r", encoding="utf8") as f:
@@ -90,6 +105,8 @@ def write_projects(projects_dicts):
 
     if len(duplicate_names) > 0:
         raise ValueError(f"Duplicate project name found: {duplicate_names}")
+
+    check_grants(projects_dicts)
 
     sorted_projects = sorted(projects_dicts, key=sort_order)
 
