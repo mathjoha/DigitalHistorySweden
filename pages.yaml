@@ -43,6 +43,17 @@
   url: ''
   suggest_url: https://www.uu.se/en/research/research-projects/project?query=2022-06620_VR
   url_evidence: Uppsala page for the grant
+  suggest_website: https://centerforthehumanpast.se/
+  website_evidence: 'web search: address names the project (centerforthehumanpast), page ''The
+    interdisciplinary platform to unravel mysteries of human'''
+  accept: ''
+- key: 2023-04477_VR
+  kind: candidate
+  name: Decoding the marketization of education in Sweden through computational analyses
+  url: ''
+  suggest_url: https://www.mdu.se/en/malardalen-university/research/research-projects/decoding-the-marketization-of-education-in-sweden-through-computational-analyses
+  url_evidence: 'web search: project page at mdu.se (''Decoding the marketization of education
+    in Sweden through co'')'
   accept: ''
 - key: SAB24-0083_RJ
   kind: candidate
@@ -87,6 +98,14 @@
   url: ''
   suggest_url: https://portal.research.lu.se/en/projects/figuring-nämforsen-image-friction-and-relationality-along-the-ång/
   url_evidence: title in address and page heading
+  accept: ''
+- key: 2024-06507_VR
+  kind: candidate
+  name: Forest and settlement fires in Fennoscandia, 1600–1800
+  url: ''
+  suggest_url: https://www.slu.se/en/research/research-catalogue/projekt/s/forest-and-settlement-fires/
+  url_evidence: 'web search: project page at slu.se (''Forest and settlement fires in Fennoscandia,
+    1600–1800'')'
   accept: ''
 - key: 2023-00772_VR
   kind: candidate
@@ -148,6 +167,14 @@
   suggest_url: https://www.uu.se/en/research/research-projects/project?query=2024-02209_VR
   url_evidence: Uppsala page for the grant
   accept: ''
+- key: 2024-01114_VR
+  kind: candidate
+  name: Mill capacities and mill monopolies in Early Modern Sweden, 1625–1825
+  url: ''
+  suggest_url: https://www.slu.se/forskning/forskningskatalog/projekt/k/kvarnkapacitet/
+  url_evidence: 'web search: project page at slu.se (''Kvarnkapacitet och kvarnmonopol i det
+    tidigmoderna Sverige 1'')'
+  accept: ''
 - key: 2023-00643_VR
   kind: candidate
   name: Pictorial Knowledge and Lantern Lectures in the 19th-Century Media Culture
@@ -184,6 +211,13 @@
   suggest_url: https://www.su.se/forskning/forskningskatalog/forskningsprojekt/1/den-prissatta-halsan-kunskapsansprak-och-etiska-overvaganden-inom-det-halsoekonomiska-faltet
   url_evidence: title in address and page heading
   accept: ''
+- key: 2026-01993_VR
+  kind: candidate
+  name: SKaGERRAK
+  url: ''
+  suggest_website: https://skagerrak-gin.com/
+  website_evidence: 'web search: address names the project (skagerrak), page ''Nordic by heart'''
+  accept: ''
 - key: 2025-01790_VR
   kind: candidate
   name: 'Sacred Speech and Political Power: The Role of Preaching at the Councils of Constance
@@ -207,6 +241,23 @@
   suggest_url: https://www.uu.se/en/research/research-projects/project?query=2023-00303_VR
   url_evidence: Uppsala page for the grant
   accept: ''
+- key: 2024-01860_VR
+  kind: candidate
+  name: 'Secrets to Patents: Trans-Imperial Strategies for Keeping Medicines as Private Assets
+    from 1500 to 1900'
+  url: ''
+  suggest_website: https://secretstopatents.org/
+  website_evidence: 'web search: address names the project (secretstopatents), page ''Secrets
+    to Patents'''
+  accept: ''
+- key: P24-0183_RJ
+  kind: candidate
+  name: Surviving Aridification – a Framework for Ancient Resilience (SAFAR)
+  url: ''
+  suggest_url: https://www.slu.se/en/research/research-catalogue/projekt/k/safar/
+  url_evidence: 'web search: project page at slu.se (''Surviving Aridification - A framework
+    for ancient resilience'')'
+  accept: ''
 - key: 2024-00822_VR
   kind: candidate
   name: 'Surviving The Apocalypse: Modelling Multi-Scalar Impacts And Legacies Of An Ancient
@@ -223,6 +274,14 @@
   url_evidence: title in address and page heading
   suggest_website: http://swedpop.se/
   website_evidence: linked from https://www.gu.se/forskning/swedpop-svenska-befolkningsdatabaser-for-forskning
+  accept: ''
+- key: 2023-01507_VR
+  kind: candidate
+  name: 'Terra Potentia: The World-making Force of Dredging'
+  url: ''
+  suggest_url: https://www.situatedecologies.net/projects/dredge-capital/
+  url_evidence: 'web search: project page at situatedecologies.net (''Terra Potentia: The
+    World-making Force of Dredging'')'
   accept: ''
 - key: 2024-01675_Forte
   kind: candidate
@@ -308,6 +367,14 @@
   suggest_url: https://www.gu.se/forskning/welfare-effects-of-trade-policy-instruments-evidence-from-the-nineteenth-century-british-sugar-market-wetpol
   url_evidence: title in address and page heading
   accept: ''
+- key: 2025-01441_VR
+  kind: candidate
+  name: 'When out of money: Imaginations of art as self-organization'
+  url: ''
+  suggest_url: https://www.iffs.se/forskning/forskningsprojekt/nar-pengarna-ar-slut
+  url_evidence: 'web search: project page at iffs.se (''När pengarna är slut: En föreställning
+    om konst som självorg'')'
+  accept: ''
 - key: 2026-01069_VR
   kind: candidate
   name: Why do banks (not) fail? Analysing the causes and remedies of bank instability using
@@ -337,6 +404,14 @@
   suggest_website: https://www.ancientimages.se/
   website_evidence: linked from https://www.su.se/forskning/forskningskatalog/forskningsprojekt/4/ancient-images-2.0.-a-digital-edition-of-the-gotlandic-picture-stones
   accept: ''
+- key: Användbara auktoriteter för datadriven samlingsforskning
+  kind: listed
+  name: Användbara auktoriteter för datadriven samlingsforskning
+  url: https://fou-anslag.raa.se/raa/default.asp?goto=raa.A&eid=Nzk1QjA4MDQxMDc5NUMwODAwMTA3ODQyMDgwMzAwMEIwMDE1Nzg3NDA0MDEwRDAxMDEwQTA0MDY0Ng==
+  suggest_url: https://www.nationalmuseum.se/anv%C3%A4ndbara-auktoriteter-f%C3%B6r-datadriven-samlingsforskning
+  url_evidence: 'web search: project page at nationalmuseum.se (''Användbara auktoriteter
+    för datadriven samlingsforskning'')'
+  accept: ''
 - key: 'CADEAH - European history reloaded: curation and appropriation of digital audiovisual
     heritage'
   kind: listed
@@ -354,6 +429,30 @@
   url: https://www.gu.se/en/research/corex-from-correlations-to-explanations
   suggest_website: http://biadwiki.org/
   website_evidence: linked from https://www.gu.se/en/research/corex-from-correlations-to-explanations
+  accept: ''
+- key: 'DReaM - The dictionary/grammar reading machine: computational tools for accessing
+    the world''s linguistic heritage'
+  kind: listed
+  name: 'DReaM - The dictionary/grammar reading machine: computational tools for accessing
+    the world''s linguistic heritage'
+  url: https://fou-anslag.raa.se/raa/default.asp?goto=raa.A&eid=Nzk1QjA4MDQxMDc5NUMwODAwMTA3ODQyMDgwMzAwMDgwNzE1Nzg3NDA0MDEwMTA3MDYwMTA4MDY1Qw==
+  suggest_url: https://www.heritageresearch-hub.eu/project/dream/
+  url_evidence: 'web search: project page at heritageresearch-hub.eu (''DReaM'')'
+  accept: ''
+- key: DigitalHistory@Lund
+  kind: listed
+  name: DigitalHistory@Lund
+  url: https://portal.research.lu.se/en/projects/digitalhistorylund-2
+  suggest_website: https://digitalhistorylund.wordpress.com/
+  website_evidence: 'web search: address names the project (digitalhistorylund), page ''DigitalHistory@Lund'''
+  accept: ''
+- key: Ett nätverk av platser. Öppna länkade bebyggelsedata som forskningsinfrastruktur
+  kind: listed
+  name: Ett nätverk av platser. Öppna länkade bebyggelsedata som forskningsinfrastruktur
+  url: https://fou-anslag.raa.se/raa/default.asp?goto=raa.A&eid=Nzk1QjA4MDQxMDc5NUMwODAwMTA3ODQyMDgwMzAwMEIwMzE1Nzg3NDA0MDIwMzA2MDcwODAwMDY0Rg==
+  suggest_url: https://arkdes.se/projekt/ett-natverk-av-platser/
+  url_evidence: 'web search: project page at arkdes.se (''Ett nätverk av platser – Öppna länkade
+    bebyggelsedata som fo'')'
   accept: ''
 - key: Evidens, källkritik och trovärdighet i museernas digitala omställning
   kind: listed
@@ -393,6 +492,14 @@
   url_evidence: title in address and page heading
   suggest_website: https://stockholmia.stockholm/forskning/stockholmias-forskningsuppdrag/projekt/stadens-ansikten/
   website_evidence: the listed url is the project's own site
+  accept: ''
+- key: 'Utställningars materialitet: Digitaliseringens betydelse för meningsskapande'
+  kind: listed
+  name: 'Utställningars materialitet: Digitaliseringens betydelse för meningsskapande'
+  url: https://fou-anslag.raa.se/raa/default.asp?goto=raa.A&eid=Nzk1QjA4MDQxMDc5NUMwODAwMTA3ODQyMDgwMzAwMEIwMzE1Nzg3NDA0MDIwMzA1MDYwRTA3MDY1OA==
+  suggest_url: https://www.konstfack.se/sv/Forskning/Forskningsprojekt/Avslutade-forskningsprojekt/Utstallningars-materialitet-Digitaliseringens-betydelse-for-meningsskapand/
+  url_evidence: 'web search: project page at konstfack.se (''Utställningars materialitet:
+    Digitaliseringens betydelse för'')'
   accept: ''
 - key: Welfare State Analytics. Text Mining and Modeling Swedish Politics, Media & Culture,
     1945-1989 (WeStAc)

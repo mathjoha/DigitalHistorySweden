@@ -1,6 +1,7 @@
 """Web search through the Brave Search API, with a local cache.
 
-Needs BRAVE_API_KEY (https://brave.com/search/api/). Answers are cached in
+Needs BRAVE_API_KEY (https://brave.com/search/api/); without it only cached
+answers are used and other queries are skipped. Answers are cached in
 .cache/brave for CACHE_DAYS days so reruns don't spend the monthly quota, and
 requests are paced to the free plan's 1 query per second.
 """
@@ -21,13 +22,12 @@ CACHE_DAYS = 30
 QUERY_GAP = 1.1
 cache_dir = root / ".cache" / "brave"
 _last_query = [0.0]
+_skipped = []
 
 
-def api_key():
-    key = os.environ.get("BRAVE_API_KEY")
-    if not key:
-        sys.exit("Set BRAVE_API_KEY to search the web (https://brave.com/search/api/)")
-    return key
+def skipped():
+    """Queries not searched for want of BRAVE_API_KEY."""
+    return list(_skipped)
 
 
 def search(query, count=10):
@@ -36,6 +36,10 @@ def search(query, count=10):
     fresh = datetime.now() - timedelta(days=CACHE_DAYS)
     if cache.exists() and datetime.fromtimestamp(cache.stat().st_mtime) > fresh:
         return json.loads(cache.read_text(encoding="utf8"))
+    key = os.environ.get("BRAVE_API_KEY")
+    if not key:
+        _skipped.append(query)
+        return []
 
     for attempt in range(3):
         time.sleep(max(0, _last_query[0] + QUERY_GAP - time.time()))
@@ -43,7 +47,7 @@ def search(query, count=10):
         resp = requests.get(
             BRAVE_SEARCH,
             params={"q": query, "count": count},
-            headers={"Accept": "application/json", "X-Subscription-Token": api_key()},
+            headers={"Accept": "application/json", "X-Subscription-Token": key},
             timeout=30,
         )
         if resp.status_code == 429:

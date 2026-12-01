@@ -345,21 +345,37 @@ def is_candidate_site(url):
 
 
 def names_project(url, titles, words):
-    """Title words or acronyms in a site's address, also run together
-    (ancientimages.se for "Ancient images 2.0")."""
+    """How a site's address names the project: (strong, weak) sets.
+
+    Strong: three or more title words run together (centerforthehumanpast.se).
+    Weak: one title word or acronym (swedpop.se), or two run together
+    (ancientimages.se, but also deephistory.us); weak names need the page
+    itself to match too.
+    """
     tokens = set(slug_words(host(url)))
-    named = tokens & words
+    strong, weak = set(), tokens & words
     for title in titles:
         ws = slug_words(title)
-        for n in (2, 3):
+        for n in range(2, 7):
             for i in range(len(ws) - n + 1):
-                if "".join(ws[i : i + n]) in tokens:
-                    named.add("".join(ws[i : i + n]))
-    return named
+                joined = "".join(ws[i : i + n])
+                if joined in tokens:
+                    (strong if n >= 3 else weak).add(joined)
+    return strong, weak
 
 
-def web_website(item):
-    """(url, evidence) of the project's own site found by web search."""
+PROJECT_PATH = re.compile(r"project|projekt|research|forskning", re.I)
+
+
+def web_pages(item):
+    """Pages found by web search: (website, evidence) and (page, evidence).
+
+    The website is the project's own site: its address names the project and
+    its title or heading matches. The page is a project page at another
+    institution: a project-like address and a title matching both ways, for
+    titles of at least three distinctive words (short titles find books and
+    films). Anything else (news, papers, events) is ignored.
+    """
     titles = [t.strip() for t in item["titles"] if t and t.strip()]
     words = {w for t in titles for w in title_words(t) if len(w) >= 4}
     acronyms = {
@@ -367,21 +383,42 @@ def web_website(item):
         for t in titles
         for w in re.findall(r"\b[A-Z][A-Za-z]*[A-Z][A-Za-z]*\b", t)
     }
+    website = page = (None, None)
     for title in dict.fromkeys(titles):
         for result in web_search.search(f'"{title}"'):
             url = result["url"]
             if not is_candidate_site(url):
                 continue
-            named = names_project(url, titles, words | acronyms)
+            strong, weak = names_project(url, titles, words | acronyms)
+            # A project's own site is at or near its root; deep pages are mentions
+            if len([part for part in urlsplit(url).path.split("/") if part]) > 1:
+                weak = set()
+            named = strong | weak
+            long_title = len(title_words(title)) >= 3
+            if not named and not (long_title and PROJECT_PATH.search(urlsplit(url).path)):
+                continue
             soup = fetch_page(url)
             if soup is None:
                 continue
-            page_titles = [heading(soup), soup.title.get_text(" ") if soup.title else ""]
-            if any(same_title(p, titles) or covers(p, title) for p in page_titles):
-                return url, f"web search: page title matches ({page_titles[0][:60]!r})"
-            if named:
-                return url, f"web search: address names the project ({', '.join(named)})"
-    return None, None
+            page_titles = [
+                t for t in (heading(soup), soup.title.get_text(" ") if soup.title else "")
+                if t.strip()
+            ]
+            if named and website[0] is None and (strong or any(
+                same_title(p, titles)
+                or covers(p, title)
+                or set(slug_words(p)) & acronyms
+                for p in page_titles
+            )):
+                shown = page_titles[0][:60] if page_titles else ""
+                website = (url, f"web search: address names the project ({', '.join(sorted(named))}), page {shown!r}")
+            elif not named and page[0] is None and any(
+                covers(p, title) and covers(title, p) for p in page_titles
+            ):
+                page = (url, f"web search: project page at {host(url)} ({page_titles[0][:60]!r})")
+        if website[0] and page[0]:
+            break
+    return website, page
 
 
 def swecris_id(grant):
@@ -451,23 +488,29 @@ def find(web=False):
         ]
         print(f"Searching the web for websites of {len(need)} projects", flush=True)
         for item, suggestion in need:
-            url, evidence = web_website(item)
-            if url and url != item["url"]:
-                suggestion.update(suggest_website=url, website_evidence=evidence)
+            (site, site_evidence), (page, page_evidence) = web_pages(item)
+            if site and site != item["url"]:
+                suggestion.update(suggest_website=site, website_evidence=site_evidence)
+            no_live_url = not item["url"] or item.get("url_status") == "dead"
+            if page and no_live_url and "suggest_url" not in suggestion:
+                suggestion.update(suggest_url=page, url_evidence=page_evidence)
+        if web_search.skipped():
+            print(
+                f"{len(web_search.skipped())} queries not searched (not cached, and"
+                " BRAVE_API_KEY is not set): rerun with the key to complete"
+            )
 
     pages = [e for e in previous.values() if e.get("applied")]
     for item, suggestion in zip(todo, suggestions):
         old = previous.get(item["key"], {})
         # Keep earlier web search results when not searching the web this time
-        if (
-            not web
-            and "suggest_website" not in suggestion
-            and old.get("website_evidence", "").startswith("web search")
-        ):
-            suggestion.update(
-                suggest_website=old["suggest_website"],
-                website_evidence=old["website_evidence"],
-            )
+        for field, evidence in (("suggest_website", "website_evidence"), ("suggest_url", "url_evidence")):
+            if (
+                not web
+                and field not in suggestion
+                and old.get(evidence, "").startswith("web search")
+            ):
+                suggestion.update({field: old[field], evidence: old[evidence]})
         if not suggestion:
             continue
         same = all(old.get(k) == v for k, v in suggestion.items())
