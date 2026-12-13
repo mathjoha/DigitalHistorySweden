@@ -1,2 +1,6 @@
 /.quarto/
 __pycache__/
+.venv/
+.cache/
+
+**/*.quarto_ipynb

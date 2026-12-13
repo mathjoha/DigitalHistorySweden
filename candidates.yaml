@@ -1,0 +1,2644 @@
+- source: swecris
+  id: 2025-00164_VR
+  grant: VR:2025-00164
+  title: National Archive Database
+  title_sv: Nationell Arkivdatabas
+  start: 2026
+  end: 2030
+  pi: Olof Karsvall
+  organisation: Riksarkivet
+  town: Stockholm
+  funder: Swedish Research Council
+  matched:
+  - ai
+  - artificial intelligence
+  - artificiell intelligens
+  - databas
+  - dataset
+  - digit
+  - digital humanities
+  - handwritten text recognition
+  - språkmodell
+  abstract: Sweden’s archival tradition has resulted in a vast collection of authentic documents
+    from the Middle Ages to today, offering uninterrupted time series that are invaluable
+    for research. Digital methods and artificial intelligence (AI) are now transforming how
+    archives are accessed and used. The …
+  url: ''
+  decision: ''
+  notes: ''
+  listed_as: ''
+  website: ''
+- source: swecris
+  id: 2026-09123_VR
+  grant: VR:2026-09123
+  title: '“A Person Skilled in the Art”: Language models as historical actors, and the limits
+    of simulating the past'
+  title_sv: '”En sakkunnig person”: Språkmodeller som historiska aktörer, och gränserna för
+    att simulera det förflutna'
+  start: 2026
+  end: 2029
+  pi: Matti La
+  organisation: Uppsala universitet
+  town: Uppsala
+  funder: Swedish Research Council
+  matched:
+  - ai
+  - computational
+  - corpora
+  - corpus
+  - digit
+  - digital history
+  - language models
+  - machine learning
+  - språkmodell
+  abstract: 'The project explores a perennial problem in historical research: historian approaches
+    the past knowing the outcomes, whereas past actors made decisions towards an unknown future.
+    The project examines how historians can adopt an ex ante perspective by simulating past
+    actors’ decision-making with …'
+  url: ''
+  decision: ''
+  notes: ''
+  listed_as: ''
+- source: swecris
+  id: 2025-01587_VR
+  grant: VR:2025-01587
+  title: Institutional change and agricultural development in Sweden 1800-1900
+  title_sv: Institutionell förändring och agrar utveckling i Sverige 1800-1900
+  start: 2026
+  end: 2030
+  pi: Viktor Persarvet
+  organisation: Uppsala universitet
+  town: Uppsala
+  funder: Swedish Research Council
+  matched:
+  - ai
+  - databas
+  - handskriftsigenkänning
+  - handwritten text recognition
+  - htr
+  - language models
+  - språkmodell
+  abstract: This project investigates the agricultural revolution in nineteenth-century Sweden,
+    focusing on the impact of institutional reforms such as enclosure laws and the development
+    of land and credit markets on rural society. It uses AI technologies such as Handwritten
+    Text Recognition (HTR) and Large …
+  url: ''
+  decision: ''
+  notes: ''
+  listed_as: ''
+  website: ''
+- source: swecris
+  id: 2024-02209_VR
+  grant: VR:2024-02209
+  title: 'Making public property: a digital history of allemansrätten in Sweden and Finland,
+    1880–1950'
+  title_sv: 'Att skapa allmän egendom: en digital historia av allemansrätten i Sverige och
+    Finland, 1880–1950'
+  start: 2025
+  end: 2028
+  pi: Matti La, Matti La Mela
+  organisation: Uppsala universitet
+  town: Uppsala
+  funder: Swedish Research Council
+  matched:
+  - computational
+  - corpora
+  - digit
+  - digital historia
+  - digital history
+  - korpus
+  - text mining
+  abstract: The project studies the roots of the Nordic allemansrätten, a right of public
+    access to nature. Despite allemansrätten’s role today as a constitutional principle, a
+    building block of Nordic identity, and a slogan for country branding, its history remains
+    little researched and unproblematized. This …
+  url: ''
+  decision: ''
+  notes: ''
+  listed_as: ''
+  website: ''
+- source: swecris
+  id: 2026-00932_Formas
+  grant: Formas:2026-00932
+  title: 'Artificial Expertise: The social, political, and epistemic implications of AI for
+    Global Environmental Assessments'
+  title_sv: 'Artificiell expertis: De sociala, politiska och kunskapsrelaterade konsekvenserna
+    av AI för globala miljöutvärderingar'
+  start: 2027
+  end: 2031
+  pi: Oscar Hartman
+  organisation: KTH, Kungliga tekniska högskolan
+  town: Stockholm
+  funder: Formas
+  matched:
+  - ai
+  - artificial intelligence
+  - artificiell intelligens
+  - digit
+  - machine learning
+  - maskininlärning
+  abstract: The Artificial Expertise project investigates the implications of artificial intelligence
+    and machine learning (AI) for producing, accessing, and using global environmental knowledge.
+    It focuses on Global Environmental Assessments (GEAs), a key feature of the interface
+    between environmental …
+  url: ''
+  decision: ''
+  notes: ''
+  listed_as: ''
+  website: ''
+- source: swecris
+  id: IN25-0029_RJ
+  grant: RJ:IN25-0029
+  title: SwedPop - improving a national data infrastructure through automated transcription
+    and record linkage, a stable historical identifier, and enhanced dissemination
+  title_sv: SwedPop – en vidareutveckling av en nationell datainfrastruktur genom automatiserad
+    transkribering och länkning, ett historiskt personnummer, och förbättrad tillgänlighet
+  start: 2026
+  end: 2031
+  pi: Jonas Helgertz
+  organisation: Lunds universitet
+  town: Lund
+  funder: Riksbankens Jubileumsfond
+  matched:
+  - databas
+  - dataset
+  - handskriftsigenkänning
+  - htr
+  - machine learning
+  - maskininlärning
+  abstract: The proposal seeks to further expand the breadth and accessibility of Swedish
+    historical population data, an essential national data infrastructure asset. First, the
+    project will transcribe and disseminate all individual birth records for the period 1800-1899
+    through the implementation of …
+  url: ''
+  decision: ''
+  notes: ''
+  listed_as: ''
+  website: ''
+- source: swecris
+  id: 2025-00574_VR
+  grant: VR:2025-00574
+  title: 'Prophetic relics in transformation: A large-scale, AI-augmented genealogical analysis'
+  title_sv: 'Profetiska reliker i förändring: En storskalig, AI-förstärkt genealogisk analys'
+  start: 2025
+  end: 2029
+  pi: Susanne Olsson
+  organisation: Stockholms universitet
+  town: Stockholm
+  funder: Swedish Research Council
+  matched:
+  - ai
+  - corpora
+  - databas
+  - dataset
+  - digit
+  - language models
+  abstract: This project investigates theological discourses on prophetic relics in Islam
+    through an AI-augmented genealogical analysis of Arabic texts spanning from 850 CE to
+    the present. Despite their historical significance in religious practice and political
+    legitimation, prophetic relics (athar nabawi) …
+  url: ''
+  decision: ''
+  notes: ''
+  listed_as: ''
+  website: ''
+- source: swecris
+  id: 2025-01228_VR
+  grant: VR:2025-01228
+  title: 'Voices of the enslaved:  corpus-based discourse analysis of historical slave narratives'
+  title_sv: 'De förslavades röster: korpus-baserad diskursanalys av historiska slav-narrativ'
+  start: 2025
+  end: 2029
+  pi: Klas Rönnbäck
+  organisation: Göteborgs universitet
+  town: Göteborg
+  funder: Swedish Research Council
+  matched:
+  - corpus
+  - digit
+  - korpus
+  - language technolog
+  - språkteknolog
+  - textanalys
+  abstract: Living standards is a key topic in economic-historical research. Enslaved individuals
+    have been omitted from most such research, for lack of records conventionally used for
+    studying the topic. We aim to study how enslaved individuals in 19th century United States
+    described their living standards, …
+  url: ''
+  decision: ''
+  notes: ''
+  listed_as: ''
+  website: ''
+- source: swecris
+  id: SAB24-0083_RJ
+  grant: RJ:SAB24-0083
+  title: 'Defining Culture, Debating World Order: An International History of the Culture
+    Concept, 1935-1990'
+  title_sv: 'Kulturen i världsordningen: Kulturbegreppets internationella historia, 1935-1990'
+  start: 2025
+  end: 2026
+  pi: Benjamin Martin
+  organisation: Uppsala universitet
+  town: Uppsala
+  funder: Riksbankens Jubileumsfond
+  matched:
+  - digit
+  - digital humanities
+  - digitala humaniora
+  - kvantitativ
+  - quantitative
+  abstract: Today, the concept of culture is an inescapable part of international relations,
+    from states’ use of “cultural diplomacy” to UNESCO statements on “cultural diversity.”
+    Its significance is often unclear, however, in part because its history is poorly understood.
+    What has been meant by this complex …
+  url: ''
+  decision: ''
+  notes: ''
+  listed_as: ''
+  website: ''
+  pi_listed:
+  - 'International Ideas at UNESCO: Digital Approaches to Global Conceptual History'
+- source: swecris
+  id: 2024-01860_VR
+  grant: VR:2024-01860
+  title: 'Secrets to Patents: Trans-Imperial Strategies for Keeping Medicines as Private Assets
+    from 1500 to 1900'
+  title_sv: 'Patenternas hemlighet: Mediciner som privata tillgångar i den transimperiala
+    världen, 1500-1900'
+  start: 2025
+  end: 2031
+  pi: Natacha Klein, Natacha Klein Käfer
+  organisation: Lunds universitet
+  town: Lund
+  funder: Swedish Research Council
+  matched:
+  - corpus
+  - databas
+  - digit
+  - digital historia
+  - language model
+  abstract: 'This RE investigates the long-term history of how life-saving and health-improving
+    medicines became for-profit commodities from 1500 to 1900. The project will address the
+    research question: How did the idea of keeping medicines as a private asset of individuals
+    or companies become an accepted norm? …'
+  url: ''
+  decision: ''
+  notes: ''
+  listed_as: ''
+  website: ''
+- source: swecris
+  id: 2026-01012_VR
+  grant: VR:2026-01012
+  title: 'Linking Historical Populations: Data Quality, Representativeness, and Population-Level
+    Inference'
+  title_sv: 'Att länka historisk befolkningsdata: källkvalitet, representativitet och inferens'
+  start: 2027
+  end: 2030
+  pi: Stefania Galli
+  organisation: Göteborgs universitet
+  town: Göteborg
+  funder: Swedish Research Council
+  matched:
+  - databas
+  - digit
+  - linked data
+  - ocr
+  abstract: Recent advances in digitisation, optical character recognition, and computing
+    power have made it possible to connect historical records at a large scale and link individuals
+    across sources and generations. Such linked data are increasingly used to study i.e.,
+    life courses, inequality, and …
+  url: ''
+  decision: ''
+  notes: ''
+  listed_as: ''
+  website: ''
+- source: swecris
+  id: 2026-01741_VR
+  grant: VR:2026-01741
+  title: Maritime Congregations, Rituals, and the Evolution of Rock Art Styles in the Nordic
+    Bronze Age (MARE)
+  title_sv: Maritima sammankomster, ritualer och utvecklingen av hällristningsstilar under
+    den nordiska bronsåldern (MARE)
+  start: 2026
+  end: 2030
+  pi: Julian Moyano
+  organisation: Göteborgs universitet
+  town: Göteborg
+  funder: Swedish Research Council
+  matched:
+  - computational
+  - databas
+  - kvantitativ
+  - quantitative
+  abstract: For over two centuries, scholars have noted the uneven distribution and coastal
+    concentration of Nordic Bronze Age rock art (1700–500 BC). Recent research suggests these
+    clusters of rock art reflect coastal congregations where groups from across Scandinavia
+    met to perform rituals and exchange goods …
+  url: ''
+  decision: ''
+  notes: ''
+  listed_as: ''
+  website: ''
+- source: swecris
+  id: 2025-01790_VR
+  grant: VR:2025-01790
+  title: 'Sacred Speech and Political Power: The Role of Preaching at the Councils of Constance
+    and Basel'
+  title_sv: 'Heligt tal och politisk makt: Predikningarnas inflytande vid koncilierna i Konstanz
+    och Basel'
+  start: 2026
+  end: 2030
+  pi: Jacob Langeloh
+  organisation: Stockholms universitet
+  town: Stockholm
+  funder: Swedish Research Council
+  matched:
+  - computational
+  - corpus
+  - digit
+  - språkteknolog
+  abstract: 'At the councils of Constance (1414–18) and Basel (1431–49), secular and spiritual
+    representatives from across Europe met to address the pressing issues of their time: peace
+    among Christians, church reform, and the treatment of non-believers. By declaring the
+    council superior to the pope, they set a …'
+  url: ''
+  decision: ''
+  notes: ''
+  listed_as: ''
+  website: ''
+- source: swecris
+  id: M24-0028_RJ
+  grant: RJ:M24-0028
+  title: 'Echoes of History: Analysis and Decipherment of Historical Writings'
+  title_sv: 'Ekon från det förflutna: Analys och dekryptering av historiska skrifter'
+  start: 2025
+  end: 2032
+  pi: Beáta Megyesi
+  organisation: Stockholms universitet
+  town: Stockholm
+  funder: Riksbankens Jubileumsfond
+  matched:
+  - artificial intelligence
+  - computational
+  - corpus
+  - digit
+  abstract: Exploring historical sources is vital for understanding our collective past. Recent
+    initiatives have focused on analyzing sources of the same origin in various well-known
+    languages and their historical varieties. This project proposes new approaches to analyzing
+    and deciphering sources with …
+  url: ''
+  decision: ''
+  notes: ''
+  listed_as: ''
+  website: ''
+  pi_listed:
+  - 'DECRYPT: Decryption of historical manuscripts'
+- source: swecris
+  id: 2024-00822_VR
+  grant: VR:2024-00822
+  title: 'Surviving The Apocalypse: Modelling Multi-Scalar Impacts And Legacies Of An Ancient
+    Mega Disaster on Human Life-Worlds, Technologies And Demography'
+  title_sv: 'Att Överleva Apokalypsen: flerdimensionell modellering av en förhistorisk megakatastrofs
+    påverkan på mäniskors livsvärldar, teknologier och demografi'
+  start: 2025
+  end: 2029
+  pi: Peter David, Peter David Jordan
+  organisation: Lunds universitet
+  town: Lund
+  funder: Swedish Research Council
+  matched:
+  - computational
+  - corpus
+  - dataset
+  - digit
+  abstract: Archaeologists and historians traditionally frame impacts of environmental catastrophes
+    in terms of societal collapse versus cultural resilience. This project moves beyond simplistic
+    binary scenarios by completing an ambitious new interdisciplinary analysis of one of the
+    largest ever volcanic …
+  url: ''
+  decision: ''
+  notes: ''
+  listed_as: ''
+  website: ''
+- source: swecris
+  id: 2023-00605_VR
+  grant: VR:2023-00605
+  title: 'Grain at any price: Geographical patterns of food security in pre-industrial Europe'
+  title_sv: 'Spannmål till varje pris: Geografiska mönster av livsmedelssäkerhet i det förindustriella
+    Europa'
+  start: 2024
+  end: 2027
+  pi: Fredrik Charpentier Ljungqvist, Fredrik Charpentier
+  organisation: Stockholms universitet
+  town: Stockholm
+  funder: Swedish Research Council
+  matched:
+  - dataset
+  - geografiska informationssystem
+  - geographic information
+  - gis
+  abstract: Grain was a vital product in pre-industrial Europe and its price variations are
+    an indicator of food availability and subsistence stress. Our 3-year project aims to assess,
+    quantify, and explain differences in food security across Europe from the 16th to 19th
+    centuries. We apply geographic …
+  url: ''
+  decision: ''
+  notes: ''
+  listed_as: ''
+  website: ''
+- source: swecris
+  id: SAB23-0022_RJ
+  grant: RJ:SAB23-0022
+  title: 'Political Correctness: A Conceptual History'
+  title_sv: 'Politisk korrekthet: en begreppshistoria'
+  start: 2024
+  end: 2025
+  pi: Magnus Ullén
+  organisation: Stockholms universitet
+  town: Stockholm
+  funder: Riksbankens Jubileumsfond
+  matched:
+  - corpus
+  - databas
+  - digit
+  - korpus
+  abstract: Perhaps no other concept has so drastically altered the nature of contemporary
+    public debate as that of 'political correctness', or 'PC' for short. The concept rose
+    to public awareness in the early 1990s in relation to debates about higher education in
+    the United States, but it very quickly spread …
+  url: ''
+  decision: ''
+  notes: ''
+  listed_as: ''
+  website: ''
+- source: swecris
+  id: 2024-01675_Forte
+  grant: Forte:2024-01675
+  title: The (very) long run health effects of industrial pollution
+  title_sv: Hälsoeffekterna av industriella utsläpp på (väldigt) lång sikt
+  start: 2024
+  end: 2026
+  pi: Johan Ericsson
+  organisation: Uppsala universitet
+  town: Uppsala
+  funder: Forte
+  matched:
+  - databas
+  - digit
+  - machine learning
+  - maskininlärning
+  abstract: The aim of this project is to create a database that can be used to study how
+    industrial pollution affects health in the long run. The project uses advanced machine
+    learning methods to digitise the original returns from the official manufacturing statistics
+    between 1900 and 1962. The material …
+  url: ''
+  decision: ''
+  notes: ''
+  listed_as: ''
+  website: ''
+- source: swecris
+  id: 2026-00365_VR
+  grant: VR:2026-00365
+  title: 'Governing infrastructures: Mediating municipalities in the age of networked computers,
+    1990–2025'
+  title_sv: 'Styrande infrastruktur: Medieringen av kommuner i de nätverksanslutna datorernas
+    tidsålder, 1990–2025'
+  start: 2027
+  end: 2030
+  pi: Johan Jarlbrink
+  organisation: Umeå universitet
+  town: Umeå
+  funder: Swedish Research Council
+  matched:
+  - computational
+  - databas
+  - text analysis
+  abstract: The gradual transition from a rule-based management of Swedish public services
+    to a management of objectives in the 1980s and the 1990s meant that the organization of
+    the welfare state was decentralized. Yet, with a decentralized system it became difficult
+    for the state to see if local authorities …
+  url: ''
+  decision: ''
+  notes: ''
+  listed_as: ''
+  website: ''
+- source: swecris
+  id: 2025-00149_VR
+  grant: VR:2025-00149
+  title: 'SwedPop: Swedish Population Databases for Research'
+  title_sv: 'SwedPop: Svenska befolkningsdatabaser för forskning'
+  start: 2027
+  end: 2030
+  pi: Elisabeth Engberg
+  organisation: Umeå universitet
+  town: Umeå
+  funder: Swedish Research Council
+  matched:
+  - ai
+  - databas
+  - digit
+  abstract: SwedPop is a national research infrastructure, providing access to harmonized
+    high-quality historical Swedish population data, with a large number of demographic and
+    socio-economic variables. Currently, SwedPop includes longitudinal, linked, life-course
+    data for &gt;3.5 million individuals, …
+  url: ''
+  decision: ''
+  notes: ''
+  listed_as: ''
+  website: ''
+- source: swecris
+  id: 2025-01575_VR
+  grant: VR:2025-01575
+  title: '"Go Live! Go Live!": The Audiovisual Mediation of Terrorism in Swedish Television
+    1968–1987'
+  title_sv: '"Lägg ut! Lägg ut!": Terrorismens audiovisuella mediering i svensk television
+    1968–1987'
+  start: 2026
+  end: 2030
+  pi: Daniel Brodén
+  organisation: Göteborgs universitet
+  town: Göteborg
+  funder: Swedish Research Council
+  matched:
+  - digit
+  - digital humaniora
+  - digital humanities
+  abstract: The project contributes to the much-neglected study of Swedish television history
+    in relation to terrorism through a comprehensive analysis of how political terror was
+    represented in public service television during a deeply formative period, 1968–1987.
+    Focusing on key events – including the …
+  url: ''
+  decision: ''
+  notes: ''
+  listed_as: ''
+  website: ''
+- source: swecris
+  id: 2025-04572_VR
+  grant: VR:2025-04572
+  title: Education and disability in history (EDUDIS)
+  title_sv: Utbildning och funktionshinder i historien (EDUDIS)
+  start: 2026
+  end: 2031
+  pi: Anna Larsson
+  organisation: Umeå universitet
+  town: Umeå
+  funder: Swedish Research Council
+  matched:
+  - databas
+  - kvantitativ
+  - textanalys
+  abstract: EDUDIS is proposed as a new research environment that will increase the understanding
+    of the historical relationship between education and disability from the mid-nineteenth
+    century to the present. This is achieved by combining expertise from the history of education
+    and disability history and by …
+  url: ''
+  decision: ''
+  notes: ''
+  listed_as: ''
+  website: ''
+- source: swecris
+  id: 2026-01946_VR
+  grant: VR:2026-01946
+  title: 'Modern Siddhas Along the Bay of Bengal: Tantric Pilgrimage, Vernacular Archives,
+    and Transregional Networks'
+  title_sv: 'Moderna Siddhas vid Bengaliska viken: Tantriska pilgrimsfärder, folkliga arkiv
+    och transregionala nätverk'
+  start: 2026
+  end: 2032
+  pi: Keith Cantu
+  organisation: Malmö universitet
+  town: Malmö
+  funder: Swedish Research Council
+  matched:
+  - digit
+  - digital humaniora
+  - digital humanities
+  abstract: The project investigates modern Siddha traditions along the Bay of Bengal from
+    the 18th century to the present, offering a new framework for understanding South Asian
+    religious history. Moving beyond essentialized models of religious traditions and rigid
+    linguistic or regional boundaries, it …
+  url: ''
+  decision: ''
+  notes: ''
+  listed_as: ''
+  website: ''
+- source: swecris
+  id: 2025-01547_VR
+  grant: VR:2025-01547
+  title: 'Top incomes, inequality and economic change: Sweden, 1911–1950'
+  title_sv: 'Toppinkomster, inkomstojämlikhet och ekonomisk omvandling: Sverige, 1911-1950'
+  start: 2026
+  end: 2029
+  pi: Erik Bengtsson
+  organisation: Lunds universitet
+  town: Lund
+  funder: Swedish Research Council
+  matched:
+  - databas
+  - dataset
+  - machine learning
+  abstract: 'The purpose of this project is to explore the relationship between structural
+    economic change and economic inequality, through a case study of Sweden from 1911 to 1950.
+    By ´structual economic change´, we refer specifically to two things: changes in the sectoral
+    composition of an economy, and the …'
+  url: ''
+  decision: ''
+  notes: ''
+  listed_as: ''
+  website: ''
+  pi_listed:
+  - 'The Swedish transition to equality: income inequality with new micro data, 1862–1970'
+- source: swecris
+  id: 2025-00629_VR
+  grant: VR:2025-00629
+  title: 'Crowdsourcing knowledge in Enlightenment France: Requesting and offering intellectual
+    help through the learned periodical press (1720–1789)'
+  title_sv: 'Crowdsourcing i upplysningstidens Frankrike: Förfrågningar och erbjudanden om
+    intellektuell hjälp i lärda tidskrifter (1720–1789)'
+  start: 2025
+  end: 2029
+  pi: Linn Holmberg
+  organisation: Stockholms universitet
+  town: Stockholm
+  funder: Swedish Research Council
+  matched:
+  - crowdsourc
+  - digit
+  - virtuell
+  abstract: 'The term crowdsourcing commonly refers to a modern Internet phenomenon: when
+    individuals use digital platforms to reach a virtual crowd to gain help with a task. This
+    project explores how the learned periodical press in 18th-century France could be used
+    for similar purposes, by letting readers of …'
+  url: ''
+  decision: ''
+  notes: ''
+  listed_as: ''
+  website: ''
+- source: swecris
+  id: 2025-00506_VR
+  grant: VR:2025-00506
+  title: 'Scribal Variability: The Impact of Medium, Genre, Context, and Audience on Writing
+    Styles in Deir el-Medina (SVar)'
+  title_sv: 'Skrivarens variabilitet: Mediets, genrens, kontextens och publikens påverkan
+    på skrivstilar i Deir el- Medina (Svar)'
+  start: 2025
+  end: 2029
+  pi: Muhammad Ragab
+  organisation: Uppsala universitet
+  town: Uppsala
+  funder: Swedish Research Council
+  matched:
+  - 3d
+  - digit
+  - gis
+  abstract: Leveraging advancements in natural and digital sciences, Egyptology is undergoing
+    a significant revival in the study of material culture. This project investigates the
+    evolution and variation of handwriting styles in Ancient Egypt during the late Bronze
+    Age by analysing the writing practices of …
+  url: ''
+  decision: ''
+  notes: ''
+  listed_as: ''
+  website: ''
+- source: swecris
+  id: 2025-01142_Formas
+  grant: Formas:2025-01142
+  title: Socio-ecological planning of no-fishing MPA to benefit fisheries
+  title_sv: Socioekologisk planering av MPA med fiskeförbud för att gynna fisket
+  start: 2025
+  end: 2029
+  pi: Poul Holm
+  organisation: Göteborgs universitet
+  town: Göteborg
+  funder: Formas
+  matched:
+  - kvantitativ
+  - quantitative
+  - visualis
+  abstract: 'Marine Protected Areas (MPA) are a Nature-based Solution (NbS) that can directly
+    benefit: (1) human well-being and ecosystem services; (2) economic and ecosystem resilience;
+    and (3) biodiversity MPA, as “passive restoration”, are a low cost and practical option
+    for restoration of biodiversity in …'
+  url: ''
+  decision: ''
+  notes: ''
+  listed_as: ''
+  website: ''
+- source: swecris
+  id: 2023-01352_VR
+  grant: VR:2023-01352
+  title: 'From political apathy to democracy: Investigating the role of popular movements
+    in Sweden’s democratization'
+  title_sv: 'Från politisk apati till demokrati: En undersökning av folkrörelsernas roll under
+    Sveriges demokratisering'
+  start: 2024
+  end: 2027
+  pi: Magnus Wennerhag
+  organisation: Södertörns högskola
+  town: Stockholm
+  funder: Swedish Research Council
+  matched:
+  - databas
+  - digit
+  - quantitative
+  abstract: This project investigates the democratization and consolidation of democracy in
+    Sweden from the 1880s to the 1930s, a crucial case for understanding how stable democracies
+    are created. Through an examination of pro-democratic protests and the response of political
+    elites, the study sheds light on …
+  url: ''
+  decision: ''
+  notes: ''
+  listed_as: ''
+  website: ''
+- source: swecris
+  id: 2023-00643_VR
+  grant: VR:2023-00643
+  title: Pictorial Knowledge and Lantern Lectures in the 19th-Century Media Culture
+  title_sv: Bildens kunskap och laternaföredragen i 1800-talets mediekultur
+  start: 2024
+  end: 2027
+  pi: Sonya Petersson
+  organisation: Stockholms universitet
+  town: Stockholm
+  funder: Swedish Research Council
+  matched:
+  - text analysis
+  - visualis
+  - visualiz
+  abstract: At the end of the 19th century, public lectures with image slides made a great
+    success in Sweden and other countries. The lectures were organized by societies of civil
+    education and entertainment and centered around the magic lantern, a medium for image
+    projection with roots in the 17th century. …
+  url: ''
+  decision: ''
+  notes: ''
+  listed_as: ''
+  website: ''
+- source: swecris
+  id: 2023-01366_VR
+  grant: VR:2023-01366
+  title: Was there power in a union? Consequences of union membership and working life factors
+    in turn-of-the-last century Sweden
+  title_sv: Var det kraft i vårt förbund? Konsekvenser av fackföreningsmedlemskap och arbetsmiljö
+    vid förra sekelskiftet
+  start: 2024
+  end: 2027
+  pi: Maria Stanfors
+  organisation: Lunds universitet
+  town: Lund
+  funder: Swedish Research Council
+  matched:
+  - databas
+  - kvantitativ
+  - quantitative
+  abstract: We study collective action and risk management in the Swedish manufacturing industry
+    1880-1930. The project consists of three interrelated parts and deals with 1) why workers
+    joined trade unions depending on who they were and where they worked, and by extension
+    why some firms unionized more than …
+  url: ''
+  decision: ''
+  notes: ''
+  listed_as: ''
+  website: ''
+- source: swecris
+  id: 2023-01246_VR
+  grant: VR:2023-01246
+  title: 'Women on the Waves: Disguised Work and Gendered Geographies in the Nordic 1700s-1800s'
+  title_sv: 'Kvinnliga sjömän: Dolt arbete och genuskodade geografier i 1700-1800-talens Norden'
+  start: 2024
+  end: 2027
+  pi: Martina Hjertman
+  organisation: Göteborgs universitet
+  town: Göteborg
+  funder: Swedish Research Council
+  matched:
+  - digit
+  - gis
+  - visualis
+  abstract: This project adds a fresh outlook on maritime history, history of maritime labour,
+    and expectedly male maritime geographies, by writing a new Nordic history based on hidden,
+    forgotten female actors who during the 1700s-1800s worked in military and merchant fleets
+    disguised as male sailors.The …
+  url: ''
+  decision: ''
+  notes: ''
+  listed_as: ''
+  website: ''
+- source: swecris
+  id: 2026-01142_VR
+  grant: VR:2026-01142
+  title: 'Colonial elite formation, persistence and transformation: The Cape Colony, 1652-1840'
+  title_sv: 'Koloniala eliter: Dess uppkomst, beständighet och förändring i Kapkolonin, 1652-1840'
+  start: 2027
+  end: 2030
+  pi: Erik Green
+  organisation: Lunds universitet
+  town: Lund
+  funder: Swedish Research Council
+  matched:
+  - kvantitativ
+  - quantitative
+  abstract: It is widely recognised that high levels of economic and political power concentration
+    impede long-term economic development in the Global South. It is often argued that European
+    colonialism is the root cause of this concentration of economic and political power among
+    a small elite. Despite this …
+  url: ''
+  decision: ''
+  notes: ''
+  listed_as: ''
+  website: ''
+- source: swecris
+  id: 2026-00697_VR
+  grant: VR:2026-00697
+  title: 'The Mechanical Archive: Distant Readings of the Swedish Landscape'
+  title_sv: 'Det mekaniska arkivet: Distansläsningar av det svenska landskapet'
+  start: 2027
+  end: 2030
+  pi: Pablo Miranda
+  organisation: Lunds universitet
+  town: Lund
+  funder: Swedish Research Council
+  matched:
+  - corpora
+  - digit
+  abstract: 'Enterprises of systematic, even obsessive data collection have been a hallmark
+    of the high modernist state. Postwar Sweden´s meticulous recording of its territory is
+    a clear example of this: aerial photographic surveys were systematized and coordinated
+    with other governmental records such as the …'
+  url: ''
+  decision: ''
+  notes: ''
+  listed_as: ''
+  website: ''
+- source: swecris
+  id: 2026-01069_VR
+  grant: VR:2026-01069
+  title: Why do banks (not) fail? Analysing the causes and remedies of bank instability using
+    big data, 1848 to 1967 (2025)
+  title_sv: 'Varför går banker (inte) omkull: en analys av orsaker och åtgärder mot bankinstabilitet
+    med hjälp av en stor paneldatabas 1848–1967 (2025)'
+  start: 2027
+  end: 2030
+  pi: Anders Ögren
+  organisation: Uppsala universitet
+  town: Uppsala
+  funder: Swedish Research Council
+  matched:
+  - big data
+  - databas
+  abstract: Banking crises are costly and, when they are systemic, they lead to wider economic
+    crises, causing both economic and social hardship for large numbers of people. While we
+    think of banking crises as an aggregate phenomenon, they are the result of individual
+    banks getting into distress. And even …
+  url: ''
+  decision: ''
+  notes: ''
+  listed_as: ''
+  website: ''
+- source: swecris
+  id: 2026-00525_VR
+  grant: VR:2026-00525
+  title: Wither the Swedish model? Union power and the future of collective agreements
+  title_sv: Består den svenska modellen? Facklig styrka och kollektivavtalens framtid
+  start: 2027
+  end: 2030
+  pi: Kristin Linderoth
+  organisation: Lunds universitet
+  town: Lund
+  funder: Swedish Research Council
+  matched:
+  - databas
+  - dataset
+  abstract: To assess the sustainability of the Swedish industrial relations model amid long‑term
+    decline in trade union membership and power, we aim to analyze how these changes affect
+    the resilience of the model’s key institution—branch‑wide collective agreements. We do
+    this by examining patterns and case …
+  url: ''
+  decision: ''
+  notes: ''
+  listed_as: ''
+  website: ''
+- source: swecris
+  id: 2026-01584_VR
+  grant: VR:2026-01584
+  title: Botany in Eden. Plant knowledge and literacy in early Iraq
+  title_sv: Botanik i Eden. Växtkunskap och skriftlighet i det tidiga Irak
+  start: 2026
+  end: 2032
+  pi: Kathryn Kelley
+  organisation: Uppsala universitet
+  town: Uppsala
+  funder: Swedish Research Council
+  matched:
+  - databas
+  - digit
+  abstract: Archaeologists agree that agricultural innovation was fundamental to the world´s
+    first invention of writing in Early Bronze Age Iraq (c.3300–2000 BC). Yet few specialists
+    study these difficult early cuneiform tablets. How and why did writing come to formalize
+    human – plant interactions? In the …
+  url: ''
+  decision: ''
+  notes: ''
+  listed_as: ''
+  website: ''
+- source: swecris
+  id: 2025-00922_VR
+  grant: VR:2025-00922
+  title: 'California Dreamin´: Silicon Valley Knowledge, Culture, and Capital in Late 20th
+    Century Sweden'
+  title_sv: 'Drömmar om Silicon Valley: Kunskap, kultur och kapital i det sena 1900-talets
+    Sverige'
+  start: 2026
+  end: 2029
+  pi: David Larsson, David Larsson Heidenblad
+  organisation: Lunds universitet
+  town: Lund
+  funder: Swedish Research Council
+  matched:
+  - ai
+  - digit
+  abstract: Since the term ‘Silicon Valley’ was coined in the 1970s, the small region in Northern
+    California has generated dreams of a prosperous high-technological future. The purpose
+    of this project is to study how the model of Silicon Valley came to profoundly influence
+    Swedish society through decisive …
+  url: ''
+  decision: ''
+  notes: ''
+  listed_as: ''
+  website: ''
+- source: swecris
+  id: P25-0194_RJ
+  grant: RJ:P25-0194
+  title: 'Sustainability Synergies in Cocoa Production in West Africa: A Comparative-Historical
+    Analysis'
+  title_sv: 'Hållbarhetssynergier i kakaoproduktion i Västafrika: En jämförande historisk
+    analys'
+  start: 2026
+  end: 2028
+  pi: Prince Young Aboagye
+  organisation: Lunds universitet
+  town: Lund
+  funder: Riksbankens Jubileumsfond
+  matched:
+  - kvantitativ
+  - quantitative
+  abstract: Each year, 4.2 million tons of cocoa, valued at $12 billion, is produced globally
+    – 70% in West Africa. Despite its long-standing role as a key driver of economic growth
+    in the region, the cocoa sector faces persistent challenges undermining its economic,
+    social, and environmental sustainability. …
+  url: ''
+  decision: ''
+  notes: ''
+  listed_as: ''
+  website: ''
+- source: swecris
+  id: 2026-01368_VR
+  grant: VR:2026-01368
+  title: 'The Administrative Life of Environmental Problems: Governing Material Flows in the
+    Swedish Metal Industry 1750–1900'
+  title_sv: 'Miljöproblemens administrativa liv: Styrningen av materiella flöden i den svenska
+    metallindustrin 1750–1900'
+  start: 2026
+  end: 2030
+  pi: Jacob Orrje
+  organisation: Uppsala universitet
+  town: Uppsala
+  funder: Swedish Research Council
+  matched:
+  - corpus
+  - digit
+  abstract: This project examines environmental problems in Swedish mining and metal production
+    1750–1900. Drawing on perspectives from environmental history, histories of bureaucracy
+    as knowledge, and economic history, it analyses how concerns about resource scarcity,
+    landscape degradation, pollution, and …
+  url: ''
+  decision: ''
+  notes: ''
+  listed_as: ''
+  website: ''
+  pi_listed:
+  - Mapping the geographies of early modern mining knowledge
+  - Merchants of Enlightenment
+- source: swecris
+  id: 2025-02088_Formas
+  grant: Formas:2025-02088
+  title: 'Östermalmsprojektet: Urban klassegregation och den kreativa förstörelsen av Ladugårdslandet/Östermalm
+    1870–1920.'
+  title_sv: 'The Östermalm Project: Urban Class Segregation and the Creative Destruction of
+    Ladugårdslandet/Östermalm, 1870–1920.'
+  start: 2026
+  end: 2031
+  pi: Ståle Holgersen
+  organisation: Stockholms universitet
+  town: Stockholm
+  funder: Formas
+  matched:
+  - databas
+  - kvantitativ
+  abstract: Östermalm, today a symbol of wealth in Stockholm, was once a poor working-class
+    area with wooden houses and small manors. The destruction of Ladugårdslandet and the construction
+    of Östermalm between 1870 and 1920 – what we call The Östermalm Project – reshaped Stockholm’s
+    social landscape.The …
+  url: ''
+  decision: ''
+  notes: ''
+  listed_as: ''
+  website: ''
+- source: swecris
+  id: 2024-01327_VR
+  grant: VR:2024-01327
+  title: Early modern inequality through machine-read wealth registers
+  title_sv: Tidigmodern ojämlikhet genom maskinlästa förmögenhetsregister
+  start: 2025
+  end: 2029
+  pi: Kerstin Enflo
+  organisation: Lunds universitet
+  town: Lund
+  funder: Swedish Research Council
+  matched:
+  - kvantitativ
+  - quantitative
+  abstract: Recent research has highlighted a surprisingly high level of interpersonal inequality
+    before the industrial revolution, prompting interest in the early modern period. Simultaneously,
+    the technological development enabling machine reading of large amounts of handwritten
+    sources has progressed …
+  url: ''
+  decision: ''
+  notes: ''
+  listed_as: ''
+  website: ''
+- source: swecris
+  id: 2024-06507_VR
+  grant: VR:2024-06507
+  title: Forest and settlement fires in Fennoscandia, 1600–1800
+  title_sv: Skogs- och bosättningsbränder i Fennoskandien, 1600-1800
+  start: 2025
+  end: 2028
+  pi: Jakob Starlander
+  organisation: Sveriges lantbruksuniversitet
+  town: Uppsala
+  funder: Swedish Research Council
+  matched:
+  - kvantitativ
+  - quantitative
+  abstract: The aim of this project is to increase our understanding of how forest fires and
+    settlement fires affected and were managed by rural populations in Fennoscandia (Sweden,
+    Norway, Finland) during the early modern period (1600–1800). The research will be interdisciplinary
+    and based on sources such as …
+  url: ''
+  decision: ''
+  notes: ''
+  listed_as: ''
+  website: ''
+- source: swecris
+  id: 2024-01114_VR
+  grant: VR:2024-01114
+  title: Mill capacities and mill monopolies in Early Modern Sweden, 1625–1825
+  title_sv: Kvarnkapacitet och kvarnmonopol i det tidigmoderna Sverige, 1625–1825
+  start: 2025
+  end: 2028
+  pi: Martin Andersson
+  organisation: Sveriges lantbruksuniversitet
+  town: Uppsala
+  funder: Swedish Research Council
+  matched:
+  - databas
+  - quantitative
+  abstract: The aim of this project is to study the economic and social workings of the milling
+    industry in Sweden during the Early Modern period (ca. 1625–1825). The main research question
+    is how local mill monopolies arose, persisted, and changed over the period, and how this
+    resulted in lacking milling …
+  url: ''
+  decision: ''
+  notes: ''
+  listed_as: ''
+  website: ''
+- source: swecris
+  id: 2024-01565_VR
+  grant: VR:2024-01565
+  title: 'Putting a price on health: Knowledge claims and ethical considerations in the field
+    of health economics'
+  title_sv: 'Den prissatta hälsan: Kunskapsanspråk och etiska överväganden inom det hälsoekonomiska
+    fältet'
+  start: 2025
+  end: 2028
+  pi: Annika Berg
+  organisation: Stockholms universitet
+  town: Stockholm
+  funder: Swedish Research Council
+  matched:
+  - kvantitativ
+  - quantitative
+  abstract: This project analyses how epistemological ambiguities and ethical dilemmas have
+    been discussed within, and in relation to, health economics. Since ca 1960 this field
+    of knowledge has discreetly but firmly established itself as both academic subdiscipline
+    and auxiliary science for healthcare …
+  url: ''
+  decision: ''
+  notes: ''
+  listed_as: ''
+  website: ''
+- source: swecris
+  id: 2024-01264_VR
+  grant: VR:2024-01264
+  title: The Linguistic Landscape of Runestones
+  title_sv: Runstenarnas språkliga landskap
+  start: 2025
+  end: 2029
+  pi: Per Holmberg
+  organisation: Göteborgs universitet
+  town: Göteborg
+  funder: Swedish Research Council
+  matched:
+  - digit
+  - visualiz
+  abstract: The Linguistic Landscape of Runestones investigates the practice of carving and
+    erecting runestones during the Viking Age (790–1100 CE) as the first example of how writing
+    was used in Scandinavia to create linguistic landscapes. In previous research, it has
+    been difficult to adress the fact that …
+  url: ''
+  decision: ''
+  notes: ''
+  listed_as: ''
+  website: ''
+- source: swecris
+  id: 2024-01055_VR
+  grant: VR:2024-01055
+  title: Utebliven nyöversättning i svensk översättningshistoria
+  title_sv: Non-Retranslation in Swedish Translation History
+  start: 2025
+  end: 2028
+  pi: Elin Svahn
+  organisation: Stockholms universitet
+  town: Stockholm
+  funder: Swedish Research Council
+  matched:
+  - digital humaniora
+  - digital humanities
+  abstract: 'Retranslations are often discussed in relation to temporal dimensions. For example,
+    it is often assumed that literary works age and should be updated for every generation.
+    This project studies the inversed phenomenon: non-retranslations – translations that are
+    republished over a long period of time …'
+  url: ''
+  decision: ''
+  notes: ''
+  listed_as: ''
+  website: ''
+- source: swecris
+  id: 2025-02053_Forte
+  grant: Forte:2025-02053
+  title: WHOLE - Interdisciplinary Centre for Women’s Health Over the LifecoursE-  at the
+    intersection of reproductive transitions, mental health and pain
+  title_sv: WHOLE - tvärvetenskapligt centrum för kvinnors hälsa i ett livsloppsperspektiv-
+    i skärningspunkten mellan reproduktiva övergångar, psykisk ohälsa och smärta
+  start: 2025
+  end: 2033
+  pi: Alkistis Skalkidou
+  organisation: Uppsala universitet
+  town: Uppsala
+  funder: Forte
+  matched:
+  - digital humaniora
+  - digital humanities
+  abstract: Led by Uppsala University, in partnership with key researchers at the Karolinska
+    Institutet and relevant stakeholders, the proposed centre will unite leading expertise,
+    novel methodologies and unique datasets to pursue cutting-edge research aligned with Sweden’s
+    national initiative on Women’s …
+  url: ''
+  decision: ''
+  notes: ''
+  listed_as: ''
+  website: ''
+- source: swecris
+  id: 2023-01657_VR
+  grant: VR:2023-01657
+  title: Contestation or Collaboration? Southeast Asian actors and ideas in building colonial
+    empires, c. 1700-1942
+  title_sv: Konkurrens eller samarbete? Sydostasiatiska aktörer och idéer i byggandet av koloniala
+    imperier, ca 1700-1942
+  start: 2024
+  end: 2027
+  pi: Maarten Manse
+  organisation: Linnéuniversitetet
+  town: Växjö
+  funder: Swedish Research Council
+  matched:
+  - digit
+  - textanalys
+  abstract: The project investigates indigenous perspectives on colonial domination in Maritime
+    Southeast Asia, c. 1700-1942. Here, centuries of British and Dutch colonialism rendered
+    enormous archival collections. However, historians have been prone to use abundantly available
+    transcripts and copies of …
+  url: ''
+  decision: ''
+  notes: ''
+  listed_as: ''
+  website: ''
+- source: swecris
+  id: 2023-04477_VR
+  grant: VR:2023-04477
+  title: Decoding the marketization of education in Sweden through computational analyses
+  title_sv: Marknadsskolan avkodad - datalingvistsiska analyser av 40 års utbildningspolitik
+  start: 2024
+  end: 2028
+  pi: Christian Lundahl
+  organisation: Örebro universitet
+  town: Örebro
+  funder: Swedish Research Council
+  matched:
+  - computational
+  - textanalys
+  abstract: The radical transformation of the Swedish educational system in a neo-liberal
+    direction in the last decades is often viewed as both paradoxical and puzzling. Consequently,
+    a substantial body of research has analysed the marketization of education in Sweden and
+    its consequences from a number of …
+  url: ''
+  decision: ''
+  notes: ''
+  listed_as: ''
+  website: ''
+- source: swecris
+  id: 2023-01264_VR
+  grant: VR:2023-01264
+  title: 'Disability in Past Life Histories: Archival Facts and Literary Fiction from 19th-century
+    Sweden (DISTORY)'
+  title_sv: 'Funktionsnedsättningar och livshistorier: Fakta och fiktion från 1800-talets
+    Sverige (DISTORY)'
+  start: 2024
+  end: 2027
+  pi: Lotta Vikström
+  organisation: Umeå universitet
+  town: Umeå
+  funder: Swedish Research Council
+  matched:
+  - digit
+  - quantitative
+  abstract: Combining a rich set of archival sources from the 1800s with literary fiction
+    from the time describing people with disabilities, this project brings greater depth to
+    the understanding of their life in history. While the focus is on Sweden, the questions,
+    methods and results will interest …
+  url: ''
+  decision: ''
+  notes: ''
+  listed_as: ''
+  website: ''
+- source: swecris
+  id: 2023-00851_VR
+  grant: VR:2023-00851
+  title: 'Funding Effects: The Emergence of Public Research Councils and the Formation of
+    the Human Sciences in Sweden, 1947–1977'
+  title_sv: 'Forskningsfinansieringens effekter: De statliga forskningsrådens etablering och
+    humanvetenskapernas formering, 1947–1977'
+  start: 2024
+  end: 2028
+  pi: Per Wisselgren
+  organisation: Uppsala universitet
+  town: Uppsala
+  funder: Swedish Research Council
+  matched:
+  - kvantitativ
+  - quantitative
+  abstract: This project investigates the emergence of the public research funding system
+    and the formation of the human sciences in postwar Sweden. Empirically, the study focuses
+    on the Social Science Research Council (1947–1977), the Humanities Fund (1947–1959) and
+    the Humanities Research Council …
+  url: ''
+  decision: ''
+  notes: ''
+  listed_as: ''
+  website: ''
+- source: swecris
+  id: 2023-00363_VR
+  grant: VR:2023-00363
+  title: Scandinavian Jewish Studies
+  title_sv: Nordisk judaistik
+  start: 2024
+  end: 2027
+  pi: Svante Lundgren
+  organisation: Lunds universitet
+  town: Lund
+  funder: Swedish Research Council
+  matched:
+  - databas
+  - digit
+  abstract: Nordisk judaistik – Scandinavian Jewish Studies (NJ) har som mål att främja judaistiken
+    i Norden genom att publicera artiklar och recensera nyutkomna böcker. NJ är tvärvetenskaplig
+    och publicerar bidrag från fler discipliner som historia, religionsvetenskap, språkvetenskap,
+    sociologi, …
+  url: ''
+  decision: ''
+  notes: ''
+  listed_as: ''
+  website: ''
+- source: swecris
+  id: 2026-08196_VR
+  grant: VR:2026-08196
+  title: 1700-tal. Nordic Journal for Eighteenth-Century Studies (2027–2029)
+  title_sv: 1700-tal. Nordic Journal for Eighteenth-Century Studies (2027–2029)
+  start: 2027
+  end: 2030
+  pi: Johannes Ljungberg
+  organisation: Linköpings universitet
+  town: Linköping
+  funder: Swedish Research Council
+  matched:
+  - digit
+  abstract: '1700-tal: Nordic Journal for Eighteenth-Century Studies är Nordens ledande tidskrift
+    för forskning om sjuttonhundratalet. Här publicerar alltifrån etablerade professorer till
+    nyblivna doktorer sakkunniggranskad forskning på såväl skandinaviska som internationella
+    språk. Här sker det huvudsakliga …'
+  url: ''
+  decision: ''
+  notes: ''
+  listed_as: ''
+- source: swecris
+  id: 2025-00148_VR
+  grant: VR:2025-00148
+  title: ArchLab - National infrastructure for archaeological science
+  title_sv: ArchLab - Nationell infrastruktur för laborativ arkeologi
+  start: 2027
+  end: 2028
+  pi: Philip Buckland
+  organisation: Umeå universitet
+  town: Umeå
+  funder: Swedish Research Council
+  matched:
+  - ai
+  abstract: ArchLab, Sweden’s National Infrastructure for Archaeological Science, aims to
+    revolutionize understanding of human cultural and environmental history. It represents
+    a transformative opportunity for archaeological research, enhancing international competitiveness
+    and ensuring long-term integration …
+  url: ''
+  decision: ''
+  notes: ''
+  listed_as: ''
+  website: ''
+- source: swecris
+  id: 2026-08239_VR
+  grant: VR:2026-08239
+  title: Current Swedish Archaeology
+  title_sv: Current Swedish Archaeology
+  start: 2027
+  end: 2030
+  pi: Ing-Marie Back
+  organisation: Lunds universitet
+  town: Lund
+  funder: Swedish Research Council
+  matched:
+  - digit
+  abstract: Current Swedish Archaeology (CSA) är Sveriges ledande engelskspråkiga tidskrift
+    inom arkeologi. Dess vetenskapliga fokus är på teoretiska, metodiska och tolkande frågor.
+    CSA spelar en central roll för forskningsområdet genom att föra samman svensk och skandinavisk
+    arkeologi med den internationella …
+  url: ''
+  decision: ''
+  notes: ''
+  listed_as: ''
+- source: swecris
+  id: 2026-01024_VR
+  grant: VR:2026-01024
+  title: Detecting markers of prehistoric agricultural migration into forested areas using
+    the historically documented settlement of the Forest Finns
+  title_sv: Detektering av markörer för förhistorisk jordbruksmigration till skogsområden
+    med hjälp av den historiskt dokumenterade bosättningen av skogsfinnarna
+  start: 2027
+  end: 2030
+  pi: Natalia Riabogina
+  organisation: Göteborgs universitet
+  town: Göteborg
+  funder: Swedish Research Council
+  matched:
+  - quantitative
+  abstract: Slash-and-burn cultivation (swidden) has defined agricultural colonisation of
+    forested regions since the Neolithic, but its detection in prehistoric contexts remains
+    challenging due to minimal material traces. This project develops calibrated palaeoproxy
+    indicators to identify swidden agriculture …
+  url: ''
+  decision: ''
+  notes: ''
+  listed_as: ''
+  website: ''
+- source: swecris
+  id: 2026-00542_VR
+  grant: VR:2026-00542
+  title: Digitalization and Decolonization of Cultural Heritage in Natural History Museums
+  title_sv: Digitalisering och avkolonisering av kulturarvet i naturhistoriska museer
+  start: 2027
+  end: 2030
+  pi: Amanda Wasielewski
+  organisation: Uppsala universitet
+  town: Uppsala
+  funder: Swedish Research Council
+  matched:
+  - digit
+  abstract: Natural history museums are primarily scientific institutions that aim to research,
+    collect, and educate the public about life on Earth and its environments. Many natural
+    history collections originated in cabinets of curiosity owned by wealthy men from the
+    seventeenth to nineteenth centuries. Given …
+  url: ''
+  decision: ''
+  notes: ''
+  listed_as: ''
+  website: ''
+- source: swecris
+  id: 2026-08792_VR
+  grant: VR:2026-08792
+  title: 'HAZE: Hazel–Human Relations in Southern and Western Scandinavia, 11,700–7,000 cal
+    BP'
+  title_sv: 'HAZE: Relationer mellan hassel och människor i södra och västra Skandinavien,
+    11 700–7 000 cal BP'
+  start: 2027
+  end: 2030
+  pi: Paulina Blaesild
+  organisation: Lunds universitet
+  town: Lund
+  funder: Swedish Research Council
+  matched:
+  - dataset
+  abstract: The first rapid expansion of hazel (Corylus avellana) in Scandinavia has been
+    linked to the dispersal of Stone Age foragers into the region c. 11,000 cal BP. Recent
+    studies suggest that foragers may have maintained local hazel populations to secure hazelnuts
+    and woody resources. Yet the extent to …
+  url: ''
+  decision: ''
+  notes: ''
+  listed_as: ''
+- source: swecris
+  id: 2026-01132_VR
+  grant: VR:2026-01132
+  title: Morality as Cooperation in the first 600 years of Christianity
+  title_sv: Moral som samarbete under kristendomens 600 första år
+  start: 2027
+  end: 2030
+  pi: Rikard Roitto
+  organisation: Teologiska högskolan, Stockholm
+  town: Stockholm
+  funder: Swedish Research Council
+  matched:
+  - digital humaniora
+  abstract: The research project investigates the continuity and variation of moral codes
+    for cooperation during the first 600 years of Christianity. By integrating Morality as
+    Cooperation (MAC) theory with state-of-the-art Natural Language Processing (NLP) and qualitative
+    studies, the study seeks to map how …
+  url: ''
+  decision: ''
+  notes: ''
+  listed_as: ''
+  website: ''
+- source: swecris
+  id: 2026-07999_VR
+  grant: VR:2026-07999
+  title: Opuscula. Annual of the Swedish Institutes at Athens and Rome
+  title_sv: Opuscula. Årsskrift för de svenska instituten i Athen och Rom
+  start: 2027
+  end: 2030
+  pi: Ulf R.
+  organisation: Svenska institutet i Rom
+  town: Stockholm
+  funder: Swedish Research Council
+  matched:
+  - digit
+  abstract: Opuscula. Annual of the Swedish Institutes at Athens and Rome är den enda svenska
+    facktidskriften med inriktning på medelhavsarkeologi och antikens historia, filosofi,
+    religion, konst och arkitektur. Tidskriften är väletablerad inom detta internationella
+    forskningsfält, med en stor spridning. …
+  url: ''
+  decision: ''
+  notes: ''
+  listed_as: ''
+- source: swecris
+  id: 2026-01257_VR
+  grant: VR:2026-01257
+  title: Queering the gods? Creativity and contest in trans-Turkic mythology
+  title_sv: Gudar bortom normen? Att omskapa trans-turkisk mytologi med queer blick
+  start: 2027
+  end: 2030
+  pi: Torsten Janson
+  organisation: Lunds universitet
+  town: Lund
+  funder: Swedish Research Council
+  matched:
+  - digit
+  abstract: Mythology has often been mobilised to naturalise cosmic order, social norms, and
+    national belonging. At the same time, myths may be reworked as sites of normative critique
+    when reimagined beyond fixed identities and national frameworks. This project examines
+    current recreations of Turkic mythology …
+  url: ''
+  decision: ''
+  notes: ''
+  listed_as: ''
+  website: ''
+- source: swecris
+  id: 2026-01139_VR
+  grant: VR:2026-01139
+  title: Social exclusion on welfare state TV. Investigative journalism in Sweden, 1958–1976
+  title_sv: Socialt utanförskap på välfärdsstats-TV. Granskande journalistik i Sverige, 1958–1976
+  start: 2027
+  end: 2030
+  pi: Ulrika Holgersson
+  organisation: Lunds universitet
+  town: Lund
+  funder: Swedish Research Council
+  matched:
+  - text analysis
+  abstract: The grand narrative of the welfare state’s rise and fall is often invoked in today’s
+    public debate. A nostalgic golden age, marked by social harmony, a rational and consensus‑driven
+    public sphere, and objective journalism, is likewise implied. Yet this image is a myth,
+    as democratic societies have …
+  url: ''
+  decision: ''
+  notes: ''
+  listed_as: ''
+  website: ''
+- source: swecris
+  id: 2026-00615_VR
+  grant: VR:2026-00615
+  title: The Kreyòl Declarations of the Haitian Revolution and the History of Human Rights
+    - Recovering a Lost Legacy
+  title_sv: Den haitiska revolutionens kreyòldeklarationer och de mänskliga rättighernas historia
+    - Att återvinna ett förlorat arv
+  start: 2027
+  end: 2030
+  pi: Tomas Wedin
+  organisation: Högskolan i Halmstad
+  town: Halmstad
+  funder: Swedish Research Council
+  matched:
+  - corpus
+  abstract: 'The purpose of this project is to investigate the abolition of slavery in the
+    Haitian Revolution (1791–1804) and the history of human rights by focusing on a near‑universally
+    neglected source: a corpus of revolutionary declarations in Kreyòl Ayisien, Haitian Creole.
+    In the ongoing gold rush on the …'
+  url: ''
+  decision: ''
+  notes: ''
+  listed_as: ''
+  website: ''
+- source: swecris
+  id: 2026-00612_VR
+  grant: VR:2026-00612
+  title: The Paratextual History of the Book of Psalms (PARAPs)
+  title_sv: Psaltarens paratextuella historia (PARAPs)
+  start: 2027
+  end: 2030
+  pi: David Davage
+  organisation: Örebro Teologiska Högskola
+  town: Örebro
+  funder: Swedish Research Council
+  matched:
+  - corpus
+  abstract: The purpose of PARAPs is to explore paratextual plurality and material embodiment
+    in the Hebrew Book of Psalms. The project is situated within recent developments in manuscript
+    studies and historical text criticism that increasingly foreground the material dimensions
+    of textual transmission in …
+  url: ''
+  decision: ''
+  notes: ''
+  listed_as: ''
+  website: ''
+- source: swecris
+  id: 2026-04305_VR
+  grant: VR:2026-04305
+  title: 'The didactics of the image: a study of the significance and function of the wall
+    chart in the Swedish elementary school, 1842-1962'
+  title_sv: 'Bildens didaktik: en studie av skolplanschens betydelse och funktion i folkskolan,
+    1842–1962'
+  start: 2027
+  end: 2031
+  pi: Jakob Evertsson
+  organisation: Stockholms universitet
+  town: Stockholm
+  funder: Swedish Research Council
+  matched:
+  - text analysis
+  abstract: The project investigates the significance and function of the wall chart in the
+    Swedish elementary school between 1842 and 1962, aiming to explain how and why the pedagogical
+    image came to play a central role in education. Using a theoretical framework based on
+    multimodal social semiotics, the wall …
+  url: ''
+  decision: ''
+  notes: ''
+  listed_as: ''
+  website: ''
+- source: swecris
+  id: 2026-00400_VR
+  grant: VR:2026-00400
+  title: 'Tracking Gendered Wealth Inequality: Evidence from Sweden, 1850–1950'
+  title_sv: En historisk kartläggning av könsskillnader i förmögenhet i Sverige, 1850–1950
+  start: 2027
+  end: 2030
+  pi: Elise Dermineur
+  organisation: Stockholms universitet
+  town: Stockholm
+  funder: Swedish Research Council
+  matched:
+  - databas
+  abstract: This project investigates the gender wealth gap in Sweden from 1850 to 1950, addressing
+    a critical yet understudied dimension of economic inequality. While wealth inequality
+    has been extensively analyzed, its gendered aspects—how women accumulated, managed, and
+    transmitted wealth—remain poorly …
+  url: ''
+  decision: ''
+  notes: ''
+  listed_as: ''
+  website: ''
+- source: swecris
+  id: 2026-00955_VR
+  grant: VR:2026-00955
+  title: 'Useful Subjects, Useful Citizens: Women and Utilist Thought in 18th-Century Sweden'
+  title_sv: 'Nyttiga rön, nyttiga medborgare: Kvinnor och utilistiskt tänkande i 1700-talets
+    Sverige'
+  start: 2027
+  end: 2030
+  pi: Matilda Amundsen
+  organisation: Göteborgs universitet
+  town: Göteborg
+  funder: Swedish Research Council
+  matched:
+  - digit
+  abstract: Useful Subjects, Useful Citizens offers the first comprehensive analysis of women´s
+    engagement with notions of usefulness (nytta) and public benefit in 18t-century Sweden,
+    examining these as historically specific means through which women articulated claims
+    to political legitimacy and civic …
+  url: ''
+  decision: ''
+  notes: ''
+  listed_as: ''
+  website: ''
+- source: swecris
+  id: 2026-01251_Vinnova
+  grant: Vinnova:2026-01251
+  title: Deep History – Planning a Horizon Europe proposal for AI-assisted discovery and contextualisation
+    of museum collections
+  title_sv: Deep History
+  start: 2026
+  end: 2027
+  pi: Håkan Lindhé
+  organisation: Deep Vision AB
+  town: Helsingborg
+  funder: Vinnova
+  matched:
+  - ai
+  abstract: The purpose of the project is to prepare a competitive international proposal
+    for Deep History. The aim is to develop the project concept, consortium, work plan, budget
+    and impact logic for an AI-assisted model that helps museums and cultural heritage actors
+    make collections more searchable, …
+  url: ''
+  decision: ''
+  notes: ''
+  listed_as: ''
+  website: ''
+- source: swecris
+  id: P25-0754_RJ
+  grant: RJ:P25-0754
+  title: 'Genuine Fake Technology: Using mentalism magic trick methods to simulate the experiences
+    of future technologies'
+  title_sv: 'Äkta Fejkteknologi: Att använda mentalismens magiska metoder för att utforska
+    upplevelsen av framtida teknologier'
+  start: 2026
+  end: 2028
+  pi: Matthew Tompkins
+  organisation: Lunds universitet
+  town: Lund
+  funder: Riksbankens Jubileumsfond
+  matched:
+  - ai
+  abstract: Recent advances in neuroscience and AI have made it increasingly possible to read
+    human minds directly from brain activity, without participants reporting how they think
+    or feel. Potentially, these developments could become the ultimate invasion of human privacy,
+    threatening our subjective agency …
+  url: ''
+  decision: ''
+  notes: ''
+  listed_as: ''
+  website: ''
+- source: swecris
+  id: 2026-08921_VR
+  grant: VR:2026-08921
+  title: NecroBiomes. Detecting the human necrobiome in archaeological and forensic sediments
+    using environmental DNA
+  title_sv: 'NecroBiomes: Att spåra mänsklig förmultning med hjälp av DNA i jord'
+  start: 2026
+  end: 2029
+  pi: Rita Peyroteo
+  organisation: Uppsala universitet
+  town: Uppsala
+  funder: Swedish Research Council
+  matched:
+  - computational
+  abstract: NecroBiomes investigates whether human decomposition leaves a persistent biomolecular
+    signature in surrounding soils, detectable via environmental DNA (eDNA). When a body decays,
+    fluids and gut microbes enter the ground, creating a distinct ecological community termed
+    the necrobiome. The project …
+  url: ''
+  decision: ''
+  notes: ''
+  listed_as: ''
+- source: swecris
+  id: 2025-00999_VR
+  grant: VR:2025-00999
+  title: 'Portrait of the Writer as a Woman: Images of Female Literary Authority in the Renaissance'
+  title_sv: Portratt av författaren som kvinna. Visuella representationer av kvinnlig litterär
+    auktoritet under renässansen
+  start: 2026
+  end: 2029
+  pi: Maria H. Oen, Maria H.
+  organisation: Lunds universitet
+  town: Lund
+  funder: Swedish Research Council
+  matched:
+  - digit
+  abstract: This project undertakes the first systematic study of women’s author portraits
+    and investigates the visual strategies shaping and legitimizing their literary authority
+    between the late 14th and through the 16th centuries. These portraits, largely overlooked
+    by scholars, helped women claim public …
+  url: ''
+  decision: ''
+  notes: ''
+  listed_as: ''
+  website: ''
+- source: swecris
+  id: 2026-01993_VR
+  grant: VR:2026-01993
+  title: SKaGERRAK
+  title_sv: SKaGERRAK
+  start: 2026
+  end: 2030
+  pi: Greer Jarrett
+  organisation: Lunds universitet
+  town: Lund
+  funder: Swedish Research Council
+  matched:
+  - digit
+  abstract: Seafaring and the sea were central affordances of the Viking Age, but scholarship
+    continues to rely on terrestrial data and perspectives, causing biases and knowledge gaps.
+    The aims of this project are to investigate (1) how maritime trade was organised in the
+    late Viking Age (c. 950-1050 AD), and …
+  url: ''
+  decision: ''
+  notes: ''
+  listed_as: ''
+  website: ''
+- source: swecris
+  id: SAB25-0015_RJ
+  grant: RJ:SAB25-0015
+  title: 'Sacred Blueprints: Temple Politics and Social Transformation from Nabonidus to Qumran'
+  title_sv: 'Gudomlig arkitektur: Tempelpolitik och social transformation från Nabonidus till
+    Qumran.'
+  start: 2026
+  end: 2027
+  pi: Kamilla Skarström Hinojosa
+  organisation: Göteborgs universitet
+  town: Göteborg
+  funder: Riksbankens Jubileumsfond
+  matched:
+  - corpus
+  abstract: This project examines how temple imagery and architectural symbolism in the Dead
+    Sea Scrolls express social transformation, political resistance, and divine justice. By
+    comparing Qumran’s temple discourse with King Nabonidus’ renovations in late Mesopotamia,
+    it proposes a new model for how ancient …
+  url: ''
+  decision: ''
+  notes: ''
+  listed_as: ''
+  website: ''
+- source: swecris
+  id: 2026-00383_Vinnova
+  grant: Vinnova:2026-00383
+  title: Travel Grant Climate Week Singapore April 20th -24th 2026
+  title_sv: Resebidrag 2026 Singapore, Climate Week / Earth Day, 20 24 april
+  start: 2026
+  end: 2026
+  pi: Owen Gaffney
+  organisation: Planetary Stewardship International AB
+  town: Stockholm
+  funder: Vinnova
+  matched:
+  - ai
+  abstract: <This text has been machine translated>The project strengthened collaborations
+    between Swedish and Singaporean actors in climate innovation, investments, policy and
+    system change. The goals were met. Important results were in-depth dialogue with foundations
+    about de-risking funding for sustainable …
+  url: ''
+  decision: ''
+  notes: ''
+  listed_as: ''
+  website: ''
+- source: swecris
+  id: 2025-01441_VR
+  grant: VR:2025-01441
+  title: 'When out of money: Imaginations of art as self-organization'
+  title_sv: 'När pengarna är slut: En föreställning om konst som självorganisering'
+  start: 2026
+  end: 2029
+  pi: Nils Claesson
+  organisation: Stiftelsen Institutet för Framtidsstudier
+  town: Stockholm
+  funder: Swedish Research Council
+  matched:
+  - digit
+  abstract: The research project is based on "Money – a Commentary on the New Economy" (2001),
+    an art project funded by the Swedish Institute. It was the culmination of an initiative
+    in which young self-organized artists in Scandinavia and the former Soviet Union networked
+    in the name of democracy, hoping for …
+  url: ''
+  decision: ''
+  notes: ''
+  listed_as: ''
+  website: ''
+- source: swecris
+  id: FX25-0035_RJ
+  grant: RJ:FX25-0035
+  title: Yesterday’s answers to tomorrow’s questions - Re-learning how to organize aircraft  development
+    from scratch at Saab and how to get faster.
+  title_sv: Gårdagens svar på morgondagens frågor - Att lära sig på nytt hur man organiserar
+    flygplansutveckling från grunden på Saab och hur man kan bli snabbare.
+  start: 2026
+  end: 2028
+  pi: Marie Bengtsson
+  organisation: SAAB Aktiebolag
+  town: Linköping
+  funder: Riksbankens Jubileumsfond
+  matched:
+  - digit
+  abstract: Sweden is undertaking its largest rearmament effort since the Cold War, but rapid
+    capability development is hampered by long lead times and generational gaps in organizational
+    knowledge. Saab, as a central actor, faces the challenge of developing a new fighter aircraft
+    without recent greenfield …
+  url: ''
+  decision: ''
+  notes: ''
+  listed_as: ''
+  website: ''
+- source: swecris
+  id: 2025-00284_VR
+  grant: VR:2025-00284
+  title: 'Audiovisual Aesthetics in Formation: Comparative and Computational Analysis of Transatlantic
+    Television Style, 1970 – 1989'
+  title_sv: 'Audiovisuell estetik under omförhandling: Komparativ och datorbaserad analys
+    av television i Sverige och USA, 1970 – 1989'
+  start: 2025
+  end: 2029
+  pi: Johan Malmstedt
+  organisation: Göteborgs universitet
+  town: Göteborg
+  funder: Swedish Research Council
+  matched:
+  - computational
+  abstract: How have our conventions regarding the interplay between image and sound in audiovisual
+    media been shaped? Recent research shows that specific combinations of sound and image
+    affect our cognitive processes and emotional responses – yet these means for cross-modal
+    interaction have their own history. …
+  url: ''
+  decision: ''
+  notes: ''
+  listed_as: ''
+  website: ''
+- source: swecris
+  id: 2024-01879_VR
+  grant: VR:2024-01879
+  title: 'Beyond Demographics: Utilizing Ancient Biomolecules to Reconstruct Individual Health
+    and Societal Dynamics in Prehistoric Northern Europe'
+  title_sv: 'Bortom demografiska studier: Att använda biomolekyler för att rekonstruera förhistoriska
+    individers hälsa och sociala dynamik'
+  start: 2025
+  end: 2031
+  pi: Helena Jankovic, Helena Jankovic Malmström
+  organisation: Uppsala universitet
+  town: Uppsala
+  funder: Swedish Research Council
+  matched:
+  - dataset
+  abstract: How prehistoric people lived, interacted and died have been investigated and debated
+    since the dawn of archaeology. Recently, an unpreceded number of new repositories for
+    bioinformation with potential to aid our understanding of the human past have been discovered.
+    We have assembled a team of …
+  url: ''
+  decision: ''
+  notes: ''
+  listed_as: ''
+  website: ''
+- source: swecris
+  id: 2024-01213_VR
+  grant: VR:2024-01213
+  title: 'Birthing Inequity: Legacies of Colonial Maternal Health and Child Welfare Services
+    in Africa'
+  title_sv: Arv från koloniala mödra- och barnavård i Afrika
+  start: 2025
+  end: 2028
+  pi: Jeanne Cilliers
+  organisation: Linköpings universitet
+  town: Linköping
+  funder: Swedish Research Council
+  matched:
+  - quantitative
+  abstract: This research investigates the enduring impact of British colonization on maternal
+    and child health services in Sub-Saharan Africa. With maternal mortality remaining a challenge,
+    especially in developing countries, and disparities persisting in access to quality services,
+    this study aims to explore …
+  url: ''
+  decision: ''
+  notes: ''
+  listed_as: ''
+  website: ''
+- source: swecris
+  id: 2024-01696_Formas
+  grant: Formas:2024-01696
+  title: 'Figuring Nämforsen: Image, Friction and Relationality along the Ångerman River,
+    Västernorrland'
+  title_sv: Friktion, Figurer och Forsar, hällristningar och bilder som relationsskapare vid
+    Nämforsen, Ångermanälven, Västernorrland
+  start: 2025
+  end: 2030
+  pi: Andrew Jones
+  organisation: Stockholms universitet
+  town: Stockholm
+  funder: Formas
+  matched:
+  - digit
+  abstract: How do different types of image-making forge different relationships with the
+    world and how might they articulate and create relationships of care that can facilitate
+    positive futures for the planet?This project explores this question through an examination
+    of Nämforsen and the Ångerman River …
+  url: ''
+  decision: ''
+  notes: ''
+  listed_as: ''
+  website: ''
+- source: swecris
+  id: 2024-00988_VR
+  grant: VR:2024-00988
+  title: GeneaLogies of Old Wealth. Inequalities, inheritance and social (im)mobility in Sweden,
+    1850-1950
+  title_sv: Gamla pengar. Ekonomisk ojämlikhet, arv och social (o)rörlighet i Sverige, 1850-1950
+  start: 2025
+  end: 2028
+  pi: Martin Dackling
+  organisation: Lunds universitet
+  town: Lund
+  funder: Swedish Research Council
+  matched:
+  - quantitative
+  abstract: The persistent global issue of wealth inequality continues to challenge researchers,
+    with significant gaps remaining in our understanding of inter-generational wealth transmission
+    and its role in widening economic disparities. This project addresses these gaps by examining
+    the inheritance and …
+  url: ''
+  decision: ''
+  notes: ''
+  listed_as: ''
+  website: ''
+- source: swecris
+  id: P24-0046_RJ
+  grant: RJ:P24-0046
+  title: Inflation measurement and the dark side of the digital
+  title_sv: 'Inflationsmåttet och den digitala ekonomins baksidor: gambling, gratistjänster
+    och konsumentsubjektet i KPI'
+  start: 2025
+  end: 2027
+  pi: Rasmus Fleischer
+  organisation: Stockholms universitet
+  town: Stockholm
+  funder: Riksbankens Jubileumsfond
+  matched:
+  - digit
+  abstract: The contrasting agendas of two separate research fields are here brought into
+    a productive relation. On the one hand, during the past 30 years, many economists have
+    voiced concern that inflation is being "mismeasured". According to their claim, established
+    methods for calculating the Consumer Price …
+  url: ''
+  decision: ''
+  notes: ''
+  listed_as: ''
+  website: ''
+- source: swecris
+  id: 2023-00155_VR
+  grant: VR:2023-00155
+  title: Jonteknologiskt centrum
+  title_sv: Jonteknologiskt centrum
+  start: 2025
+  end: 2028
+  pi: Daniel Primetzhofer
+  organisation: Uppsala universitet
+  town: Uppsala
+  funder: Swedish Research Council
+  matched:
+  - kvantitativ
+  abstract: The Ion Technology Center will sustain and advance the prominent role of the Tandem
+    Laboratory as a national infrastructure, presently employed by more than 400 annual users.The
+    project will be coordinated by UU, The Royal Institute of Technology (KTH), Linköping
+    University (LiU) and Karolinska …
+  url: ''
+  decision: ''
+  notes: ''
+  listed_as: ''
+  website: ''
+- source: swecris
+  id: 2024-01021_VR
+  grant: VR:2024-01021
+  title: Selling Pictures. Pictorial Economy and Commoditization 1820-2020
+  title_sv: Bilder som säljer. Bildekonomi och kommoditisering 1820-2020
+  start: 2025
+  end: 2028
+  pi: Anna Näslund
+  organisation: Stiftelsen Institutet för Framtidsstudier
+  town: Stockholm
+  funder: Swedish Research Council
+  matched:
+  - ai
+  abstract: This project traces the genealogy of contemporary “AI-generated” image hype back
+    through 200 years of promoting technologies for the production, reproduction, and circulation
+    of pictures on a mass scale. Its overall aim is to understand the historical role of pictures,
+    not simply as commodities, …
+  url: ''
+  decision: ''
+  notes: ''
+  listed_as: ''
+  website: ''
+- source: swecris
+  id: 2025-03659_VR
+  grant: VR:2025-03659
+  title: Silicon Valley Sweden
+  title_sv: Silicon Valley Sverige
+  start: 2025
+  end: 2030
+  pi: Pelle Snickars
+  organisation: Lunds universitet
+  town: Lund
+  funder: Swedish Research Council
+  matched:
+  - digit
+  abstract: For decades, Silicon Valley has influenced Sweden regarding innovation, creativity,
+    tech development and business. Still we know surprisingly little about this historical
+    relationship. Importantly, the impact is not limited to computers alone, but consists
+    of novel ideas around the societal role of …
+  url: ''
+  decision: ''
+  notes: 'Not a duplicate: different project from Moderna Tider 1936 and WeStAc'
+  listed_as: ''
+  website: ''
+  pi_listed:
+  - Moderna Tider 1936
+  - Welfare State Analytics. Text Mining and Modeling Swedish Politics, Media & Culture, 1945-1989
+    (WeStAc)
+- source: swecris
+  id: P24-0183_RJ
+  grant: RJ:P24-0183
+  title: Surviving Aridification – a Framework for Ancient Resilience (SAFAR)
+  title_sv: Klara torka – ett ramverk för resiliens i forna samhällen
+  start: 2025
+  end: 2027
+  pi: Matthew Jacobson
+  organisation: Sveriges lantbruksuniversitet
+  town: Uppsala
+  funder: Riksbankens Jubileumsfond
+  matched:
+  - dataset
+  abstract: Why do some communities suffer during dry periods while others remain stable,
+    or even thrive? The answer to this question is not simple and lies in a combination of
+    socio-political, economic and environmental factors. Prior archaeological research often
+    oversimplifies, correlating palaeoclimate …
+  url: ''
+  decision: ''
+  notes: ''
+  listed_as: ''
+  website: ''
+- source: swecris
+  id: P24-0594_RJ
+  grant: RJ:P24-0594
+  title: The Education Grant - actors, networks and ideas behind the Swedish higher education
+    funding reform 1992-1995
+  title_sv: Studentpengen – aktörer, nätverk och idéer om effektivitet och kvalitet i svensk
+    universitetsutbildning 1992-1995
+  start: 2025
+  end: 2027
+  pi: Ylva Hasselberg
+  organisation: Uppsala universitet
+  town: Uppsala
+  funder: Riksbankens Jubileumsfond
+  matched:
+  - kvantitativ
+  abstract: 'The project will study the reform of the system for funding higher education
+    in Sweden 1992-1995. The core of the reform was pay for performance: universities after
+    1993 have been paid for students registered and courses/exams passed. The reform can be
+    seen as a paradigmatic shift in the history if …'
+  url: ''
+  decision: ''
+  notes: ''
+  listed_as: ''
+  website: ''
+- source: swecris
+  id: 2025-01544_VR
+  grant: VR:2025-01544
+  title: 'The Fayyumic Coptic Version of the New Testament: Material Philology, Text-Critical
+    Evaluation, Linguistic Analysis, and Edition of All Extant Witnesses'
+  title_sv: 'Den fajjumisk-koptiska versionen av Nya testamentet: materiell filologi, textkritisk
+    utvärdering, lingvistisk analys - en utgåva med alla bevarade manuskript'
+  start: 2025
+  end: 2029
+  pi: Ivan Miroshnikov
+  organisation: Lunds universitet
+  town: Lund
+  funder: Swedish Research Council
+  matched:
+  - digital humanities
+  abstract: The purpose of this project is to produce the first edition of all the extant
+    manuscript fragments of the New Testament in Fayyumic Coptic. The first aim of the project
+    is to collect information about all the witnesses to the Fayyumic version and to edit
+    them in accordance with present-day …
+  url: ''
+  decision: ''
+  notes: ''
+  listed_as: ''
+  website: ''
+- source: swecris
+  id: SAB24-0077_RJ
+  grant: RJ:SAB24-0077
+  title: The Late Bronze Age citadel of Midea - a stratigraphic analysis of works in the field
+    2000-2009
+  title_sv: Midea en befäst boplats från sen bronsålder - en stratigrafisk analys av fältarbeten
+    2000-2009
+  start: 2025
+  end: 2026
+  pi: Ann-Louise Schallin
+  organisation: Stockholms universitet
+  town: Stockholm
+  funder: Riksbankens Jubileumsfond
+  matched:
+  - databas
+  abstract: During 2025/26 I wish to write a stratigraphic synthesis of the results of the
+    archaeological field project at Midea in the Agolid, which I led during 2000-2009 at the
+    time when I was director at the Swedish Institute at Athens. So far, there are only preliminary
+    reports from the field seasons and …
+  url: ''
+  decision: ''
+  notes: ''
+  listed_as: ''
+  website: ''
+- source: swecris
+  id: 2025-00385_VR
+  grant: VR:2025-00385
+  title: 'Wicca in Scandinavia: an ethnography of teaching and learning religion'
+  title_sv: 'Wicca i Skandinavien: en etnografisk studie av religion som lärande'
+  start: 2025
+  end: 2029
+  pi: Olivia Cejvan
+  organisation: Malmö universitet
+  town: Malmö
+  funder: Swedish Research Council
+  matched:
+  - text analysis
+  abstract: The proposed project is a qualitative study of how and why religion is made and
+    remade in situated practices of teaching and learning, in relation to broader educational
+    contexts. To accomplish this, it takes as its case the nature oriented and esoteric New
+    Religious Movement (NRM) Wicca, as it …
+  url: ''
+  decision: ''
+  notes: ''
+  listed_as: ''
+  website: ''
+- source: swecris
+  id: 2023-01230_VR
+  grant: VR:2023-01230
+  title: A more equal school. How the abolishment of half-time schooling in rural primary
+    schools in Sweden affected lifechances and inequality.
+  title_sv: En mer likvärdig skolgång. Hur avvecklingen av halvtidsläsning i folkskolan på
+    Svenska landsbygden påverkade individers livschanser och jämlikhet i samhället.
+  start: 2024
+  end: 2027
+  pi: Gustav Kjellsson
+  organisation: Göteborgs universitet
+  town: Göteborg
+  funder: Swedish Research Council
+  matched:
+  - digit
+  abstract: During the first half of the 20th century primary school pupils in rural Sweden
+    enjoyed a massive increase in the intensity of schooling as half-time schooling was abolished.
+    The share of all pupils attending primary school only part of the year went from half
+    to zero. The overall aim of this …
+  url: ''
+  decision: ''
+  notes: ''
+  listed_as: ''
+  website: ''
+- source: swecris
+  id: 2022-06621_VR
+  grant: VR:2022-06621
+  title: Anthropocene History
+  title_sv: Antropocenhistoria
+  start: 2024
+  end: 2029
+  pi: Sabine Höhler
+  organisation: KTH, Kungliga tekniska högskolan
+  town: Stockholm
+  funder: Swedish Research Council
+  matched:
+  - digit
+  abstract: We will establish a Center of Anthropocene History at the KTH Royal Institute
+    of Technology. The Center will be a long-term hub for a novel approach to modern and contemporary
+    history, aiming to reform historical research and develop a new understanding of modern
+    human and Earth history by using …
+  url: ''
+  decision: ''
+  notes: ''
+  listed_as: ''
+  website: ''
+- source: swecris
+  id: 2023-01235_VR
+  grant: VR:2023-01235
+  title: Beyond the urban elite – tracing identities in ancient Egyptian ‘Quarry Art’ through
+    social semiotics
+  title_sv: Bortom den urbana eliten – en socialsemiotisk studie av unik stenbrottskonst från
+    forntida Egypten
+  start: 2024
+  end: 2027
+  pi: Maria Nilsson
+  organisation: Lunds universitet
+  town: Lund
+  funder: Swedish Research Council
+  matched:
+  - digit
+  abstract: Motivated by post-colonial theory, gender studies and socio-cultural history,
+    scholars approach ancient Egyptian identity through reliefs, sculptures and literature.
+    But these media represent the urban elite, and exclude the larger society and peripheral
+    communities, leading to biased and …
+  url: ''
+  decision: ''
+  notes: ''
+  listed_as: ''
+  website: ''
+- source: swecris
+  id: 2023-00809_VR
+  grant: VR:2023-00809
+  title: Causes and consequences of inequality - African long-term trends
+  title_sv: Ojämlikhetens orsaker och påverkan - Afrikas långsiktiga trender
+  start: 2024
+  end: 2028
+  pi: Ellen Hillbom
+  organisation: Lunds universitet
+  town: Lund
+  funder: Swedish Research Council
+  matched:
+  - databas
+  abstract: While Reduced inequality is stated by the UN as SDG 10, inequality between and
+    within countries are growing. Academics and policymakers alike struggle to identify the
+    drivers and mechanisms behind this development. It is particularly challenging for Africa
+    which contains the largest inter-regional …
+  url: ''
+  decision: ''
+  notes: ''
+  listed_as: ''
+  website: ''
+- source: swecris
+  id: 2022-06620_VR
+  grant: VR:2022-06620
+  title: Center for the Human Past
+  title_sv: Center för människans förhistoria
+  start: 2024
+  end: 2029
+  pi: Mattias Jakobsson
+  organisation: Uppsala universitet
+  town: Uppsala
+  funder: Swedish Research Council
+  matched:
+  - databas
+  abstract: The Center for the Human Past (CHP) seeks to bridge the three disciplines Archaeology,
+    Genetics and Linguistics that investigate the same history of the same world populations
+    in the last 10,000 years. The CHP will educate a new generation of scholars to (i) understand
+    the data of the other …
+  url: ''
+  decision: ''
+  notes: ''
+  listed_as: ''
+  website: ''
+- source: swecris
+  id: 2023-00965_VR
+  grant: VR:2023-00965
+  title: 'Follow the Money: The Political Economy of Swedish Research, 1930-1980'
+  title_sv: 'Följ pengarna: Den svenska forskningens politiska ekonomi, 1930-1980'
+  start: 2024
+  end: 2027
+  pi: Per Lundin
+  organisation: Chalmers tekniska högskola
+  town: Göteborg
+  funder: Swedish Research Council
+  matched:
+  - digit
+  abstract: Sweden’s history of scientific research and research policy rests on flawed assumptions
+    and data. Previous research, this project holds, has uncritically based its conclusions
+    on discourses produced by scientists. This has resulted in a standard narrative of assumptions;
+    about Swedish post-war …
+  url: ''
+  decision: ''
+  notes: ''
+  listed_as: ''
+  website: ''
+- source: swecris
+  id: 2023-00772_VR
+  grant: VR:2023-00772
+  title: 'From bondage to the free labor market: wages, prices and living standards in the
+    Caribbean for a century after emancipation'
+  title_sv: Från slaveri till en fri arbetsmarknad- Löner, priser och levnadsstandard i Karibien
+    under ett sekel efter slaveriets avskaffande
+  start: 2024
+  end: 2028
+  pi: Dimitrios Theodoridis
+  organisation: Stockholms universitet
+  town: Stockholm
+  funder: Swedish Research Council
+  matched:
+  - databas
+  abstract: How have the living standards of workers worldwide developed historically, and
+    what has determined this development? To answer these questions of comparative development,
+    scholars have been collecting a plethora of historical wages and prices from various parts
+    of the world. Quite surprisingly, …
+  url: ''
+  decision: ''
+  notes: ''
+  listed_as: ''
+  website: ''
+- source: swecris
+  id: 2024-02794_Vinnova
+  grant: Vinnova:2024-02794
+  title: From wastewater to resource - the circular systems of tomorrow
+  title_sv: Från avlopp till resurs - Morgondagens cirkulära system
+  start: 2024
+  end: 2025
+  pi: Elin Kusoffsky
+  organisation: RISE Research Institutes of Sweden
+  town: Borås
+  funder: Vinnova
+  matched:
+  - digit
+  abstract: Our foresight work revealed a strong desire among stakeholders to act now to enable
+    more resource-efficient systems. This involves technology, processes, acceptance, policy,
+    infrastructure, and funding. Future water and wastewater systems will focus more on resource
+    recovery, requiring solutions …
+  url: ''
+  decision: ''
+  notes: ''
+  listed_as: ''
+  website: ''
+- source: swecris
+  id: 2023-01175_VR
+  grant: VR:2023-01175
+  title: Holding on to the Dead. Investigating Mummification in European Prehistory
+  title_sv: Att bevara sina döda. En undersökning av mumifiering i europeisk förhistoria
+  start: 2024
+  end: 2027
+  pi: Rita Peyroteo, Rita Peyroteo Stjerna
+  organisation: Uppsala universitet
+  town: Uppsala
+  funder: Swedish Research Council
+  matched:
+  - virtuell
+  abstract: Mummification is a worldwide phenomenon that goes beyond the well-known practices
+    in Ancient Egypt. It is the simplest and the most effective way to preserve a corpse offering
+    the survivors a prolonged period of engaging with the body. Yet, in the absence of historical
+    accounts, mummification in …
+  url: ''
+  decision: ''
+  notes: ''
+  listed_as: ''
+  website: ''
+- source: swecris
+  id: 2023-00430_VR
+  grant: VR:2023-00430
+  title: Journal Current Swedish Archaeology
+  title_sv: Tidskriften Current Swedish Archaeology
+  start: 2024
+  end: 2027
+  pi: Ing-Marie Back Danielsson, Ing-Marie Back
+  organisation: Lunds universitet
+  town: Lund
+  funder: Swedish Research Council
+  matched:
+  - digit
+  abstract: Current Swedish Archaeology (CSA) är Sveriges ledande tidskrift för arkeologi.
+    Det är en engelskspråkig tidskrift som fokuserar på metodisk och teoretisk tolkande arkeologi.
+    Dess mål är att publicera högklassig aktuell forskning som når ut, och gör skillnad, i
+    världen. Som enda arkeologiska …
+  url: ''
+  decision: ''
+  notes: ''
+  listed_as: ''
+  website: ''
+- source: swecris
+  id: 2023-00215_VR
+  grant: VR:2023-00215
+  title: Opuscula. Annual of the Swedish Institutes at Athens and Rome
+  title_sv: Opuscula. Årsskrift för de svenska instituten i Athen och Rom
+  start: 2024
+  end: 2027
+  pi: Julia Habetzeder
+  organisation: Svenska institutet i Rom
+  town: Stockholm
+  funder: Swedish Research Council
+  matched:
+  - digit
+  abstract: Opuscula. Annual of the Swedish Institutes at Athens and Rome är den enda svenska
+    facktidskriften med inriktning på medelhavsarkeologi och antikens historia, filosofi,
+    religion, konst och arkitektur. Tidskriften är väletablerad inom detta internationella
+    forskningsfält, med en stor spridning. …
+  url: ''
+  decision: ''
+  notes: ''
+  listed_as: ''
+  website: ''
+- source: swecris
+  id: 2023-00303_VR
+  grant: VR:2023-00303
+  title: Scripta Islandica. The year-book of The Icelandic Society
+  title_sv: Scripta Islandica. Isländska sällskapets årsbok
+  start: 2024
+  end: 2027
+  pi: Lasse Mårtensson
+  organisation: Uppsala universitet
+  town: Uppsala
+  funder: Swedish Research Council
+  matched:
+  - digit
+  abstract: 'Tidskriften Scripta Islandica är en kontinentalnordisk exponent för intresset
+    för det västnordiska: Island i första hand, men också Färöarna och Norge, tillika med
+    de nordiska kulturerna på Grönland, Orkneyöarna och Shetland. Tonvikten ligger på området
+    västnordisk filologi, i en bred betydelse: …'
+  url: ''
+  decision: ''
+  notes: ''
+  listed_as: ''
+  website: ''
+- source: swecris
+  id: 2023-00772_Formas
+  grant: Formas:2023-00772
+  title: Solving the conflict between reindeer herding and forestry in northern Sweden – new
+    approaches linking indigenous local knowledge, retrospective landscape data and adapted
+    forest management
+  title_sv: Hur löser vi konflikten mellan rennäringen och skogsbruket? - nya vägar med hjälp
+    av samisk traditionell kunskap, historiska landskapsanalyser och anpassad skogsskötsel
+  start: 2024
+  end: 2027
+  pi: Lars Östlund
+  organisation: Sveriges lantbruksuniversitet
+  town: Uppsala
+  funder: Formas
+  matched:
+  - visualiz
+  abstract: Reindeer herding and forestry are the dominant, overlapping and competing forms
+    of land use in northern Sweden. While reindeer herding have a long history of spatially
+    broad but low intense land use, forestry is more recent and have developed from exploitation
+    of timber to high intense modern …
+  url: ''
+  decision: ''
+  notes: ''
+  listed_as: ''
+  website: ''
+- source: swecris
+  id: 2023-01507_VR
+  grant: VR:2023-01507
+  title: 'Terra Potentia: The World-making Force of Dredging'
+  title_sv: 'Terra Potentia: Muddring som världsskapande kraft'
+  start: 2024
+  end: 2027
+  pi: Henrik Ernstson
+  organisation: KTH, Kungliga tekniska högskolan
+  town: Stockholm
+  funder: Swedish Research Council
+  matched:
+  - digit
+  abstract: The Terra Potentia project examines the little studied but profoundly transformative
+    phenomenon of navigation dredging. As ports across the world deepen their harbors to accommodate
+    ever-larger oceangoing ships, dredging is assuming a more prominent role in coastal environmental
+    management and …
+  url: ''
+  decision: ''
+  notes: ''
+  listed_as: ''
+  website: ''
+- source: swecris
+  id: SAB24-0049_RJ
+  grant: RJ:SAB24-0049
+  title: 'The Time Document: clashes between visions and reality in relation to new technologies
+    in Sweden at the turn of the millennium 2000'
+  title_sv: 'Tidsdokumentet: krockar mellan visioner och verklighet i relation till ny teknik
+    i Sverige runt millennieskiftet 2000'
+  start: 2024
+  end: 2025
+  pi: Anna Orrghen
+  organisation: Uppsala universitet
+  town: Uppsala
+  funder: Riksbankens Jubileumsfond
+  matched:
+  - digit
+  abstract: By examining the rise and fall of the Swedish Millennium Monument, this book aims
+    to explore the clash between visions and reality in relation to the emergence of new technologies
+    in Sweden around the turn of the millennium. The monument illustrates a new kind of lavish
+    public art that emerged in …
+  url: ''
+  decision: ''
+  notes: ''
+  listed_as: ''
+  website: ''
+- source: swecris
+  id: 2023-00991_Forte
+  grant: Forte:2023-00991
+  title: 'The role of living conditions on health and longevity: A longitudinal analysis of
+    children who grew up in Northern Sweden during the 1920s and 1930s'
+  title_sv: 'Uppväxtvillkorens betydelse för hälsa och livslängd: En longitudinell analys
+    av barn som växte upp i norra Sverige under 1920- och 1930-talen'
+  start: 2024
+  end: 2028
+  pi: Liselotte Eriksson
+  organisation: Umeå universitet
+  town: Umeå
+  funder: Forte
+  matched:
+  - digit
+  abstract: Due to a very low standard of living in northern Sweden in the early 20th century,
+    a large socio-medical survey was conducted on nutrition, health and living conditions
+    among school children in Västerbotten and Norrbotten in 1929/30. During their lives, these
+    children came to experience an improved …
+  url: ''
+  decision: ''
+  notes: ''
+  listed_as: ''
+  website: ''
+- source: swecris
+  id: P23-0059_RJ
+  grant: RJ:P23-0059
+  title: 'Welfare Effects of Trade Policy Instruments: evidence from the nineteenth century
+    British sugar market (WETPOL)'
+  title_sv: 'Välfärdseffekter av handelspolitiska instrument: bevis från 1800-talets brittiska
+    sockermarknad (WETPOL)'
+  start: 2024
+  end: 2026
+  pi: Christopher Absell
+  organisation: Göteborgs universitet
+  town: Göteborg
+  funder: Riksbankens Jubileumsfond
+  matched:
+  - databas
+  abstract: The Welfare Effects of Trade Policy Instruments (WETPOL) project provides the
+    first comparative study of the long-run effects of a set of trade policy measures on the
+    welfare of consumers and producers of a single commodity in a single market over time.
+    Despite the importance of the welfare effects …
+  url: ''
+  decision: ''
+  notes: ''
+  listed_as: ''
+  website: ''
+- source: swecris
+  id: 2023-05796_VR
+  grant: VR:2023-05796
+  title: 'Soundscapes of Warning: The Past, Present and Future of "Viktigt meddelande till
+    allmänheten" (VMA, Important Public Announcement)'
+  title_sv: 'Varnande ljudmiljöer: ”Viktigt Meddelande till Allmänheten” (VMA) i ett historiskt,
+    samtida och framtida perspektiv'
+  start: 2023
+  end: 2027
+  pi: Marie Cronqvist
+  organisation: Linköpings universitet
+  town: Linköping
+  funder: Swedish Research Council
+  matched:
+  - digit
+  abstract: For almost a century, “Viktigt Meddelande till Allmänheten” (VMA, “Important Public
+    Announcement´´), has been the system used in Sweden to alert civilians in case of air-raids,
+    major accidents, or disruptions of important services. First launched in 1931, VMA has
+    constituted a soundtrack of urban …
+  url: ''
+  decision: ''
+  notes: ''
+  listed_as: ''
+  website: ''
+- source: swecris
+  id: 2023-01365_VR
+  grant: VR:2023-01365
+  title: The contentious swedes. Repertoires of contention and democratization in Sweden,
+    1820-1939
+  title_sv: De stridbara svenskarna. Konfliktrepertoarer och demokratisering i Sverige, 1820–1939
+  start: 2024
+  end: 2028
+  pi: Magnus Olofsson
+  organisation: Lunds universitet
+  town: Lund
+  funder: Swedish Research Council
+  matched:
+  - ai
+  - corpus
+  - databas
+  - digit
+  - language model
+  - quantitative
+  abstract: The purpose of the project is to deepen the understanding of Sweden´s democratization
+    by examining changes in the political use of public space from 1820 to 1939. The project
+    aims to shed light on the political use of contentious gatherings such as public meetings,
+    election meetings, demonstration …
+  url: ''
+  decision: duplicate
+  notes: ''
+  listed_as: De Stridbara Svenskarna
+  website: ''
+  possible_duplicate:
+  - De Stridbara Svenskarna
+  pi_listed:
+  - De Stridbara Svenskarna

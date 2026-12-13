@@ -9,13 +9,14 @@
 		</h4>
 
 		<p>
-		<p><%= item.theme %><i>
+		<p><%= item.theme || "" %><i>
 			<span style="float:right;"><%- item.days %>
 			</span>
 			</i>
 		<br>
-		<a href=<%= item.url%>>visit</a>
-			<a href=<%= item.programme%>>programme</a><i>
+		<% if (item.url) { %><a href=<%= item.url%>>visit</a><% } %>
+			<% if (item.programme) { %><a href=<%= item.programme%>>programme</a><% } %>
+			<i>
 			<span style="float:right;"><%= item.town %>
 			</span>
 		</i></p>

@@ -32,6 +32,12 @@ History projects that they have financed. Though there are many more
 universities and financiers left to go through, 147 entries is high enough that
 it is publishable.
 
+The Heritage Board's research portal has since been taken down. New projects
+are now found through Swecris[^4], the national database of research grants:
+`src/find_candidates.py` lists projects in history-related subjects whose
+descriptions mention digital methods, and each candidate is reviewed by hand
+in `candidates.yaml` before it is added.
+
 What counts as a digital history project? I have been trying to use a very open
 definition, and aim to include:
 
@@ -49,3 +55,5 @@ the number of participants or the number of publications.
 [^2]: https://quarto.org/
 
 [^3]: https://d3js.org/
+
+[^4]: https://www.vr.se/english/swecris.html

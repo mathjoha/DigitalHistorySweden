@@ -178,7 +178,7 @@ function car (a) {
   table2
     .selectAll('div')
     .data(cardata.filter( (d) => (d.type != "conference")))
-    .join('div').html(d => `<h4>${d.name} <span style="float:right;"><a href="${d.url}">visit</a></span></h4><h5> ${d.town}<span style="float:right;">${d.year}-${d.end}</span></h5>`)
+    .join('div').html(d => `<h4>${d.name} <span style="float:right;">${d.visit}</span></h4><h5> ${d.town}<span style="float:right;">${d.year}-${d.end}</span></h5>`)
 
 }
 ```
@@ -214,7 +214,7 @@ yaml.load(projaml).map((d) => ({
   type: 'project',
   year: d.year,
   end: d.end,
-  url: d.url
+  visit: d.visit
 
 }))
 )
