@@ -4,10 +4,8 @@ listing:
     contents: "conference.yaml"
     sort: year desc
     template: ./js/conf.ejs
-    exclude:
-        days: TBD
 ---
 
 _Digital History in Sweden_ is a small conference held every once or two years.
-So far six of these conferences have been held and the seventh one has been
-annouced to be hosted by Örebro University during the first half of 2026.
+So far seven of these conferences have been held, and the eighth one has been
+announced to be hosted in Uppsala in 2028.
