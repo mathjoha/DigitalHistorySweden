@@ -110,5 +110,21 @@
             58.349167
         ],
         "region": "Bohuslän"
+    },
+    {
+        "name": "Halmstad",
+        "coordinates": [
+            12.857778,
+            56.674444
+        ],
+        "region": "Halland"
+    },
+    {
+        "name": "Helsingborg",
+        "coordinates": [
+            12.694444,
+            56.046667
+        ],
+        "region": "Skåne"
     }
 ]

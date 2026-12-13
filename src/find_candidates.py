@@ -100,6 +100,7 @@ TOWNS = {
     "Chalmers tekniska högskola": "Göteborg",
     "Göteborgs universitet": "Göteborg",
     "Högskolan i Borås": "Borås",
+    "Högskolan i Halmstad": "Halmstad",
     "Högskolan i Skövde": "Skövde",
     "Karlstads universitet": "Karlstad",
     "KTH, Kungliga tekniska högskolan": "Stockholm",
@@ -119,6 +120,12 @@ TOWNS = {
     "Teologiska högskolan, Stockholm": "Stockholm",
     "Örebro Teologiska Högskola": "Örebro",
     "Örebro universitet": "Örebro",
+    # Companies and institutes: where they are registered
+    "Deep Vision AB": "Helsingborg",  # Ödåkra
+    "Planetary Stewardship International AB": "Stockholm",
+    "RISE Research Institutes of Sweden": "Borås",
+    "SAAB Aktiebolag": "Linköping",
+    "Svenska institutet i Rom": "Stockholm",  # in Rome, which is off the map
 }
 REQUEST_GAP = 1
 # Words too common in project titles to suggest a duplicate
