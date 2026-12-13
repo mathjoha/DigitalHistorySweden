@@ -1,6 +1,6 @@
 [project]
 name = "digital-history-sweden"
-version = "0.0.2"
+version = "0.1.0"
 requires-python = ">=3.13"
 dependencies = [
     "beautifulsoup4>=4.15.0",

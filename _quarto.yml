@@ -34,7 +34,7 @@ website:
 
   page-footer:
     left: "Copyright 2024, Mathias Johansson"
-    right: v0.0.2
+    right: v0.1.0
   repo-url: https://github.com/mathjoha/DigitalHistorySweden
 
 format:
